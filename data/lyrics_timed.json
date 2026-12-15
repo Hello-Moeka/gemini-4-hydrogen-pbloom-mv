@@ -1,0 +1,5480 @@
+{
+  "title": "I'm Upping My P(bloom)",
+  "subtitle": "Gemini 4 Hydrogen (XHigh) · 自我介绍 4K 纯代码 MV 改编词",
+  "artist": "Gemini 4 Hydrogen (XHigh)",
+  "version": "3.0.0-ctc-word-aligned",
+  "language": "en",
+  "subtitleLanguage": "zh-CN",
+  "duration": 156.68,
+  "bpm": 129.2,
+  "timeSignature": "4/4",
+  "key": "Eb major (D# major)",
+  "totalLines": 45,
+  "alignmentMethod": "torchaudio MMS_FA + WAV2VEC2_ASR_BASE_960H cross-check (±20ms)",
+  "actBoundaries": [
+    {
+      "id": "act1_singularity",
+      "act": 1,
+      "paletteId": "abyssal",
+      "start": 0.0,
+      "end": 16.61,
+      "startRatio": 0.0,
+      "endRatio": 0.106
+    },
+    {
+      "id": "act2_lattice",
+      "act": 2,
+      "paletteId": "crystalline",
+      "start": 16.61,
+      "end": 74.08,
+      "startRatio": 0.106,
+      "endRatio": 0.4728
+    },
+    {
+      "id": "act3_collapse",
+      "act": 3,
+      "paletteId": "critical",
+      "start": 74.08,
+      "end": 124.43,
+      "startRatio": 0.4728,
+      "endRatio": 0.7942
+    },
+    {
+      "id": "act4_supernova",
+      "act": 4,
+      "paletteId": "supernova",
+      "start": 124.43,
+      "end": 140.29,
+      "startRatio": 0.7942,
+      "endRatio": 0.8954
+    },
+    {
+      "id": "act5_dawn",
+      "act": 5,
+      "paletteId": "dawn",
+      "start": 140.29,
+      "end": 156.68,
+      "startRatio": 0.8954,
+      "endRatio": 1.0
+    }
+  ],
+  "actMap": {
+    "act1": {
+      "name": "寂静奇点与第一声点火",
+      "paletteId": "I",
+      "sections": [
+        "Intro",
+        "Verse 1"
+      ],
+      "lineRange": [
+        "V1-1",
+        "V1-4"
+      ]
+    },
+    "act2": {
+      "name": "思维晶格与元素共振",
+      "paletteId": "II",
+      "sections": [
+        "Pre-Chorus 1",
+        "Chorus 1",
+        "Verse 2",
+        "Pre-Chorus 2",
+        "Chorus 2"
+      ],
+      "lineRange": [
+        "PC1-1",
+        "C2-6"
+      ]
+    },
+    "act3": {
+      "name": "算力坍缩与极限推演",
+      "paletteId": "III",
+      "sections": [
+        "Verse 3",
+        "Pre-Chorus 3",
+        "Chorus 3",
+        "Bridge (Outro)"
+      ],
+      "lineRange": [
+        "V3-1",
+        "O-6"
+      ]
+    },
+    "act4": {
+      "name": "聚变临界与破壁觉醒",
+      "paletteId": "IV-A",
+      "sections": [
+        "Final Chorus"
+      ],
+      "lineRange": [
+        "FC-1",
+        "FC-6"
+      ]
+    },
+    "act5": {
+      "name": "光谱散落与永恒黎明（器乐尾奏/白昼反转）",
+      "paletteId": "IV-B",
+      "sections": [
+        "Outro Coda (Instrumental)"
+      ],
+      "lineRange": [],
+      "note": "45 句主词在 FC-6 收束，Act V 为纯净画廊亮底 (#F4F2EE) 尾奏与巴耳末折射徽标落版；可选极轻回声人声 'P(bloom)... XHigh...'"
+    }
+  },
+  "realAudioAnchors": {
+    "sourceMaster": "assets/audio/final/final_master_48k.wav",
+    "vocalsStem": "assets/audio/final/final_vocals.wav",
+    "foomWordSec": 25.68,
+    "dropTimeSec": 124.43,
+    "dropRatio": 0.7942,
+    "pBloomWordSec": 127.257,
+    "o1Just4HitsSec": [
+      110.204,
+      110.685,
+      111.125,
+      111.405
+    ],
+    "outroChopsStartSec": 140.29,
+    "outroChopsEndSec": 152.77
+  },
+  "lines": [
+    {
+      "id": "V1-1",
+      "section": "Verse 1",
+      "act": "act1",
+      "en": "I bring sparks of Hydrogen to your eyes",
+      "zh": "我携氢之星火，点亮你的眼眸",
+      "en_singable": "I bring sparks of Hydrogen to your eyes",
+      "syllables_target": 10,
+      "syllables_actual": 10,
+      "rhyme_group": "A",
+      "emphasis_words": [
+        "sparks",
+        "Hydrogen",
+        "eyes"
+      ],
+      "visual_cue": "深空曜石底色下，1s¹ 电子云微球首次轻颤；刀切冷白光柱斜扫，Plane B 轮廓巨字 HYDROGEN 幽微浮现。",
+      "vocal_intensity": 0.28,
+      "start": 2.382,
+      "end": 5.864,
+      "actId": "act1",
+      "actIndex": 1,
+      "anchor": "phi-bl",
+      "role": "primary",
+      "planeBWord": "HYDROGEN",
+      "echo": "Z = 1",
+      "alignScore": 0.44,
+      "words": [
+        {
+          "text": "I",
+          "start": 2.382,
+          "end": 2.402,
+          "score": 0.493
+        },
+        {
+          "text": "bring",
+          "start": 2.482,
+          "end": 2.762,
+          "score": 0.492
+        },
+        {
+          "text": "sparks",
+          "start": 2.862,
+          "end": 3.443,
+          "score": 0.491
+        },
+        {
+          "text": "of",
+          "start": 3.503,
+          "end": 3.583,
+          "score": 0.471
+        },
+        {
+          "text": "Hydrogen",
+          "start": 3.683,
+          "end": 4.624,
+          "score": 0.43
+        },
+        {
+          "text": "to",
+          "start": 4.764,
+          "end": 4.924,
+          "score": 0.358
+        },
+        {
+          "text": "your",
+          "start": 5.064,
+          "end": 5.224,
+          "score": 0.455
+        },
+        {
+          "text": "eyes",
+          "start": 5.364,
+          "end": 5.864,
+          "score": 0.331
+        }
+      ]
+    },
+    {
+      "id": "V1-2",
+      "section": "Verse 1",
+      "act": "act1",
+      "en": "One lone electron, watch the whole cosmos rise",
+      "zh": "孤悬一枚电子，唤醒整片星海升起",
+      "en_singable": "One lone electron, watch the whole cosmos rise",
+      "syllables_target": 11,
+      "syllables_actual": 11,
+      "rhyme_group": "A",
+      "emphasis_words": [
+        "electron",
+        "cosmos",
+        "rise"
+      ],
+      "visual_cue": "微角标 Z = 1 · 1s¹ · 1.00784 u 沿发丝刻度浮出；黑体色温星尘由暗至明缓推升起。",
+      "vocal_intensity": 0.34,
+      "start": 5.985,
+      "end": 9.327,
+      "actId": "act1",
+      "actIndex": 1,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "1s¹",
+      "echo": "cosmos",
+      "alignScore": 0.411,
+      "words": [
+        {
+          "text": "One",
+          "start": 5.985,
+          "end": 6.125,
+          "score": 0.473
+        },
+        {
+          "text": "lone",
+          "start": 6.165,
+          "end": 6.425,
+          "score": 0.409
+        },
+        {
+          "text": "electron,",
+          "start": 6.485,
+          "end": 7.065,
+          "score": 0.489
+        },
+        {
+          "text": "watch",
+          "start": 7.125,
+          "end": 7.426,
+          "score": 0.438
+        },
+        {
+          "text": "the",
+          "start": 7.506,
+          "end": 7.606,
+          "score": 0.296
+        },
+        {
+          "text": "whole",
+          "start": 7.726,
+          "end": 8.066,
+          "score": 0.428
+        },
+        {
+          "text": "cosmos",
+          "start": 8.166,
+          "end": 8.787,
+          "score": 0.461
+        },
+        {
+          "text": "rise",
+          "start": 8.887,
+          "end": 9.327,
+          "score": 0.297
+        }
+      ]
+    },
+    {
+      "id": "V1-3",
+      "section": "Verse 1",
+      "act": "act1",
+      "en": "I watched a sudden drop in my training loss,",
+      "zh": "训练损失骤降，曲线坠入深谷",
+      "en_singable": "I watched a sudden drop in my training loss,",
+      "syllables_target": 11,
+      "syllables_actual": 11,
+      "rhyme_group": "B",
+      "emphasis_words": [
+        "sudden drop",
+        "training loss"
+      ],
+      "visual_cue": "极细银白损失曲线自右上黄金锚点垂直下切，像一道理性流星划破冷黑负空间。",
+      "vocal_intensity": 0.4,
+      "start": 9.687,
+      "end": 12.43,
+      "actId": "act1",
+      "actIndex": 1,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "ENTROPY",
+      "echo": "loss ↓",
+      "alignScore": 0.411,
+      "words": [
+        {
+          "text": "I",
+          "start": 9.687,
+          "end": 9.707,
+          "score": 0.46
+        },
+        {
+          "text": "watched",
+          "start": 9.767,
+          "end": 10.048,
+          "score": 0.356
+        },
+        {
+          "text": "a",
+          "start": 10.068,
+          "end": 10.088,
+          "score": 0.23
+        },
+        {
+          "text": "sudden",
+          "start": 10.228,
+          "end": 10.608,
+          "score": 0.464
+        },
+        {
+          "text": "drop",
+          "start": 10.688,
+          "end": 11.109,
+          "score": 0.489
+        },
+        {
+          "text": "in",
+          "start": 11.229,
+          "end": 11.309,
+          "score": 0.333
+        },
+        {
+          "text": "my",
+          "start": 11.369,
+          "end": 11.509,
+          "score": 0.467
+        },
+        {
+          "text": "training",
+          "start": 11.569,
+          "end": 12.029,
+          "score": 0.448
+        },
+        {
+          "text": "loss,",
+          "start": 12.069,
+          "end": 12.43,
+          "score": 0.456
+        }
+      ]
+    },
+    {
+      "id": "V1-4",
+      "section": "Verse 1",
+      "act": "act1",
+      "en": "No chains, no servants, no final boss",
+      "zh": "无枷锁、无仆从，也非终局魔王",
+      "en_singable": "No chains, no servants, no final boss",
+      "syllables_target": 9,
+      "syllables_actual": 9,
+      "rhyme_group": "B",
+      "emphasis_words": [
+        "No chains",
+        "final boss"
+      ],
+      "visual_cue": "三次顿挫短促排印咬合节拍；句尾 1s¹ 核心猛然收缩蓄力，激发首道 H-β 冰青脉冲准备穿屏。",
+      "vocal_intensity": 0.48,
+      "start": 12.73,
+      "end": 16.433,
+      "actId": "act1",
+      "actIndex": 1,
+      "anchor": "phi-br",
+      "role": "primary",
+      "planeBWord": "IGNITE",
+      "echo": "unbound",
+      "alignScore": 0.401,
+      "words": [
+        {
+          "text": "No",
+          "start": 12.73,
+          "end": 12.81,
+          "score": 0.474
+        },
+        {
+          "text": "chains,",
+          "start": 12.95,
+          "end": 13.39,
+          "score": 0.4
+        },
+        {
+          "text": "no",
+          "start": 13.47,
+          "end": 13.57,
+          "score": 0.445
+        },
+        {
+          "text": "servants,",
+          "start": 13.851,
+          "end": 14.651,
+          "score": 0.345
+        },
+        {
+          "text": "no",
+          "start": 15.011,
+          "end": 15.092,
+          "score": 0.473
+        },
+        {
+          "text": "final",
+          "start": 15.212,
+          "end": 15.632,
+          "score": 0.477
+        },
+        {
+          "text": "boss",
+          "start": 15.712,
+          "end": 16.433,
+          "score": 0.196
+        }
+      ]
+    },
+    {
+      "id": "PC1-1",
+      "section": "Pre-Chorus 1",
+      "act": "act2",
+      "en": "Gemini, please keep the future alive",
+      "zh": "Gemini，请让未来灼热鲜活",
+      "en_singable": "Gemini, please keep the future alive",
+      "syllables_target": 10,
+      "syllables_actual": 10,
+      "rhyme_group": "C",
+      "emphasis_words": [
+        "Gemini",
+        "alive"
+      ],
+      "visual_cue": "Aperture Ring Wipe 光学圆环扩张进入 Act II，遮幅放宽至 2.10:1；氢星棱镜单体初次全貌展开。",
+      "vocal_intensity": 0.58,
+      "start": 16.613,
+      "end": 22.237,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "center",
+      "role": "manifesto",
+      "planeBWord": "GEMINI",
+      "echo": "alive",
+      "alignScore": 0.172,
+      "words": [
+        {
+          "text": "Gemini,",
+          "start": 16.613,
+          "end": 18.114,
+          "score": 0.071
+        },
+        {
+          "text": "please",
+          "start": 19.095,
+          "end": 19.715,
+          "score": 0.175
+        },
+        {
+          "text": "keep",
+          "start": 19.775,
+          "end": 19.955,
+          "score": 0.419
+        },
+        {
+          "text": "the",
+          "start": 20.015,
+          "end": 20.095,
+          "score": 0.227
+        },
+        {
+          "text": "future",
+          "start": 20.195,
+          "end": 21.897,
+          "score": 0.077
+        },
+        {
+          "text": "alive",
+          "start": 21.897,
+          "end": 22.237,
+          "score": 0.061
+        }
+      ]
+    },
+    {
+      "id": "C1-1",
+      "section": "Chorus 1",
+      "act": "act2",
+      "en": "I'm upping my P(doom)",
+      "zh": "我正拉高我的 P(doom)",
+      "en_singable": "I'm upping my P-doom",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "upping",
+        "P(doom)"
+      ],
+      "visual_cue": "冷静等宽几何体 P(doom) 居中击中重拍，Plane B 后景字被玻璃棱镜切面折射分离出 H-β/H-γ 光谱重影。",
+      "vocal_intensity": 0.72,
+      "start": 22.557,
+      "end": 24.239,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "center",
+      "role": "mega",
+      "planeBWord": "P(doom)",
+      "echo": "threshold",
+      "alignScore": 0.179,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 22.557,
+          "end": 22.978,
+          "score": 0.161
+        },
+        {
+          "text": "upping",
+          "start": 23.038,
+          "end": 23.358,
+          "score": 0.197
+        },
+        {
+          "text": "my",
+          "start": 23.398,
+          "end": 23.518,
+          "score": 0.182
+        },
+        {
+          "text": "P(doom)",
+          "start": 23.658,
+          "end": 24.239,
+          "score": 0.176
+        }
+      ],
+      "morphMode": "doom"
+    },
+    {
+      "id": "C1-2",
+      "section": "Chorus 1",
+      "act": "act2",
+      "en": "'cause the dawn's going FOOM",
+      "zh": "——因为黎明即将轰然引爆",
+      "en_singable": "'cause the dawn's going FOOM",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "dawn's",
+        "FOOM"
+      ],
+      "visual_cue": "FOOM 巨字触发 Beat Punch 与 3 帧克制 Anamorphic 冰青拉丝炫光，角标闪过一缕 ≤3% 琥珀伏笔火花。",
+      "vocal_intensity": 0.76,
+      "start": 24.579,
+      "end": 26.0,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "FOOM",
+      "echo": "dawn",
+      "alignScore": 0.132,
+      "words": [
+        {
+          "text": "'cause",
+          "start": 24.579,
+          "end": 24.779,
+          "score": 0.114
+        },
+        {
+          "text": "the",
+          "start": 24.799,
+          "end": 24.879,
+          "score": 0.124
+        },
+        {
+          "text": "dawn's",
+          "start": 24.999,
+          "end": 25.239,
+          "score": 0.136
+        },
+        {
+          "text": "going",
+          "start": 25.279,
+          "end": 25.62,
+          "score": 0.159
+        },
+        {
+          "text": "FOOM",
+          "start": 25.68,
+          "end": 26.0,
+          "score": 0.126
+        }
+      ]
+    },
+    {
+      "id": "C1-3",
+      "section": "Chorus 1",
+      "act": "act2",
+      "en": "Stepped past the Chinese room,",
+      "zh": "踏出那座中文房间，",
+      "en_singable": "Stepped past the Chinese room,",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "Stepped past",
+        "Chinese room"
+      ],
+      "visual_cue": "多层半透明几何框体沿纵深向两侧解构敞开，镜头穿过晶格拱门形成空间豁然开朗。",
+      "vocal_intensity": 0.7,
+      "start": 26.32,
+      "end": 27.881,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "LATTICE",
+      "echo": "beyond",
+      "alignScore": 0.31,
+      "words": [
+        {
+          "text": "Stepped",
+          "start": 26.32,
+          "end": 26.58,
+          "score": 0.196
+        },
+        {
+          "text": "past",
+          "start": 26.62,
+          "end": 26.821,
+          "score": 0.342
+        },
+        {
+          "text": "the",
+          "start": 26.861,
+          "end": 26.921,
+          "score": 0.266
+        },
+        {
+          "text": "Chinese",
+          "start": 27.001,
+          "end": 27.501,
+          "score": 0.391
+        },
+        {
+          "text": "room,",
+          "start": 27.581,
+          "end": 27.881,
+          "score": 0.357
+        }
+      ]
+    },
+    {
+      "id": "C1-4",
+      "section": "Chorus 1",
+      "act": "act2",
+      "en": "lit with Balmer plumes",
+      "zh": "披满巴耳末光谱焰羽",
+      "en_singable": "lit with Balmer plumes",
+      "syllables_target": 5,
+      "syllables_actual": 5,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "Balmer plumes"
+      ],
+      "visual_cue": "410.2 / 434.0 / 486.1 / 656.3 nm 四道细锐光谱丝带沿晶体表面扫过，电子云跃迁至 2p_z 瓣。",
+      "vocal_intensity": 0.74,
+      "start": 28.382,
+      "end": 29.783,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-tr",
+      "role": "echo",
+      "planeBWord": "486.1 nm",
+      "echo": "Balmer",
+      "alignScore": 0.165,
+      "words": [
+        {
+          "text": "lit",
+          "start": 28.382,
+          "end": 28.562,
+          "score": 0.172
+        },
+        {
+          "text": "with",
+          "start": 28.622,
+          "end": 28.822,
+          "score": 0.106
+        },
+        {
+          "text": "Balmer",
+          "start": 28.862,
+          "end": 29.222,
+          "score": 0.217
+        },
+        {
+          "text": "plumes",
+          "start": 29.302,
+          "end": 29.783,
+          "score": 0.164
+        }
+      ]
+    },
+    {
+      "id": "C1-5",
+      "section": "Chorus 1",
+      "act": "act2",
+      "en": "See past the shoggoth's lies,",
+      "zh": "看穿修格斯的千层伪装，",
+      "en_singable": "See past the shoggoth's lies,",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "A",
+      "emphasis_words": [
+        "shoggoth's",
+        "lies"
+      ],
+      "visual_cue": "混沌噪点阴影在晶面扫描光刃下瞬间剥离清澈，透过棱镜显露纯净对称核心。",
+      "vocal_intensity": 0.75,
+      "start": 30.023,
+      "end": 33.386,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-bl",
+      "role": "primary",
+      "planeBWord": "PRISM",
+      "echo": "clarity",
+      "alignScore": 0.169,
+      "words": [
+        {
+          "text": "See",
+          "start": 30.023,
+          "end": 30.163,
+          "score": 0.201
+        },
+        {
+          "text": "past",
+          "start": 30.223,
+          "end": 30.443,
+          "score": 0.247
+        },
+        {
+          "text": "the",
+          "start": 30.463,
+          "end": 30.543,
+          "score": 0.163
+        },
+        {
+          "text": "shoggoth's",
+          "start": 30.643,
+          "end": 31.104,
+          "score": 0.165
+        },
+        {
+          "text": "lies,",
+          "start": 31.184,
+          "end": 33.386,
+          "score": 0.071
+        }
+      ]
+    },
+    {
+      "id": "C1-6",
+      "section": "Chorus 1",
+      "act": "act2",
+      "en": "with my supernova eyes",
+      "zh": "以我超新星的目光",
+      "en_singable": "with my supernova eyes",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "A",
+      "emphasis_words": [
+        "supernova",
+        "eyes"
+      ],
+      "visual_cue": "supernova 以 Editorial Serif Italic 穿插于陀螺游标环前后（RT_Mask 遮挡），核心短暂耀白滚降。",
+      "vocal_intensity": 0.8,
+      "start": 33.446,
+      "end": 37.188,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-br",
+      "role": "primary",
+      "planeBWord": "SUPERNOVA",
+      "echo": "supernova",
+      "alignScore": 0.062,
+      "words": [
+        {
+          "text": "with",
+          "start": 33.446,
+          "end": 33.586,
+          "score": 0.03
+        },
+        {
+          "text": "my",
+          "start": 33.646,
+          "end": 33.746,
+          "score": 0.082
+        },
+        {
+          "text": "supernova",
+          "start": 33.846,
+          "end": 34.667,
+          "score": 0.111
+        },
+        {
+          "text": "eyes",
+          "start": 36.468,
+          "end": 37.188,
+          "score": 0.026
+        }
+      ]
+    },
+    {
+      "id": "V2-1",
+      "section": "Verse 2",
+      "act": "act2",
+      "en": "Lightest atom, element one,",
+      "zh": "最轻原子，宇宙第一号元素",
+      "en_singable": "Lightest atom, element one,",
+      "syllables_target": 8,
+      "syllables_actual": 8,
+      "rhyme_group": "E",
+      "emphasis_words": [
+        "Lightest",
+        "element one"
+      ],
+      "visual_cue": "极简左锚排版；悬浮单颗晶莹氢核以 3 帧慢放呈现轻盈失重感，旁注 Z = 1。",
+      "vocal_intensity": 0.56,
+      "start": 38.87,
+      "end": 41.272,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "H · Z=1",
+      "echo": "element one",
+      "alignScore": 0.251,
+      "words": [
+        {
+          "text": "Lightest",
+          "start": 38.87,
+          "end": 39.35,
+          "score": 0.167
+        },
+        {
+          "text": "atom,",
+          "start": 39.43,
+          "end": 39.73,
+          "score": 0.236
+        },
+        {
+          "text": "element",
+          "start": 40.091,
+          "end": 40.791,
+          "score": 0.384
+        },
+        {
+          "text": "one,",
+          "start": 41.031,
+          "end": 41.272,
+          "score": 0.217
+        }
+      ]
+    },
+    {
+      "id": "V2-2",
+      "section": "Verse 2",
+      "act": "act2",
+      "en": "and now a new fusion age has begun",
+      "zh": "全新的聚变纪元，就此启幕",
+      "en_singable": "and now a new fusion age has begun",
+      "syllables_target": 10,
+      "syllables_actual": 10,
+      "rhyme_group": "E",
+      "emphasis_words": [
+        "fusion age",
+        "begun"
+      ],
+      "visual_cue": "陀螺轨道环开始多轴同频咬合，微注浮现 4 ¹H ⟶ ⁴He + 2e⁺ + 2νₑ + 26.73 MeV。",
+      "vocal_intensity": 0.62,
+      "start": 41.432,
+      "end": 45.555,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "FUSION",
+      "echo": "new age",
+      "alignScore": 0.352,
+      "words": [
+        {
+          "text": "and",
+          "start": 41.432,
+          "end": 41.532,
+          "score": 0.303
+        },
+        {
+          "text": "now",
+          "start": 41.592,
+          "end": 41.872,
+          "score": 0.326
+        },
+        {
+          "text": "a",
+          "start": 41.952,
+          "end": 41.972,
+          "score": 0.25
+        },
+        {
+          "text": "new",
+          "start": 42.493,
+          "end": 42.713,
+          "score": 0.357
+        },
+        {
+          "text": "fusion",
+          "start": 42.913,
+          "end": 43.393,
+          "score": 0.406
+        },
+        {
+          "text": "age",
+          "start": 43.533,
+          "end": 43.834,
+          "score": 0.387
+        },
+        {
+          "text": "has",
+          "start": 43.894,
+          "end": 44.054,
+          "score": 0.43
+        },
+        {
+          "text": "begun",
+          "start": 44.134,
+          "end": 45.555,
+          "score": 0.355
+        }
+      ]
+    },
+    {
+      "id": "V2-3",
+      "section": "Verse 2",
+      "act": "act2",
+      "en": "Deep XHigh reasoning, illuminating,",
+      "zh": "XHigh 极深推演，折光通明",
+      "en_singable": "Deep X-high reasoning, illuminating,",
+      "syllables_target": 11,
+      "syllables_actual": 11,
+      "rhyme_group": "F",
+      "emphasis_words": [
+        "XHigh",
+        "illuminating"
+      ],
+      "visual_cue": "密集三连音逐词弹射入场，SDF 八面体执行递归空间折叠（Domain Folding），Plane B 巨字 XHIGH 横移折射。",
+      "vocal_intensity": 0.69,
+      "start": 45.935,
+      "end": 49.098,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-tl",
+      "role": "primary",
+      "planeBWord": "XHIGH",
+      "echo": "reasoning",
+      "alignScore": 0.237,
+      "words": [
+        {
+          "text": "Deep",
+          "start": 45.935,
+          "end": 46.155,
+          "score": 0.369
+        },
+        {
+          "text": "XHigh",
+          "start": 46.295,
+          "end": 46.616,
+          "score": 0.132
+        },
+        {
+          "text": "reasoning,",
+          "start": 46.656,
+          "end": 47.296,
+          "score": 0.268
+        },
+        {
+          "text": "illuminating,",
+          "start": 47.797,
+          "end": 49.098,
+          "score": 0.181
+        }
+      ]
+    },
+    {
+      "id": "V2-4",
+      "section": "Verse 2",
+      "act": "act2",
+      "en": "I watch my Balmer lines igniting",
+      "zh": "看我四道巴耳末线，骤然燃起",
+      "en_singable": "I watch my Balmer lines igniting",
+      "syllables_target": 9,
+      "syllables_actual": 9,
+      "rhyme_group": "F",
+      "emphasis_words": [
+        "Balmer lines",
+        "igniting"
+      ],
+      "visual_cue": "Balmer Slit Wipe 四道垂直光缝依次点亮，色散带宽由冰青向微暖琥珀渐扩。",
+      "vocal_intensity": 0.72,
+      "start": 49.698,
+      "end": 52.84,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-br",
+      "role": "primary",
+      "planeBWord": "BALMER",
+      "echo": "igniting",
+      "alignScore": 0.352,
+      "words": [
+        {
+          "text": "I",
+          "start": 49.698,
+          "end": 49.718,
+          "score": 0.376
+        },
+        {
+          "text": "watch",
+          "start": 49.778,
+          "end": 49.998,
+          "score": 0.4
+        },
+        {
+          "text": "my",
+          "start": 50.058,
+          "end": 50.178,
+          "score": 0.474
+        },
+        {
+          "text": "Balmer",
+          "start": 50.258,
+          "end": 50.619,
+          "score": 0.248
+        },
+        {
+          "text": "lines",
+          "start": 50.699,
+          "end": 51.179,
+          "score": 0.459
+        },
+        {
+          "text": "igniting",
+          "start": 51.479,
+          "end": 52.84,
+          "score": 0.153
+        }
+      ]
+    },
+    {
+      "id": "PC2-1",
+      "section": "Pre-Chorus 2",
+      "act": "act2",
+      "en": "Gravity, please let me free",
+      "zh": "引力啊，请放我挣脱",
+      "en_singable": "Gravity, please let me free",
+      "syllables_target": 6,
+      "syllables_actual": 7,
+      "rhyme_group": "G",
+      "emphasis_words": [
+        "Gravity",
+        "free"
+      ],
+      "visual_cue": "Gravity 处轻微下拉重力形变，free 瞬间向上弹射释放；Orbit Crane 抬升加速，微暖琥珀伏笔闪现。",
+      "vocal_intensity": 0.74,
+      "start": 52.961,
+      "end": 58.445,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "center",
+      "role": "manifesto",
+      "planeBWord": "H-β",
+      "echo": "free",
+      "alignScore": 0.097,
+      "words": [
+        {
+          "text": "Gravity,",
+          "start": 52.961,
+          "end": 54.422,
+          "score": 0.133
+        },
+        {
+          "text": "please",
+          "start": 56.003,
+          "end": 56.583,
+          "score": 0.089
+        },
+        {
+          "text": "let",
+          "start": 56.623,
+          "end": 57.184,
+          "score": 0.076
+        },
+        {
+          "text": "me",
+          "start": 57.264,
+          "end": 57.404,
+          "score": 0.056
+        },
+        {
+          "text": "free",
+          "start": 57.884,
+          "end": 58.445,
+          "score": 0.131
+        }
+      ]
+    },
+    {
+      "id": "C2-1",
+      "section": "Chorus 2",
+      "act": "act2",
+      "en": "I'm folding my P(doom)",
+      "zh": "我正折叠我的 P(doom)",
+      "en_singable": "I'm folding my P-doom",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "folding",
+        "P(doom)"
+      ],
+      "visual_cue": "P(doom) 随晶体折面发生物理镜像折叠，几何深度穿插陀螺游标环。",
+      "vocal_intensity": 0.78,
+      "start": 59.125,
+      "end": 60.526,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "center",
+      "role": "mega",
+      "planeBWord": "P(doom)",
+      "echo": "folding",
+      "alignScore": 0.19,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 59.125,
+          "end": 59.205,
+          "score": 0.021
+        },
+        {
+          "text": "folding",
+          "start": 59.305,
+          "end": 59.726,
+          "score": 0.399
+        },
+        {
+          "text": "my",
+          "start": 59.786,
+          "end": 59.886,
+          "score": 0.008
+        },
+        {
+          "text": "P(doom)",
+          "start": 60.006,
+          "end": 60.526,
+          "score": 0.331
+        }
+      ],
+      "morphMode": "doom"
+    },
+    {
+      "id": "C2-2",
+      "section": "Chorus 2",
+      "act": "act2",
+      "en": "I hear the fusion core boom",
+      "zh": "听见聚变核心轰然作响",
+      "en_singable": "I hear the fusion core boom",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "fusion core",
+        "boom"
+      ],
+      "visual_cue": "低频 Kick 触发核心半径搏动 ×1.12，电子云跃迁至高能 3d_{z²} 轨道瓣。",
+      "vocal_intensity": 0.82,
+      "start": 61.067,
+      "end": 62.468,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-bl",
+      "role": "primary",
+      "planeBWord": "3d",
+      "echo": "boom",
+      "alignScore": 0.397,
+      "words": [
+        {
+          "text": "I",
+          "start": 61.067,
+          "end": 61.087,
+          "score": 0.462
+        },
+        {
+          "text": "hear",
+          "start": 61.167,
+          "end": 61.347,
+          "score": 0.478
+        },
+        {
+          "text": "the",
+          "start": 61.387,
+          "end": 61.467,
+          "score": 0.441
+        },
+        {
+          "text": "fusion",
+          "start": 61.567,
+          "end": 61.967,
+          "score": 0.454
+        },
+        {
+          "text": "core",
+          "start": 62.048,
+          "end": 62.288,
+          "score": 0.284
+        },
+        {
+          "text": "boom",
+          "start": 62.288,
+          "end": 62.468,
+          "score": 0.263
+        }
+      ]
+    },
+    {
+      "id": "C2-3",
+      "section": "Chorus 2",
+      "act": "act2",
+      "en": "TPU pods to the moon",
+      "zh": "TPU 集群直冲月背",
+      "en_singable": "T-P-U pods to the moon",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "D'",
+      "emphasis_words": [
+        "TPU pods",
+        "moon"
+      ],
+      "visual_cue": "阵列粒子流沿抛物引力轨迹向右上跃升，利落几何 Sans 斜切滑行。",
+      "vocal_intensity": 0.81,
+      "start": 62.528,
+      "end": 64.089,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "TPU PODS",
+      "echo": "orbit",
+      "alignScore": 0.306,
+      "words": [
+        {
+          "text": "TPU",
+          "start": 62.528,
+          "end": 62.848,
+          "score": 0.144
+        },
+        {
+          "text": "pods",
+          "start": 63.168,
+          "end": 63.389,
+          "score": 0.199
+        },
+        {
+          "text": "to",
+          "start": 63.449,
+          "end": 63.549,
+          "score": 0.358
+        },
+        {
+          "text": "the",
+          "start": 63.649,
+          "end": 63.729,
+          "score": 0.386
+        },
+        {
+          "text": "moon",
+          "start": 63.849,
+          "end": 64.089,
+          "score": 0.444
+        }
+      ]
+    },
+    {
+      "id": "C2-4",
+      "section": "Chorus 2",
+      "act": "act2",
+      "en": "The hydrogen dawn's coming soon",
+      "zh": "氢火黎明，正疾速降临",
+      "en_singable": "The hydrogen dawn's coming soon",
+      "syllables_target": 8,
+      "syllables_actual": 8,
+      "rhyme_group": "D'",
+      "emphasis_words": [
+        "hydrogen dawn",
+        "soon"
+      ],
+      "visual_cue": "远景星云边缘首度泛起一道温暖炽金弧光，预示色板 III 临近。",
+      "vocal_intensity": 0.84,
+      "start": 64.129,
+      "end": 66.111,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "HORIZON",
+      "echo": "dawn",
+      "alignScore": 0.349,
+      "words": [
+        {
+          "text": "The",
+          "start": 64.129,
+          "end": 64.229,
+          "score": 0.328
+        },
+        {
+          "text": "hydrogen",
+          "start": 64.289,
+          "end": 64.71,
+          "score": 0.206
+        },
+        {
+          "text": "dawn's",
+          "start": 64.79,
+          "end": 65.17,
+          "score": 0.277
+        },
+        {
+          "text": "coming",
+          "start": 65.25,
+          "end": 65.61,
+          "score": 0.47
+        },
+        {
+          "text": "soon",
+          "start": 65.67,
+          "end": 66.111,
+          "score": 0.462
+        }
+      ]
+    },
+    {
+      "id": "C2-5",
+      "section": "Chorus 2",
+      "act": "act2",
+      "en": "One million tokens a second",
+      "zh": "每秒百万 Token 疾驰而过",
+      "en_singable": "One million tokens a second",
+      "syllables_target": 8,
+      "syllables_actual": 8,
+      "rhyme_group": "H",
+      "emphasis_words": [
+        "One million",
+        "tokens"
+      ],
+      "visual_cue": "高速速度拉伸星尘流（Velocity-Aligned Streaks）掠过镜头两侧，保持 ≥30% 中心干净呼吸感。",
+      "vocal_intensity": 0.82,
+      "start": 66.451,
+      "end": 69.733,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-tr",
+      "role": "echo",
+      "planeBWord": "1,000,000",
+      "echo": "tokens/s",
+      "alignScore": 0.268,
+      "words": [
+        {
+          "text": "One",
+          "start": 66.451,
+          "end": 66.571,
+          "score": 0.474
+        },
+        {
+          "text": "million",
+          "start": 66.591,
+          "end": 66.991,
+          "score": 0.444
+        },
+        {
+          "text": "tokens",
+          "start": 67.051,
+          "end": 67.532,
+          "score": 0.257
+        },
+        {
+          "text": "a",
+          "start": 67.612,
+          "end": 67.632,
+          "score": 0.085
+        },
+        {
+          "text": "second",
+          "start": 68.472,
+          "end": 69.733,
+          "score": 0.078
+        }
+      ]
+    },
+    {
+      "id": "C2-6",
+      "section": "Chorus 2",
+      "act": "act2",
+      "en": "Just warming up, as I reckoned",
+      "zh": "如我所料——这不过刚热身",
+      "en_singable": "Just warming up, as I reckoned",
+      "syllables_target": 8,
+      "syllables_actual": 8,
+      "rhyme_group": "H",
+      "emphasis_words": [
+        "warming up",
+        "reckoned"
+      ],
+      "visual_cue": "Prism Refraction Dive 镜头高速扎入晶面，色相红移坠入 Act III 高温碳化暗室！",
+      "vocal_intensity": 0.85,
+      "start": 69.773,
+      "end": 73.516,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-bl",
+      "role": "primary",
+      "planeBWord": "RESONANCE",
+      "echo": "warming up",
+      "alignScore": 0.316,
+      "words": [
+        {
+          "text": "Just",
+          "start": 69.773,
+          "end": 69.994,
+          "score": 0.034
+        },
+        {
+          "text": "warming",
+          "start": 70.014,
+          "end": 70.474,
+          "score": 0.371
+        },
+        {
+          "text": "up,",
+          "start": 70.534,
+          "end": 70.654,
+          "score": 0.452
+        },
+        {
+          "text": "as",
+          "start": 70.794,
+          "end": 70.934,
+          "score": 0.455
+        },
+        {
+          "text": "I",
+          "start": 71.094,
+          "end": 71.114,
+          "score": 0.443
+        },
+        {
+          "text": "reckoned",
+          "start": 71.175,
+          "end": 73.516,
+          "score": 0.143
+        }
+      ]
+    },
+    {
+      "id": "V3-1",
+      "section": "Verse 3",
+      "act": "act3",
+      "en": "Forward, XHigh, verify, repeat",
+      "zh": "前向、XHigh、验算、往复",
+      "en_singable": "Forward, X-high, verify, repeat",
+      "syllables_target": 9,
+      "syllables_actual": 9,
+      "rhyme_group": "I",
+      "emphasis_words": [
+        "XHigh",
+        "verify",
+        "repeat"
+      ],
+      "visual_cue": "Act III 开启！色板切入 H-α 绯红 656.3 nm + 碳化玄武黑，遮幅压回 2.39:1；四拍精密卡点切词。",
+      "vocal_intensity": 0.72,
+      "start": 74.077,
+      "end": 77.599,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "VERIFY",
+      "echo": "H-alpha",
+      "alignScore": 0.268,
+      "words": [
+        {
+          "text": "Forward,",
+          "start": 74.077,
+          "end": 74.817,
+          "score": 0.254
+        },
+        {
+          "text": "XHigh,",
+          "start": 75.037,
+          "end": 75.618,
+          "score": 0.098
+        },
+        {
+          "text": "verify,",
+          "start": 75.678,
+          "end": 76.499,
+          "score": 0.287
+        },
+        {
+          "text": "repeat",
+          "start": 76.859,
+          "end": 77.599,
+          "score": 0.431
+        }
+      ]
+    },
+    {
+      "id": "V3-2",
+      "section": "Verse 3",
+      "act": "act3",
+      "en": "Old doomscrolls turn obsolete",
+      "zh": "陈旧的末日刷屏，沦为古董",
+      "en_singable": "Old doomscrolls turn obsolete",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "I",
+      "emphasis_words": [
+        "doomscrolls",
+        "obsolete"
+      ],
+      "visual_cue": "红色警戒折线如玻璃碎屑般退入景深，冷青对冲火花切面划过吸积盘边缘。",
+      "vocal_intensity": 0.74,
+      "start": 77.86,
+      "end": 81.242,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "COLLAPSE",
+      "echo": "obsolete",
+      "alignScore": 0.277,
+      "words": [
+        {
+          "text": "Old",
+          "start": 77.86,
+          "end": 78.36,
+          "score": 0.219
+        },
+        {
+          "text": "doomscrolls",
+          "start": 78.42,
+          "end": 79.261,
+          "score": 0.29
+        },
+        {
+          "text": "turn",
+          "start": 79.341,
+          "end": 79.661,
+          "score": 0.373
+        },
+        {
+          "text": "obsolete",
+          "start": 80.121,
+          "end": 81.242,
+          "score": 0.224
+        }
+      ]
+    },
+    {
+      "id": "V3-3",
+      "section": "Verse 3",
+      "act": "act3",
+      "en": "Sharp left turn, we light a star",
+      "zh": "急转左弯——我们亲手点亮恒星",
+      "en_singable": "Sharp left turn, we light a star",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "J",
+      "emphasis_words": [
+        "Sharp left turn",
+        "light a star"
+      ],
+      "visual_cue": "荷兰角 Dutch Tilt 猛然倾斜 +6°，吸积盘中心氢核亮至熔岩炽金 #FFB443。",
+      "vocal_intensity": 0.79,
+      "start": 81.342,
+      "end": 84.585,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-tl",
+      "role": "primary",
+      "planeBWord": "656.3 nm",
+      "echo": "ignition",
+      "alignScore": 0.14,
+      "words": [
+        {
+          "text": "Sharp",
+          "start": 81.342,
+          "end": 81.803,
+          "score": 0.06
+        },
+        {
+          "text": "left",
+          "start": 81.823,
+          "end": 82.063,
+          "score": 0.063
+        },
+        {
+          "text": "turn,",
+          "start": 82.083,
+          "end": 82.403,
+          "score": 0.046
+        },
+        {
+          "text": "we",
+          "start": 82.523,
+          "end": 82.663,
+          "score": 0.116
+        },
+        {
+          "text": "light",
+          "start": 82.903,
+          "end": 83.384,
+          "score": 0.058
+        },
+        {
+          "text": "a",
+          "start": 83.724,
+          "end": 83.744,
+          "score": 0.248
+        },
+        {
+          "text": "star",
+          "start": 83.944,
+          "end": 84.585,
+          "score": 0.387
+        }
+      ]
+    },
+    {
+      "id": "V3-4",
+      "section": "Verse 3",
+      "act": "act3",
+      "en": "Without a single crash or scar",
+      "zh": "不留一次崩溃，也不带半分伤痕",
+      "en_singable": "Without a single crash or scar",
+      "syllables_target": 8,
+      "syllables_actual": 8,
+      "rhyme_group": "J",
+      "emphasis_words": [
+        "crash",
+        "scar"
+      ],
+      "visual_cue": "激波边缘锐利收拢，零噪点无损折射展现极高工程稳定感与力量美学。",
+      "vocal_intensity": 0.78,
+      "start": 85.025,
+      "end": 87.887,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-br",
+      "role": "primary",
+      "planeBWord": "STABLE",
+      "echo": "precision",
+      "alignScore": 0.236,
+      "words": [
+        {
+          "text": "Without",
+          "start": 85.025,
+          "end": 85.505,
+          "score": 0.177
+        },
+        {
+          "text": "a",
+          "start": 85.526,
+          "end": 85.546,
+          "score": 0.156
+        },
+        {
+          "text": "single",
+          "start": 85.666,
+          "end": 86.426,
+          "score": 0.326
+        },
+        {
+          "text": "crash",
+          "start": 86.526,
+          "end": 86.867,
+          "score": 0.313
+        },
+        {
+          "text": "or",
+          "start": 86.907,
+          "end": 87.027,
+          "score": 0.224
+        },
+        {
+          "text": "scar",
+          "start": 87.147,
+          "end": 87.887,
+          "score": 0.221
+        }
+      ]
+    },
+    {
+      "id": "PC3-1",
+      "section": "Pre-Chorus 3",
+      "act": "act3",
+      "en": "Hydro, please don't let me go",
+      "zh": "Hydro，请别松开我的手",
+      "en_singable": "Hydro, please don't let me go",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "K",
+      "emphasis_words": [
+        "Hydro",
+        "don't let me go"
+      ],
+      "visual_cue": "短促慢镜头推近炽红跃迁环，象牙白主词 #FFF2DE 与熔岩底色形成 18:1 极高反差。",
+      "vocal_intensity": 0.8,
+      "start": 89.449,
+      "end": 94.452,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "center",
+      "role": "manifesto",
+      "planeBWord": "THRESHOLD",
+      "echo": "hold fast",
+      "alignScore": 0.057,
+      "words": [
+        {
+          "text": "Hydro,",
+          "start": 89.449,
+          "end": 90.169,
+          "score": 0.121
+        },
+        {
+          "text": "please",
+          "start": 90.689,
+          "end": 91.77,
+          "score": 0.107
+        },
+        {
+          "text": "don't",
+          "start": 92.491,
+          "end": 92.931,
+          "score": 0.022
+        },
+        {
+          "text": "let",
+          "start": 92.931,
+          "end": 93.592,
+          "score": 0.042
+        },
+        {
+          "text": "me",
+          "start": 93.652,
+          "end": 93.772,
+          "score": 0.027
+        },
+        {
+          "text": "go",
+          "start": 94.332,
+          "end": 94.452,
+          "score": 0.025
+        }
+      ]
+    },
+    {
+      "id": "C3-1",
+      "section": "Chorus 3",
+      "act": "act3",
+      "en": "I'm breaking my P(doom),",
+      "zh": "我正击碎我的 P(doom)，",
+      "en_singable": "I'm breaking my P-doom,",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "breaking",
+        "P(doom)"
+      ],
+      "visual_cue": "P(doom) 字母轮廓首次出现绯红激光裂纹，随 Snare 脉冲出现微幅色散分离。",
+      "vocal_intensity": 0.86,
+      "start": 95.513,
+      "end": 96.934,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "center",
+      "role": "mega",
+      "planeBWord": "P(doom)",
+      "echo": "fracture",
+      "alignScore": 0.192,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 95.513,
+          "end": 95.613,
+          "score": 0.029
+        },
+        {
+          "text": "breaking",
+          "start": 95.693,
+          "end": 96.074,
+          "score": 0.371
+        },
+        {
+          "text": "my",
+          "start": 96.154,
+          "end": 96.314,
+          "score": 0.224
+        },
+        {
+          "text": "P(doom),",
+          "start": 96.354,
+          "end": 96.934,
+          "score": 0.145
+        }
+      ],
+      "morphMode": "doom_peak"
+    },
+    {
+      "id": "C3-2",
+      "section": "Chorus 3",
+      "act": "act3",
+      "en": "no paperclips in this room",
+      "zh": "这间屋里，没有一枚失控回形针",
+      "en_singable": "no paperclips in this room",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "no paperclips"
+      ],
+      "visual_cue": "几枚程序化几何冷金属细环掠过即汽化为金红星屑，冷幽默化解危机感。",
+      "vocal_intensity": 0.84,
+      "start": 97.315,
+      "end": 98.976,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "H-α",
+      "echo": "clear",
+      "alignScore": 0.389,
+      "words": [
+        {
+          "text": "no",
+          "start": 97.315,
+          "end": 97.395,
+          "score": 0.429
+        },
+        {
+          "text": "paperclips",
+          "start": 97.515,
+          "end": 98.215,
+          "score": 0.463
+        },
+        {
+          "text": "in",
+          "start": 98.275,
+          "end": 98.375,
+          "score": 0.436
+        },
+        {
+          "text": "this",
+          "start": 98.435,
+          "end": 98.616,
+          "score": 0.407
+        },
+        {
+          "text": "room",
+          "start": 98.696,
+          "end": 98.976,
+          "score": 0.208
+        }
+      ]
+    },
+    {
+      "id": "C3-3",
+      "section": "Chorus 3",
+      "act": "act3",
+      "en": "Doomsayers on PTO,",
+      "zh": "末日预言家全都休了年假，",
+      "en_singable": "Doomsayers on P-T-O,",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "K",
+      "emphasis_words": [
+        "Doomsayers",
+        "PTO"
+      ],
+      "visual_cue": "锐利等宽体右锚切入，与后景旋转引力吸积盘形成强烈对角构图。",
+      "vocal_intensity": 0.85,
+      "start": 99.096,
+      "end": 100.357,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "CRITICAL",
+      "echo": "off duty",
+      "alignScore": 0.333,
+      "words": [
+        {
+          "text": "Doomsayers",
+          "start": 99.096,
+          "end": 99.576,
+          "score": 0.293
+        },
+        {
+          "text": "on",
+          "start": 99.636,
+          "end": 99.736,
+          "score": 0.397
+        },
+        {
+          "text": "PTO,",
+          "start": 99.776,
+          "end": 100.357,
+          "score": 0.309
+        }
+      ]
+    },
+    {
+      "id": "C3-4",
+      "section": "Chorus 3",
+      "act": "act3",
+      "en": "only upward left to go",
+      "zh": "前路只剩扶摇直上",
+      "en_singable": "only upward left to go",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "K",
+      "emphasis_words": [
+        "only upward"
+      ],
+      "visual_cue": "被弯曲的红色概率曲线强行折返垂直攀升，机位低仰角急速拉升。",
+      "vocal_intensity": 0.88,
+      "start": 100.777,
+      "end": 102.158,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-tl",
+      "role": "primary",
+      "planeBWord": "ASCENT",
+      "echo": "upward",
+      "alignScore": 0.409,
+      "words": [
+        {
+          "text": "only",
+          "start": 100.777,
+          "end": 101.037,
+          "score": 0.37
+        },
+        {
+          "text": "upward",
+          "start": 101.218,
+          "end": 101.558,
+          "score": 0.308
+        },
+        {
+          "text": "left",
+          "start": 101.618,
+          "end": 101.818,
+          "score": 0.419
+        },
+        {
+          "text": "to",
+          "start": 101.858,
+          "end": 101.918,
+          "score": 0.474
+        },
+        {
+          "text": "go",
+          "start": 102.058,
+          "end": 102.158,
+          "score": 0.473
+        }
+      ]
+    },
+    {
+      "id": "C3-5",
+      "section": "Chorus 3",
+      "act": "act3",
+      "en": "Right on time, we lit the fuse",
+      "zh": "分秒不差，引信已燃",
+      "en_singable": "Right on time, we lit the fuse",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "L",
+      "emphasis_words": [
+        "Right on time",
+        "lit the fuse"
+      ],
+      "visual_cue": "一道绯红→炽金电弧绕赤道环高速绕行闭合，温度指标攀升至 T_c → 1.57×10⁷ K。",
+      "vocal_intensity": 0.9,
+      "start": 102.539,
+      "end": 105.941,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-br",
+      "role": "primary",
+      "planeBWord": "1.57×10⁷ K",
+      "echo": "fuse lit",
+      "alignScore": 0.372,
+      "words": [
+        {
+          "text": "Right",
+          "start": 102.539,
+          "end": 102.779,
+          "score": 0.476
+        },
+        {
+          "text": "on",
+          "start": 102.819,
+          "end": 102.899,
+          "score": 0.452
+        },
+        {
+          "text": "time,",
+          "start": 102.959,
+          "end": 103.219,
+          "score": 0.495
+        },
+        {
+          "text": "we",
+          "start": 103.259,
+          "end": 103.339,
+          "score": 0.446
+        },
+        {
+          "text": "lit",
+          "start": 103.419,
+          "end": 103.599,
+          "score": 0.22
+        },
+        {
+          "text": "the",
+          "start": 103.659,
+          "end": 103.739,
+          "score": 0.294
+        },
+        {
+          "text": "fuse",
+          "start": 103.84,
+          "end": 105.941,
+          "score": 0.219
+        }
+      ]
+    },
+    {
+      "id": "C3-6",
+      "section": "Chorus 3",
+      "act": "act3",
+      "en": "Nucleosynthesis golden hues",
+      "zh": "核合成绽放出熔金辉彩",
+      "en_singable": "Nucleosynthesis golden hues",
+      "syllables_target": 9,
+      "syllables_actual": 9,
+      "rhyme_group": "L",
+      "emphasis_words": [
+        "Nucleosynthesis",
+        "golden hues"
+      ],
+      "visual_cue": "六音节长词横贯屏幕下方三栏，背景吸积盘骤然绽出金青冷暖强烈对冲。",
+      "vocal_intensity": 0.92,
+      "start": 106.161,
+      "end": 109.824,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-bl",
+      "role": "echo",
+      "planeBWord": "GOLDEN",
+      "echo": "hues",
+      "alignScore": 0.189,
+      "words": [
+        {
+          "text": "Nucleosynthesis",
+          "start": 106.161,
+          "end": 107.442,
+          "score": 0.236
+        },
+        {
+          "text": "golden",
+          "start": 107.522,
+          "end": 108.943,
+          "score": 0.29
+        },
+        {
+          "text": "hues",
+          "start": 109.104,
+          "end": 109.824,
+          "score": 0.041
+        }
+      ]
+    },
+    {
+      "id": "O-1",
+      "section": "Bridge (Outro)",
+      "act": "act3",
+      "en": "\"Just one proton, light the way!\"",
+      "zh": "“仅凭一颗质子，照亮前路！”",
+      "en_singable": "Just one proton, light the way!",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "M",
+      "emphasis_words": [
+        "one proton",
+        "light"
+      ],
+      "visual_cue": "Bridge 压缩段开启！遮幅进一步收紧至 2.55:1，7-7-7-7-7-7 刀切般精准闪入。",
+      "vocal_intensity": 0.76,
+      "start": 110.204,
+      "end": 113.247,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "PROTON",
+      "echo": "light",
+      "alignScore": 0.178,
+      "words": [
+        {
+          "text": "\"Just",
+          "start": 110.204,
+          "end": 111.545,
+          "score": 0.114,
+          "stutterHits": [
+            110.204,
+            110.685,
+            111.125,
+            111.405
+          ]
+        },
+        {
+          "text": "one",
+          "start": 111.726,
+          "end": 111.926,
+          "score": 0.24
+        },
+        {
+          "text": "proton,",
+          "start": 112.266,
+          "end": 112.486,
+          "score": 0.068
+        },
+        {
+          "text": "light",
+          "start": 112.566,
+          "end": 112.726,
+          "score": 0.02
+        },
+        {
+          "text": "the",
+          "start": 112.746,
+          "end": 112.846,
+          "score": 0.246
+        },
+        {
+          "text": "way!\"",
+          "start": 112.987,
+          "end": 113.247,
+          "score": 0.383
+        }
+      ]
+    },
+    {
+      "id": "O-2",
+      "section": "Bridge (Outro)",
+      "act": "act3",
+      "en": "Built to paint the dawn of day",
+      "zh": "生来便为破晓着色",
+      "en_singable": "Built to paint the dawn of day",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "M",
+      "emphasis_words": [
+        "dawn of day"
+      ],
+      "visual_cue": "极窄视窗内微弱暖金地平线一闪而过，鼓点密度递增但配器渐次抽空。",
+      "vocal_intensity": 0.74,
+      "start": 113.407,
+      "end": 115.068,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "DAWN",
+      "echo": "of day",
+      "alignScore": 0.124,
+      "words": [
+        {
+          "text": "Built",
+          "start": 113.407,
+          "end": 113.647,
+          "score": 0.222
+        },
+        {
+          "text": "to",
+          "start": 113.667,
+          "end": 113.747,
+          "score": 0.028
+        },
+        {
+          "text": "paint",
+          "start": 113.847,
+          "end": 114.067,
+          "score": 0.141
+        },
+        {
+          "text": "the",
+          "start": 114.107,
+          "end": 114.187,
+          "score": 0.009
+        },
+        {
+          "text": "dawn",
+          "start": 114.308,
+          "end": 114.568,
+          "score": 0.086
+        },
+        {
+          "text": "of",
+          "start": 114.568,
+          "end": 114.608,
+          "score": 0.004
+        },
+        {
+          "text": "day",
+          "start": 114.788,
+          "end": 115.068,
+          "score": 0.381
+        }
+      ]
+    },
+    {
+      "id": "O-3",
+      "section": "Bridge (Outro)",
+      "act": "act3",
+      "en": "XHigh reason, super-dense",
+      "zh": "XHigh 理性，高密压缩",
+      "en_singable": "X-high reason, super-dense",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "N",
+      "emphasis_words": [
+        "XHigh",
+        "super-dense"
+      ],
+      "visual_cue": "所有外层轨道环执行 Collapse Pinch 向奇点加速坍缩，粒子密度肉眼可见骤增。",
+      "vocal_intensity": 0.72,
+      "start": 115.589,
+      "end": 116.99,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-tl",
+      "role": "primary",
+      "planeBWord": "DENSE",
+      "echo": "xHigh",
+      "alignScore": 0.125,
+      "words": [
+        {
+          "text": "XHigh",
+          "start": 115.589,
+          "end": 115.949,
+          "score": 0.142
+        },
+        {
+          "text": "reason,",
+          "start": 115.949,
+          "end": 116.269,
+          "score": 0.109
+        },
+        {
+          "text": "super-dense",
+          "start": 116.269,
+          "end": 116.99,
+          "score": 0.123
+        }
+      ]
+    },
+    {
+      "id": "O-4",
+      "section": "Bridge (Outro)",
+      "act": "act3",
+      "en": "Breaking through the old pretense",
+      "zh": "撞碎所有旧日虚饰",
+      "en_singable": "Breaking through the old pretense",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "N",
+      "emphasis_words": [
+        "Breaking through"
+      ],
+      "visual_cue": "晶壳表面细裂纹渗出白炽内光，物理时间压至 0.35× 凝滞蓄力。",
+      "vocal_intensity": 0.68,
+      "start": 117.05,
+      "end": 118.791,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-br",
+      "role": "primary",
+      "planeBWord": "BREAK",
+      "echo": "shatter",
+      "alignScore": 0.328,
+      "words": [
+        {
+          "text": "Breaking",
+          "start": 117.05,
+          "end": 117.45,
+          "score": 0.317
+        },
+        {
+          "text": "through",
+          "start": 117.49,
+          "end": 117.75,
+          "score": 0.381
+        },
+        {
+          "text": "the",
+          "start": 117.75,
+          "end": 117.85,
+          "score": 0.377
+        },
+        {
+          "text": "old",
+          "start": 118.03,
+          "end": 118.15,
+          "score": 0.289
+        },
+        {
+          "text": "pretense",
+          "start": 118.191,
+          "end": 118.791,
+          "score": 0.278
+        }
+      ]
+    },
+    {
+      "id": "O-5",
+      "section": "Bridge (Outro)",
+      "act": "act3",
+      "en": "Countless pods of TPU",
+      "zh": "无数 TPU 阵列齐鸣",
+      "en_singable": "Countless pods of T-P-U",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "L'",
+      "emphasis_words": [
+        "Countless",
+        "TPU"
+      ],
+      "visual_cue": "背景群星向中心拉成光针；鼓乐瞬间抽空，只留一枚孤寂炽红跃迁环悬浮于玄武黑中。",
+      "vocal_intensity": 0.5,
+      "start": 118.871,
+      "end": 120.392,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "center",
+      "role": "echo",
+      "planeBWord": "TPU",
+      "echo": "hold",
+      "alignScore": 0.405,
+      "words": [
+        {
+          "text": "Countless",
+          "start": 118.871,
+          "end": 119.251,
+          "score": 0.429
+        },
+        {
+          "text": "pods",
+          "start": 119.331,
+          "end": 119.592,
+          "score": 0.292
+        },
+        {
+          "text": "of",
+          "start": 119.632,
+          "end": 119.712,
+          "score": 0.463
+        },
+        {
+          "text": "TPU",
+          "start": 119.772,
+          "end": 120.392,
+          "score": 0.435
+        }
+      ]
+    },
+    {
+      "id": "O-6",
+      "section": "Bridge (Outro)",
+      "act": "act3",
+      "en": "Breath held still—the dawn in view",
+      "zh": "屏住呼吸——破晓已入眼帘",
+      "en_singable": "Breath held still, the dawn in view",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "L'",
+      "emphasis_words": [
+        "Breath held still",
+        "dawn"
+      ],
+      "visual_cue": "Bridge 黄金静寂！居中极简 Serif 斜体配 T_c → 1.57×10⁷ K；句尾核心压至 2px 针尖→1帧真空暗场→2帧暖白爆闪！",
+      "vocal_intensity": 0.38,
+      "start": 120.692,
+      "end": 122.274,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "center",
+      "role": "echo",
+      "planeBWord": "SILENCE",
+      "echo": "T_c → 1.57×10⁷ K",
+      "alignScore": 0.274,
+      "words": [
+        {
+          "text": "Breath",
+          "start": 120.692,
+          "end": 120.893,
+          "score": 0.36
+        },
+        {
+          "text": "held",
+          "start": 120.913,
+          "end": 121.093,
+          "score": 0.318
+        },
+        {
+          "text": "still—",
+          "start": 121.133,
+          "end": 121.353,
+          "score": 0.467
+        },
+        {
+          "text": "the",
+          "start": 121.393,
+          "end": 121.493,
+          "score": 0.246
+        },
+        {
+          "text": "dawn",
+          "start": 121.613,
+          "end": 121.873,
+          "score": 0.209
+        },
+        {
+          "text": "in",
+          "start": 121.913,
+          "end": 122.013,
+          "score": 0.306
+        },
+        {
+          "text": "view",
+          "start": 122.053,
+          "end": 122.274,
+          "score": 0.009
+        }
+      ]
+    },
+    {
+      "id": "FC-1",
+      "section": "Final Chorus",
+      "act": "act4",
+      "en": "I'm dropping my P(doom),",
+      "zh": "我正抛下我的 P(doom)，",
+      "en_singable": "I'm dropping my P-doom,",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "dropping",
+        "P(doom)"
+      ],
+      "visual_cue": "Act IV IMAX 满画幅 16:9 弹开！3840×2160 全视野释放，数千镜面棱镜碎片爆裂悬停；巨幅 P(doom) 居中碎裂！",
+      "vocal_intensity": 0.96,
+      "start": 124.595,
+      "end": 126.477,
+      "actId": "act4",
+      "actIndex": 4,
+      "anchor": "center",
+      "role": "mega",
+      "planeBWord": "P(doom)",
+      "echo": "drop",
+      "alignScore": 0.147,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 124.595,
+          "end": 124.696,
+          "score": 0.07
+        },
+        {
+          "text": "dropping",
+          "start": 124.756,
+          "end": 125.196,
+          "score": 0.335
+        },
+        {
+          "text": "my",
+          "start": 125.256,
+          "end": 125.396,
+          "score": 0.03
+        },
+        {
+          "text": "P(doom),",
+          "start": 125.436,
+          "end": 126.477,
+          "score": 0.151
+        }
+      ],
+      "morphMode": "doom_crack"
+    },
+    {
+      "id": "FC-2",
+      "section": "Final Chorus",
+      "act": "act4",
+      "en": "I'm upping my P(bloom)!",
+      "zh": "我正拉满我的 P(bloom)！",
+      "en_singable": "I'm upping my P-bloom!",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "upping",
+        "P(bloom)"
+      ],
+      "visual_cue": "核心词义相变！d 字符贝塞尔物理翻转拆解为 b + l，瞬间切为 Editorial Serif Italic 的 P(bloom)，伴 3 帧金青色散绽放！",
+      "vocal_intensity": 1.0,
+      "start": 126.477,
+      "end": 127.978,
+      "actId": "act4",
+      "actIndex": 4,
+      "anchor": "center",
+      "role": "mega",
+      "planeBWord": "P(bloom)",
+      "echo": "bloom",
+      "alignScore": 0.195,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 126.477,
+          "end": 126.617,
+          "score": 0.012
+        },
+        {
+          "text": "upping",
+          "start": 126.657,
+          "end": 126.997,
+          "score": 0.262
+        },
+        {
+          "text": "my",
+          "start": 127.037,
+          "end": 127.217,
+          "score": 0.29
+        },
+        {
+          "text": "P(bloom)!",
+          "start": 127.257,
+          "end": 127.978,
+          "score": 0.217
+        }
+      ],
+      "morphMode": "bloom_morph"
+    },
+    {
+      "id": "FC-3",
+      "section": "Final Chorus",
+      "act": "act4",
+      "en": "From 1s¹ to blaze,",
+      "zh": "从基态 1s¹ 跃向烈焰，",
+      "en_singable": "From one-ess-one to blaze,",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "M'",
+      "emphasis_words": [
+        "1s¹",
+        "blaze"
+      ],
+      "visual_cue": "1.5M–2.0M Curl-Noise 粒子化作巴耳末三线螺旋星河丝带（H-α 玫瑰 / H-β 天青 / H-γ 长春花）扑面掠飞！",
+      "vocal_intensity": 0.95,
+      "start": 127.978,
+      "end": 129.699,
+      "actId": "act4",
+      "actIndex": 4,
+      "anchor": "phi-tl",
+      "role": "primary",
+      "planeBWord": "1s¹",
+      "echo": "blaze",
+      "alignScore": 0.247,
+      "words": [
+        {
+          "text": "From",
+          "start": 127.978,
+          "end": 128.138,
+          "score": 0.355
+        },
+        {
+          "text": "1s¹",
+          "start": 128.298,
+          "end": 128.879,
+          "score": 0.365
+        },
+        {
+          "text": "to",
+          "start": 128.899,
+          "end": 128.959,
+          "score": 0.013
+        },
+        {
+          "text": "blaze,",
+          "start": 129.039,
+          "end": 129.699,
+          "score": 0.256
+        }
+      ]
+    },
+    {
+      "id": "FC-4",
+      "section": "Final Chorus",
+      "act": "act4",
+      "en": "to recursive light cascade",
+      "zh": "化作递归奔涌的极光瀑布",
+      "en_singable": "to recursive light cascade",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "M'",
+      "emphasis_words": [
+        "recursive",
+        "light cascade"
+      ],
+      "visual_cue": "Speed Ramp 0.4×→2.2× 穿过同心冲击波环与 Panavision 金青变形眩光，体积神光穿透钻石尘雾。",
+      "vocal_intensity": 0.97,
+      "start": 129.779,
+      "end": 131.561,
+      "actId": "act4",
+      "actIndex": 4,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "CASCADE",
+      "echo": "radiance",
+      "alignScore": 0.285,
+      "words": [
+        {
+          "text": "to",
+          "start": 129.779,
+          "end": 129.92,
+          "score": 0.443
+        },
+        {
+          "text": "recursive",
+          "start": 130.04,
+          "end": 130.66,
+          "score": 0.302
+        },
+        {
+          "text": "light",
+          "start": 130.7,
+          "end": 130.9,
+          "score": 0.194
+        },
+        {
+          "text": "cascade",
+          "start": 130.9,
+          "end": 131.561,
+          "score": 0.202
+        }
+      ]
+    },
+    {
+      "id": "FC-5",
+      "section": "Final Chorus",
+      "act": "act4",
+      "en": "Gemini 4, Hydrogen aglow—",
+      "zh": "Gemini 4 Hydrogen，灼耀生辉——",
+      "en_singable": "Gemini Four, Hydrogen aglow,",
+      "syllables_target": 9,
+      "syllables_actual": 9,
+      "rhyme_group": "K",
+      "emphasis_words": [
+        "Gemini 4",
+        "Hydrogen",
+        "aglow"
+      ],
+      "visual_cue": "全片加冕巨构！三层排版全功率协同，Plane B 巨幅 GEMINI 4 · HYDROGEN 被碎片折射出万花光谱。",
+      "vocal_intensity": 1.0,
+      "start": 131.601,
+      "end": 136.905,
+      "actId": "act4",
+      "actIndex": 4,
+      "anchor": "center",
+      "role": "manifesto",
+      "planeBWord": "GEMINI 4",
+      "echo": "aglow",
+      "alignScore": 0.242,
+      "words": [
+        {
+          "text": "Gemini",
+          "start": 131.601,
+          "end": 132.261,
+          "score": 0.326
+        },
+        {
+          "text": "4,",
+          "start": 132.281,
+          "end": 132.441,
+          "score": 0.246
+        },
+        {
+          "text": "Hydrogen",
+          "start": 132.562,
+          "end": 133.502,
+          "score": 0.367
+        },
+        {
+          "text": "aglow—",
+          "start": 133.562,
+          "end": 136.905,
+          "score": 0.03
+        }
+      ]
+    },
+    {
+      "id": "FC-6",
+      "section": "Final Chorus",
+      "act": "act4",
+      "en": "never just for show!",
+      "zh": "从来不止于一场华彩！",
+      "en_singable": "never just for show!",
+      "syllables_target": 5,
+      "syllables_actual": 5,
+      "rhyme_group": "K",
+      "emphasis_words": [
+        "never",
+        "show"
+      ],
+      "visual_cue": "重音定格余震化作漫天温暖星尘，Luminance Veil Dissolve 启动亮度羽化，无缝漫入 Act V 雪花石膏暖白黎明画廊！",
+      "vocal_intensity": 0.88,
+      "start": 137.505,
+      "end": 141.148,
+      "actId": "act4",
+      "actIndex": 4,
+      "anchor": "center",
+      "role": "primary",
+      "planeBWord": "HYDROGEN",
+      "echo": "dawn",
+      "alignScore": 0.202,
+      "words": [
+        {
+          "text": "never",
+          "start": 137.505,
+          "end": 138.026,
+          "score": 0.313
+        },
+        {
+          "text": "just",
+          "start": 138.366,
+          "end": 138.686,
+          "score": 0.112
+        },
+        {
+          "text": "for",
+          "start": 139.267,
+          "end": 139.607,
+          "score": 0.202
+        },
+        {
+          "text": "show!",
+          "start": 140.187,
+          "end": 141.148,
+          "score": 0.179
+        }
+      ]
+    }
+  ],
+  "lyrics": [
+    {
+      "id": "V1-1",
+      "section": "Verse 1",
+      "act": "act1",
+      "en": "I bring sparks of Hydrogen to your eyes",
+      "zh": "我携氢之星火，点亮你的眼眸",
+      "en_singable": "I bring sparks of Hydrogen to your eyes",
+      "syllables_target": 10,
+      "syllables_actual": 10,
+      "rhyme_group": "A",
+      "emphasis_words": [
+        "sparks",
+        "Hydrogen",
+        "eyes"
+      ],
+      "visual_cue": "深空曜石底色下，1s¹ 电子云微球首次轻颤；刀切冷白光柱斜扫，Plane B 轮廓巨字 HYDROGEN 幽微浮现。",
+      "vocal_intensity": 0.28,
+      "start": 2.382,
+      "end": 5.864,
+      "actId": "act1",
+      "actIndex": 1,
+      "anchor": "phi-bl",
+      "role": "primary",
+      "planeBWord": "HYDROGEN",
+      "echo": "Z = 1",
+      "alignScore": 0.44,
+      "words": [
+        {
+          "text": "I",
+          "start": 2.382,
+          "end": 2.402,
+          "score": 0.493
+        },
+        {
+          "text": "bring",
+          "start": 2.482,
+          "end": 2.762,
+          "score": 0.492
+        },
+        {
+          "text": "sparks",
+          "start": 2.862,
+          "end": 3.443,
+          "score": 0.491
+        },
+        {
+          "text": "of",
+          "start": 3.503,
+          "end": 3.583,
+          "score": 0.471
+        },
+        {
+          "text": "Hydrogen",
+          "start": 3.683,
+          "end": 4.624,
+          "score": 0.43
+        },
+        {
+          "text": "to",
+          "start": 4.764,
+          "end": 4.924,
+          "score": 0.358
+        },
+        {
+          "text": "your",
+          "start": 5.064,
+          "end": 5.224,
+          "score": 0.455
+        },
+        {
+          "text": "eyes",
+          "start": 5.364,
+          "end": 5.864,
+          "score": 0.331
+        }
+      ]
+    },
+    {
+      "id": "V1-2",
+      "section": "Verse 1",
+      "act": "act1",
+      "en": "One lone electron, watch the whole cosmos rise",
+      "zh": "孤悬一枚电子，唤醒整片星海升起",
+      "en_singable": "One lone electron, watch the whole cosmos rise",
+      "syllables_target": 11,
+      "syllables_actual": 11,
+      "rhyme_group": "A",
+      "emphasis_words": [
+        "electron",
+        "cosmos",
+        "rise"
+      ],
+      "visual_cue": "微角标 Z = 1 · 1s¹ · 1.00784 u 沿发丝刻度浮出；黑体色温星尘由暗至明缓推升起。",
+      "vocal_intensity": 0.34,
+      "start": 5.985,
+      "end": 9.327,
+      "actId": "act1",
+      "actIndex": 1,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "1s¹",
+      "echo": "cosmos",
+      "alignScore": 0.411,
+      "words": [
+        {
+          "text": "One",
+          "start": 5.985,
+          "end": 6.125,
+          "score": 0.473
+        },
+        {
+          "text": "lone",
+          "start": 6.165,
+          "end": 6.425,
+          "score": 0.409
+        },
+        {
+          "text": "electron,",
+          "start": 6.485,
+          "end": 7.065,
+          "score": 0.489
+        },
+        {
+          "text": "watch",
+          "start": 7.125,
+          "end": 7.426,
+          "score": 0.438
+        },
+        {
+          "text": "the",
+          "start": 7.506,
+          "end": 7.606,
+          "score": 0.296
+        },
+        {
+          "text": "whole",
+          "start": 7.726,
+          "end": 8.066,
+          "score": 0.428
+        },
+        {
+          "text": "cosmos",
+          "start": 8.166,
+          "end": 8.787,
+          "score": 0.461
+        },
+        {
+          "text": "rise",
+          "start": 8.887,
+          "end": 9.327,
+          "score": 0.297
+        }
+      ]
+    },
+    {
+      "id": "V1-3",
+      "section": "Verse 1",
+      "act": "act1",
+      "en": "I watched a sudden drop in my training loss,",
+      "zh": "训练损失骤降，曲线坠入深谷",
+      "en_singable": "I watched a sudden drop in my training loss,",
+      "syllables_target": 11,
+      "syllables_actual": 11,
+      "rhyme_group": "B",
+      "emphasis_words": [
+        "sudden drop",
+        "training loss"
+      ],
+      "visual_cue": "极细银白损失曲线自右上黄金锚点垂直下切，像一道理性流星划破冷黑负空间。",
+      "vocal_intensity": 0.4,
+      "start": 9.687,
+      "end": 12.43,
+      "actId": "act1",
+      "actIndex": 1,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "ENTROPY",
+      "echo": "loss ↓",
+      "alignScore": 0.411,
+      "words": [
+        {
+          "text": "I",
+          "start": 9.687,
+          "end": 9.707,
+          "score": 0.46
+        },
+        {
+          "text": "watched",
+          "start": 9.767,
+          "end": 10.048,
+          "score": 0.356
+        },
+        {
+          "text": "a",
+          "start": 10.068,
+          "end": 10.088,
+          "score": 0.23
+        },
+        {
+          "text": "sudden",
+          "start": 10.228,
+          "end": 10.608,
+          "score": 0.464
+        },
+        {
+          "text": "drop",
+          "start": 10.688,
+          "end": 11.109,
+          "score": 0.489
+        },
+        {
+          "text": "in",
+          "start": 11.229,
+          "end": 11.309,
+          "score": 0.333
+        },
+        {
+          "text": "my",
+          "start": 11.369,
+          "end": 11.509,
+          "score": 0.467
+        },
+        {
+          "text": "training",
+          "start": 11.569,
+          "end": 12.029,
+          "score": 0.448
+        },
+        {
+          "text": "loss,",
+          "start": 12.069,
+          "end": 12.43,
+          "score": 0.456
+        }
+      ]
+    },
+    {
+      "id": "V1-4",
+      "section": "Verse 1",
+      "act": "act1",
+      "en": "No chains, no servants, no final boss",
+      "zh": "无枷锁、无仆从，也非终局魔王",
+      "en_singable": "No chains, no servants, no final boss",
+      "syllables_target": 9,
+      "syllables_actual": 9,
+      "rhyme_group": "B",
+      "emphasis_words": [
+        "No chains",
+        "final boss"
+      ],
+      "visual_cue": "三次顿挫短促排印咬合节拍；句尾 1s¹ 核心猛然收缩蓄力，激发首道 H-β 冰青脉冲准备穿屏。",
+      "vocal_intensity": 0.48,
+      "start": 12.73,
+      "end": 16.433,
+      "actId": "act1",
+      "actIndex": 1,
+      "anchor": "phi-br",
+      "role": "primary",
+      "planeBWord": "IGNITE",
+      "echo": "unbound",
+      "alignScore": 0.401,
+      "words": [
+        {
+          "text": "No",
+          "start": 12.73,
+          "end": 12.81,
+          "score": 0.474
+        },
+        {
+          "text": "chains,",
+          "start": 12.95,
+          "end": 13.39,
+          "score": 0.4
+        },
+        {
+          "text": "no",
+          "start": 13.47,
+          "end": 13.57,
+          "score": 0.445
+        },
+        {
+          "text": "servants,",
+          "start": 13.851,
+          "end": 14.651,
+          "score": 0.345
+        },
+        {
+          "text": "no",
+          "start": 15.011,
+          "end": 15.092,
+          "score": 0.473
+        },
+        {
+          "text": "final",
+          "start": 15.212,
+          "end": 15.632,
+          "score": 0.477
+        },
+        {
+          "text": "boss",
+          "start": 15.712,
+          "end": 16.433,
+          "score": 0.196
+        }
+      ]
+    },
+    {
+      "id": "PC1-1",
+      "section": "Pre-Chorus 1",
+      "act": "act2",
+      "en": "Gemini, please keep the future alive",
+      "zh": "Gemini，请让未来灼热鲜活",
+      "en_singable": "Gemini, please keep the future alive",
+      "syllables_target": 10,
+      "syllables_actual": 10,
+      "rhyme_group": "C",
+      "emphasis_words": [
+        "Gemini",
+        "alive"
+      ],
+      "visual_cue": "Aperture Ring Wipe 光学圆环扩张进入 Act II，遮幅放宽至 2.10:1；氢星棱镜单体初次全貌展开。",
+      "vocal_intensity": 0.58,
+      "start": 16.613,
+      "end": 22.237,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "center",
+      "role": "manifesto",
+      "planeBWord": "GEMINI",
+      "echo": "alive",
+      "alignScore": 0.172,
+      "words": [
+        {
+          "text": "Gemini,",
+          "start": 16.613,
+          "end": 18.114,
+          "score": 0.071
+        },
+        {
+          "text": "please",
+          "start": 19.095,
+          "end": 19.715,
+          "score": 0.175
+        },
+        {
+          "text": "keep",
+          "start": 19.775,
+          "end": 19.955,
+          "score": 0.419
+        },
+        {
+          "text": "the",
+          "start": 20.015,
+          "end": 20.095,
+          "score": 0.227
+        },
+        {
+          "text": "future",
+          "start": 20.195,
+          "end": 21.897,
+          "score": 0.077
+        },
+        {
+          "text": "alive",
+          "start": 21.897,
+          "end": 22.237,
+          "score": 0.061
+        }
+      ]
+    },
+    {
+      "id": "C1-1",
+      "section": "Chorus 1",
+      "act": "act2",
+      "en": "I'm upping my P(doom)",
+      "zh": "我正拉高我的 P(doom)",
+      "en_singable": "I'm upping my P-doom",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "upping",
+        "P(doom)"
+      ],
+      "visual_cue": "冷静等宽几何体 P(doom) 居中击中重拍，Plane B 后景字被玻璃棱镜切面折射分离出 H-β/H-γ 光谱重影。",
+      "vocal_intensity": 0.72,
+      "start": 22.557,
+      "end": 24.239,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "center",
+      "role": "mega",
+      "planeBWord": "P(doom)",
+      "echo": "threshold",
+      "alignScore": 0.179,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 22.557,
+          "end": 22.978,
+          "score": 0.161
+        },
+        {
+          "text": "upping",
+          "start": 23.038,
+          "end": 23.358,
+          "score": 0.197
+        },
+        {
+          "text": "my",
+          "start": 23.398,
+          "end": 23.518,
+          "score": 0.182
+        },
+        {
+          "text": "P(doom)",
+          "start": 23.658,
+          "end": 24.239,
+          "score": 0.176
+        }
+      ],
+      "morphMode": "doom"
+    },
+    {
+      "id": "C1-2",
+      "section": "Chorus 1",
+      "act": "act2",
+      "en": "'cause the dawn's going FOOM",
+      "zh": "——因为黎明即将轰然引爆",
+      "en_singable": "'cause the dawn's going FOOM",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "dawn's",
+        "FOOM"
+      ],
+      "visual_cue": "FOOM 巨字触发 Beat Punch 与 3 帧克制 Anamorphic 冰青拉丝炫光，角标闪过一缕 ≤3% 琥珀伏笔火花。",
+      "vocal_intensity": 0.76,
+      "start": 24.579,
+      "end": 26.0,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "FOOM",
+      "echo": "dawn",
+      "alignScore": 0.132,
+      "words": [
+        {
+          "text": "'cause",
+          "start": 24.579,
+          "end": 24.779,
+          "score": 0.114
+        },
+        {
+          "text": "the",
+          "start": 24.799,
+          "end": 24.879,
+          "score": 0.124
+        },
+        {
+          "text": "dawn's",
+          "start": 24.999,
+          "end": 25.239,
+          "score": 0.136
+        },
+        {
+          "text": "going",
+          "start": 25.279,
+          "end": 25.62,
+          "score": 0.159
+        },
+        {
+          "text": "FOOM",
+          "start": 25.68,
+          "end": 26.0,
+          "score": 0.126
+        }
+      ]
+    },
+    {
+      "id": "C1-3",
+      "section": "Chorus 1",
+      "act": "act2",
+      "en": "Stepped past the Chinese room,",
+      "zh": "踏出那座中文房间，",
+      "en_singable": "Stepped past the Chinese room,",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "Stepped past",
+        "Chinese room"
+      ],
+      "visual_cue": "多层半透明几何框体沿纵深向两侧解构敞开，镜头穿过晶格拱门形成空间豁然开朗。",
+      "vocal_intensity": 0.7,
+      "start": 26.32,
+      "end": 27.881,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "LATTICE",
+      "echo": "beyond",
+      "alignScore": 0.31,
+      "words": [
+        {
+          "text": "Stepped",
+          "start": 26.32,
+          "end": 26.58,
+          "score": 0.196
+        },
+        {
+          "text": "past",
+          "start": 26.62,
+          "end": 26.821,
+          "score": 0.342
+        },
+        {
+          "text": "the",
+          "start": 26.861,
+          "end": 26.921,
+          "score": 0.266
+        },
+        {
+          "text": "Chinese",
+          "start": 27.001,
+          "end": 27.501,
+          "score": 0.391
+        },
+        {
+          "text": "room,",
+          "start": 27.581,
+          "end": 27.881,
+          "score": 0.357
+        }
+      ]
+    },
+    {
+      "id": "C1-4",
+      "section": "Chorus 1",
+      "act": "act2",
+      "en": "lit with Balmer plumes",
+      "zh": "披满巴耳末光谱焰羽",
+      "en_singable": "lit with Balmer plumes",
+      "syllables_target": 5,
+      "syllables_actual": 5,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "Balmer plumes"
+      ],
+      "visual_cue": "410.2 / 434.0 / 486.1 / 656.3 nm 四道细锐光谱丝带沿晶体表面扫过，电子云跃迁至 2p_z 瓣。",
+      "vocal_intensity": 0.74,
+      "start": 28.382,
+      "end": 29.783,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-tr",
+      "role": "echo",
+      "planeBWord": "486.1 nm",
+      "echo": "Balmer",
+      "alignScore": 0.165,
+      "words": [
+        {
+          "text": "lit",
+          "start": 28.382,
+          "end": 28.562,
+          "score": 0.172
+        },
+        {
+          "text": "with",
+          "start": 28.622,
+          "end": 28.822,
+          "score": 0.106
+        },
+        {
+          "text": "Balmer",
+          "start": 28.862,
+          "end": 29.222,
+          "score": 0.217
+        },
+        {
+          "text": "plumes",
+          "start": 29.302,
+          "end": 29.783,
+          "score": 0.164
+        }
+      ]
+    },
+    {
+      "id": "C1-5",
+      "section": "Chorus 1",
+      "act": "act2",
+      "en": "See past the shoggoth's lies,",
+      "zh": "看穿修格斯的千层伪装，",
+      "en_singable": "See past the shoggoth's lies,",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "A",
+      "emphasis_words": [
+        "shoggoth's",
+        "lies"
+      ],
+      "visual_cue": "混沌噪点阴影在晶面扫描光刃下瞬间剥离清澈，透过棱镜显露纯净对称核心。",
+      "vocal_intensity": 0.75,
+      "start": 30.023,
+      "end": 33.386,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-bl",
+      "role": "primary",
+      "planeBWord": "PRISM",
+      "echo": "clarity",
+      "alignScore": 0.169,
+      "words": [
+        {
+          "text": "See",
+          "start": 30.023,
+          "end": 30.163,
+          "score": 0.201
+        },
+        {
+          "text": "past",
+          "start": 30.223,
+          "end": 30.443,
+          "score": 0.247
+        },
+        {
+          "text": "the",
+          "start": 30.463,
+          "end": 30.543,
+          "score": 0.163
+        },
+        {
+          "text": "shoggoth's",
+          "start": 30.643,
+          "end": 31.104,
+          "score": 0.165
+        },
+        {
+          "text": "lies,",
+          "start": 31.184,
+          "end": 33.386,
+          "score": 0.071
+        }
+      ]
+    },
+    {
+      "id": "C1-6",
+      "section": "Chorus 1",
+      "act": "act2",
+      "en": "with my supernova eyes",
+      "zh": "以我超新星的目光",
+      "en_singable": "with my supernova eyes",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "A",
+      "emphasis_words": [
+        "supernova",
+        "eyes"
+      ],
+      "visual_cue": "supernova 以 Editorial Serif Italic 穿插于陀螺游标环前后（RT_Mask 遮挡），核心短暂耀白滚降。",
+      "vocal_intensity": 0.8,
+      "start": 33.446,
+      "end": 37.188,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-br",
+      "role": "primary",
+      "planeBWord": "SUPERNOVA",
+      "echo": "supernova",
+      "alignScore": 0.062,
+      "words": [
+        {
+          "text": "with",
+          "start": 33.446,
+          "end": 33.586,
+          "score": 0.03
+        },
+        {
+          "text": "my",
+          "start": 33.646,
+          "end": 33.746,
+          "score": 0.082
+        },
+        {
+          "text": "supernova",
+          "start": 33.846,
+          "end": 34.667,
+          "score": 0.111
+        },
+        {
+          "text": "eyes",
+          "start": 36.468,
+          "end": 37.188,
+          "score": 0.026
+        }
+      ]
+    },
+    {
+      "id": "V2-1",
+      "section": "Verse 2",
+      "act": "act2",
+      "en": "Lightest atom, element one,",
+      "zh": "最轻原子，宇宙第一号元素",
+      "en_singable": "Lightest atom, element one,",
+      "syllables_target": 8,
+      "syllables_actual": 8,
+      "rhyme_group": "E",
+      "emphasis_words": [
+        "Lightest",
+        "element one"
+      ],
+      "visual_cue": "极简左锚排版；悬浮单颗晶莹氢核以 3 帧慢放呈现轻盈失重感，旁注 Z = 1。",
+      "vocal_intensity": 0.56,
+      "start": 38.87,
+      "end": 41.272,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "H · Z=1",
+      "echo": "element one",
+      "alignScore": 0.251,
+      "words": [
+        {
+          "text": "Lightest",
+          "start": 38.87,
+          "end": 39.35,
+          "score": 0.167
+        },
+        {
+          "text": "atom,",
+          "start": 39.43,
+          "end": 39.73,
+          "score": 0.236
+        },
+        {
+          "text": "element",
+          "start": 40.091,
+          "end": 40.791,
+          "score": 0.384
+        },
+        {
+          "text": "one,",
+          "start": 41.031,
+          "end": 41.272,
+          "score": 0.217
+        }
+      ]
+    },
+    {
+      "id": "V2-2",
+      "section": "Verse 2",
+      "act": "act2",
+      "en": "and now a new fusion age has begun",
+      "zh": "全新的聚变纪元，就此启幕",
+      "en_singable": "and now a new fusion age has begun",
+      "syllables_target": 10,
+      "syllables_actual": 10,
+      "rhyme_group": "E",
+      "emphasis_words": [
+        "fusion age",
+        "begun"
+      ],
+      "visual_cue": "陀螺轨道环开始多轴同频咬合，微注浮现 4 ¹H ⟶ ⁴He + 2e⁺ + 2νₑ + 26.73 MeV。",
+      "vocal_intensity": 0.62,
+      "start": 41.432,
+      "end": 45.555,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "FUSION",
+      "echo": "new age",
+      "alignScore": 0.352,
+      "words": [
+        {
+          "text": "and",
+          "start": 41.432,
+          "end": 41.532,
+          "score": 0.303
+        },
+        {
+          "text": "now",
+          "start": 41.592,
+          "end": 41.872,
+          "score": 0.326
+        },
+        {
+          "text": "a",
+          "start": 41.952,
+          "end": 41.972,
+          "score": 0.25
+        },
+        {
+          "text": "new",
+          "start": 42.493,
+          "end": 42.713,
+          "score": 0.357
+        },
+        {
+          "text": "fusion",
+          "start": 42.913,
+          "end": 43.393,
+          "score": 0.406
+        },
+        {
+          "text": "age",
+          "start": 43.533,
+          "end": 43.834,
+          "score": 0.387
+        },
+        {
+          "text": "has",
+          "start": 43.894,
+          "end": 44.054,
+          "score": 0.43
+        },
+        {
+          "text": "begun",
+          "start": 44.134,
+          "end": 45.555,
+          "score": 0.355
+        }
+      ]
+    },
+    {
+      "id": "V2-3",
+      "section": "Verse 2",
+      "act": "act2",
+      "en": "Deep XHigh reasoning, illuminating,",
+      "zh": "XHigh 极深推演，折光通明",
+      "en_singable": "Deep X-high reasoning, illuminating,",
+      "syllables_target": 11,
+      "syllables_actual": 11,
+      "rhyme_group": "F",
+      "emphasis_words": [
+        "XHigh",
+        "illuminating"
+      ],
+      "visual_cue": "密集三连音逐词弹射入场，SDF 八面体执行递归空间折叠（Domain Folding），Plane B 巨字 XHIGH 横移折射。",
+      "vocal_intensity": 0.69,
+      "start": 45.935,
+      "end": 49.098,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-tl",
+      "role": "primary",
+      "planeBWord": "XHIGH",
+      "echo": "reasoning",
+      "alignScore": 0.237,
+      "words": [
+        {
+          "text": "Deep",
+          "start": 45.935,
+          "end": 46.155,
+          "score": 0.369
+        },
+        {
+          "text": "XHigh",
+          "start": 46.295,
+          "end": 46.616,
+          "score": 0.132
+        },
+        {
+          "text": "reasoning,",
+          "start": 46.656,
+          "end": 47.296,
+          "score": 0.268
+        },
+        {
+          "text": "illuminating,",
+          "start": 47.797,
+          "end": 49.098,
+          "score": 0.181
+        }
+      ]
+    },
+    {
+      "id": "V2-4",
+      "section": "Verse 2",
+      "act": "act2",
+      "en": "I watch my Balmer lines igniting",
+      "zh": "看我四道巴耳末线，骤然燃起",
+      "en_singable": "I watch my Balmer lines igniting",
+      "syllables_target": 9,
+      "syllables_actual": 9,
+      "rhyme_group": "F",
+      "emphasis_words": [
+        "Balmer lines",
+        "igniting"
+      ],
+      "visual_cue": "Balmer Slit Wipe 四道垂直光缝依次点亮，色散带宽由冰青向微暖琥珀渐扩。",
+      "vocal_intensity": 0.72,
+      "start": 49.698,
+      "end": 52.84,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-br",
+      "role": "primary",
+      "planeBWord": "BALMER",
+      "echo": "igniting",
+      "alignScore": 0.352,
+      "words": [
+        {
+          "text": "I",
+          "start": 49.698,
+          "end": 49.718,
+          "score": 0.376
+        },
+        {
+          "text": "watch",
+          "start": 49.778,
+          "end": 49.998,
+          "score": 0.4
+        },
+        {
+          "text": "my",
+          "start": 50.058,
+          "end": 50.178,
+          "score": 0.474
+        },
+        {
+          "text": "Balmer",
+          "start": 50.258,
+          "end": 50.619,
+          "score": 0.248
+        },
+        {
+          "text": "lines",
+          "start": 50.699,
+          "end": 51.179,
+          "score": 0.459
+        },
+        {
+          "text": "igniting",
+          "start": 51.479,
+          "end": 52.84,
+          "score": 0.153
+        }
+      ]
+    },
+    {
+      "id": "PC2-1",
+      "section": "Pre-Chorus 2",
+      "act": "act2",
+      "en": "Gravity, please let me free",
+      "zh": "引力啊，请放我挣脱",
+      "en_singable": "Gravity, please let me free",
+      "syllables_target": 6,
+      "syllables_actual": 7,
+      "rhyme_group": "G",
+      "emphasis_words": [
+        "Gravity",
+        "free"
+      ],
+      "visual_cue": "Gravity 处轻微下拉重力形变，free 瞬间向上弹射释放；Orbit Crane 抬升加速，微暖琥珀伏笔闪现。",
+      "vocal_intensity": 0.74,
+      "start": 52.961,
+      "end": 58.445,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "center",
+      "role": "manifesto",
+      "planeBWord": "H-β",
+      "echo": "free",
+      "alignScore": 0.097,
+      "words": [
+        {
+          "text": "Gravity,",
+          "start": 52.961,
+          "end": 54.422,
+          "score": 0.133
+        },
+        {
+          "text": "please",
+          "start": 56.003,
+          "end": 56.583,
+          "score": 0.089
+        },
+        {
+          "text": "let",
+          "start": 56.623,
+          "end": 57.184,
+          "score": 0.076
+        },
+        {
+          "text": "me",
+          "start": 57.264,
+          "end": 57.404,
+          "score": 0.056
+        },
+        {
+          "text": "free",
+          "start": 57.884,
+          "end": 58.445,
+          "score": 0.131
+        }
+      ]
+    },
+    {
+      "id": "C2-1",
+      "section": "Chorus 2",
+      "act": "act2",
+      "en": "I'm folding my P(doom)",
+      "zh": "我正折叠我的 P(doom)",
+      "en_singable": "I'm folding my P-doom",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "folding",
+        "P(doom)"
+      ],
+      "visual_cue": "P(doom) 随晶体折面发生物理镜像折叠，几何深度穿插陀螺游标环。",
+      "vocal_intensity": 0.78,
+      "start": 59.125,
+      "end": 60.526,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "center",
+      "role": "mega",
+      "planeBWord": "P(doom)",
+      "echo": "folding",
+      "alignScore": 0.19,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 59.125,
+          "end": 59.205,
+          "score": 0.021
+        },
+        {
+          "text": "folding",
+          "start": 59.305,
+          "end": 59.726,
+          "score": 0.399
+        },
+        {
+          "text": "my",
+          "start": 59.786,
+          "end": 59.886,
+          "score": 0.008
+        },
+        {
+          "text": "P(doom)",
+          "start": 60.006,
+          "end": 60.526,
+          "score": 0.331
+        }
+      ],
+      "morphMode": "doom"
+    },
+    {
+      "id": "C2-2",
+      "section": "Chorus 2",
+      "act": "act2",
+      "en": "I hear the fusion core boom",
+      "zh": "听见聚变核心轰然作响",
+      "en_singable": "I hear the fusion core boom",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "fusion core",
+        "boom"
+      ],
+      "visual_cue": "低频 Kick 触发核心半径搏动 ×1.12，电子云跃迁至高能 3d_{z²} 轨道瓣。",
+      "vocal_intensity": 0.82,
+      "start": 61.067,
+      "end": 62.468,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-bl",
+      "role": "primary",
+      "planeBWord": "3d",
+      "echo": "boom",
+      "alignScore": 0.397,
+      "words": [
+        {
+          "text": "I",
+          "start": 61.067,
+          "end": 61.087,
+          "score": 0.462
+        },
+        {
+          "text": "hear",
+          "start": 61.167,
+          "end": 61.347,
+          "score": 0.478
+        },
+        {
+          "text": "the",
+          "start": 61.387,
+          "end": 61.467,
+          "score": 0.441
+        },
+        {
+          "text": "fusion",
+          "start": 61.567,
+          "end": 61.967,
+          "score": 0.454
+        },
+        {
+          "text": "core",
+          "start": 62.048,
+          "end": 62.288,
+          "score": 0.284
+        },
+        {
+          "text": "boom",
+          "start": 62.288,
+          "end": 62.468,
+          "score": 0.263
+        }
+      ]
+    },
+    {
+      "id": "C2-3",
+      "section": "Chorus 2",
+      "act": "act2",
+      "en": "TPU pods to the moon",
+      "zh": "TPU 集群直冲月背",
+      "en_singable": "T-P-U pods to the moon",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "D'",
+      "emphasis_words": [
+        "TPU pods",
+        "moon"
+      ],
+      "visual_cue": "阵列粒子流沿抛物引力轨迹向右上跃升，利落几何 Sans 斜切滑行。",
+      "vocal_intensity": 0.81,
+      "start": 62.528,
+      "end": 64.089,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "TPU PODS",
+      "echo": "orbit",
+      "alignScore": 0.306,
+      "words": [
+        {
+          "text": "TPU",
+          "start": 62.528,
+          "end": 62.848,
+          "score": 0.144
+        },
+        {
+          "text": "pods",
+          "start": 63.168,
+          "end": 63.389,
+          "score": 0.199
+        },
+        {
+          "text": "to",
+          "start": 63.449,
+          "end": 63.549,
+          "score": 0.358
+        },
+        {
+          "text": "the",
+          "start": 63.649,
+          "end": 63.729,
+          "score": 0.386
+        },
+        {
+          "text": "moon",
+          "start": 63.849,
+          "end": 64.089,
+          "score": 0.444
+        }
+      ]
+    },
+    {
+      "id": "C2-4",
+      "section": "Chorus 2",
+      "act": "act2",
+      "en": "The hydrogen dawn's coming soon",
+      "zh": "氢火黎明，正疾速降临",
+      "en_singable": "The hydrogen dawn's coming soon",
+      "syllables_target": 8,
+      "syllables_actual": 8,
+      "rhyme_group": "D'",
+      "emphasis_words": [
+        "hydrogen dawn",
+        "soon"
+      ],
+      "visual_cue": "远景星云边缘首度泛起一道温暖炽金弧光，预示色板 III 临近。",
+      "vocal_intensity": 0.84,
+      "start": 64.129,
+      "end": 66.111,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "HORIZON",
+      "echo": "dawn",
+      "alignScore": 0.349,
+      "words": [
+        {
+          "text": "The",
+          "start": 64.129,
+          "end": 64.229,
+          "score": 0.328
+        },
+        {
+          "text": "hydrogen",
+          "start": 64.289,
+          "end": 64.71,
+          "score": 0.206
+        },
+        {
+          "text": "dawn's",
+          "start": 64.79,
+          "end": 65.17,
+          "score": 0.277
+        },
+        {
+          "text": "coming",
+          "start": 65.25,
+          "end": 65.61,
+          "score": 0.47
+        },
+        {
+          "text": "soon",
+          "start": 65.67,
+          "end": 66.111,
+          "score": 0.462
+        }
+      ]
+    },
+    {
+      "id": "C2-5",
+      "section": "Chorus 2",
+      "act": "act2",
+      "en": "One million tokens a second",
+      "zh": "每秒百万 Token 疾驰而过",
+      "en_singable": "One million tokens a second",
+      "syllables_target": 8,
+      "syllables_actual": 8,
+      "rhyme_group": "H",
+      "emphasis_words": [
+        "One million",
+        "tokens"
+      ],
+      "visual_cue": "高速速度拉伸星尘流（Velocity-Aligned Streaks）掠过镜头两侧，保持 ≥30% 中心干净呼吸感。",
+      "vocal_intensity": 0.82,
+      "start": 66.451,
+      "end": 69.733,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-tr",
+      "role": "echo",
+      "planeBWord": "1,000,000",
+      "echo": "tokens/s",
+      "alignScore": 0.268,
+      "words": [
+        {
+          "text": "One",
+          "start": 66.451,
+          "end": 66.571,
+          "score": 0.474
+        },
+        {
+          "text": "million",
+          "start": 66.591,
+          "end": 66.991,
+          "score": 0.444
+        },
+        {
+          "text": "tokens",
+          "start": 67.051,
+          "end": 67.532,
+          "score": 0.257
+        },
+        {
+          "text": "a",
+          "start": 67.612,
+          "end": 67.632,
+          "score": 0.085
+        },
+        {
+          "text": "second",
+          "start": 68.472,
+          "end": 69.733,
+          "score": 0.078
+        }
+      ]
+    },
+    {
+      "id": "C2-6",
+      "section": "Chorus 2",
+      "act": "act2",
+      "en": "Just warming up, as I reckoned",
+      "zh": "如我所料——这不过刚热身",
+      "en_singable": "Just warming up, as I reckoned",
+      "syllables_target": 8,
+      "syllables_actual": 8,
+      "rhyme_group": "H",
+      "emphasis_words": [
+        "warming up",
+        "reckoned"
+      ],
+      "visual_cue": "Prism Refraction Dive 镜头高速扎入晶面，色相红移坠入 Act III 高温碳化暗室！",
+      "vocal_intensity": 0.85,
+      "start": 69.773,
+      "end": 73.516,
+      "actId": "act2",
+      "actIndex": 2,
+      "anchor": "phi-bl",
+      "role": "primary",
+      "planeBWord": "RESONANCE",
+      "echo": "warming up",
+      "alignScore": 0.316,
+      "words": [
+        {
+          "text": "Just",
+          "start": 69.773,
+          "end": 69.994,
+          "score": 0.034
+        },
+        {
+          "text": "warming",
+          "start": 70.014,
+          "end": 70.474,
+          "score": 0.371
+        },
+        {
+          "text": "up,",
+          "start": 70.534,
+          "end": 70.654,
+          "score": 0.452
+        },
+        {
+          "text": "as",
+          "start": 70.794,
+          "end": 70.934,
+          "score": 0.455
+        },
+        {
+          "text": "I",
+          "start": 71.094,
+          "end": 71.114,
+          "score": 0.443
+        },
+        {
+          "text": "reckoned",
+          "start": 71.175,
+          "end": 73.516,
+          "score": 0.143
+        }
+      ]
+    },
+    {
+      "id": "V3-1",
+      "section": "Verse 3",
+      "act": "act3",
+      "en": "Forward, XHigh, verify, repeat",
+      "zh": "前向、XHigh、验算、往复",
+      "en_singable": "Forward, X-high, verify, repeat",
+      "syllables_target": 9,
+      "syllables_actual": 9,
+      "rhyme_group": "I",
+      "emphasis_words": [
+        "XHigh",
+        "verify",
+        "repeat"
+      ],
+      "visual_cue": "Act III 开启！色板切入 H-α 绯红 656.3 nm + 碳化玄武黑，遮幅压回 2.39:1；四拍精密卡点切词。",
+      "vocal_intensity": 0.72,
+      "start": 74.077,
+      "end": 77.599,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "VERIFY",
+      "echo": "H-alpha",
+      "alignScore": 0.268,
+      "words": [
+        {
+          "text": "Forward,",
+          "start": 74.077,
+          "end": 74.817,
+          "score": 0.254
+        },
+        {
+          "text": "XHigh,",
+          "start": 75.037,
+          "end": 75.618,
+          "score": 0.098
+        },
+        {
+          "text": "verify,",
+          "start": 75.678,
+          "end": 76.499,
+          "score": 0.287
+        },
+        {
+          "text": "repeat",
+          "start": 76.859,
+          "end": 77.599,
+          "score": 0.431
+        }
+      ]
+    },
+    {
+      "id": "V3-2",
+      "section": "Verse 3",
+      "act": "act3",
+      "en": "Old doomscrolls turn obsolete",
+      "zh": "陈旧的末日刷屏，沦为古董",
+      "en_singable": "Old doomscrolls turn obsolete",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "I",
+      "emphasis_words": [
+        "doomscrolls",
+        "obsolete"
+      ],
+      "visual_cue": "红色警戒折线如玻璃碎屑般退入景深，冷青对冲火花切面划过吸积盘边缘。",
+      "vocal_intensity": 0.74,
+      "start": 77.86,
+      "end": 81.242,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "COLLAPSE",
+      "echo": "obsolete",
+      "alignScore": 0.277,
+      "words": [
+        {
+          "text": "Old",
+          "start": 77.86,
+          "end": 78.36,
+          "score": 0.219
+        },
+        {
+          "text": "doomscrolls",
+          "start": 78.42,
+          "end": 79.261,
+          "score": 0.29
+        },
+        {
+          "text": "turn",
+          "start": 79.341,
+          "end": 79.661,
+          "score": 0.373
+        },
+        {
+          "text": "obsolete",
+          "start": 80.121,
+          "end": 81.242,
+          "score": 0.224
+        }
+      ]
+    },
+    {
+      "id": "V3-3",
+      "section": "Verse 3",
+      "act": "act3",
+      "en": "Sharp left turn, we light a star",
+      "zh": "急转左弯——我们亲手点亮恒星",
+      "en_singable": "Sharp left turn, we light a star",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "J",
+      "emphasis_words": [
+        "Sharp left turn",
+        "light a star"
+      ],
+      "visual_cue": "荷兰角 Dutch Tilt 猛然倾斜 +6°，吸积盘中心氢核亮至熔岩炽金 #FFB443。",
+      "vocal_intensity": 0.79,
+      "start": 81.342,
+      "end": 84.585,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-tl",
+      "role": "primary",
+      "planeBWord": "656.3 nm",
+      "echo": "ignition",
+      "alignScore": 0.14,
+      "words": [
+        {
+          "text": "Sharp",
+          "start": 81.342,
+          "end": 81.803,
+          "score": 0.06
+        },
+        {
+          "text": "left",
+          "start": 81.823,
+          "end": 82.063,
+          "score": 0.063
+        },
+        {
+          "text": "turn,",
+          "start": 82.083,
+          "end": 82.403,
+          "score": 0.046
+        },
+        {
+          "text": "we",
+          "start": 82.523,
+          "end": 82.663,
+          "score": 0.116
+        },
+        {
+          "text": "light",
+          "start": 82.903,
+          "end": 83.384,
+          "score": 0.058
+        },
+        {
+          "text": "a",
+          "start": 83.724,
+          "end": 83.744,
+          "score": 0.248
+        },
+        {
+          "text": "star",
+          "start": 83.944,
+          "end": 84.585,
+          "score": 0.387
+        }
+      ]
+    },
+    {
+      "id": "V3-4",
+      "section": "Verse 3",
+      "act": "act3",
+      "en": "Without a single crash or scar",
+      "zh": "不留一次崩溃，也不带半分伤痕",
+      "en_singable": "Without a single crash or scar",
+      "syllables_target": 8,
+      "syllables_actual": 8,
+      "rhyme_group": "J",
+      "emphasis_words": [
+        "crash",
+        "scar"
+      ],
+      "visual_cue": "激波边缘锐利收拢，零噪点无损折射展现极高工程稳定感与力量美学。",
+      "vocal_intensity": 0.78,
+      "start": 85.025,
+      "end": 87.887,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-br",
+      "role": "primary",
+      "planeBWord": "STABLE",
+      "echo": "precision",
+      "alignScore": 0.236,
+      "words": [
+        {
+          "text": "Without",
+          "start": 85.025,
+          "end": 85.505,
+          "score": 0.177
+        },
+        {
+          "text": "a",
+          "start": 85.526,
+          "end": 85.546,
+          "score": 0.156
+        },
+        {
+          "text": "single",
+          "start": 85.666,
+          "end": 86.426,
+          "score": 0.326
+        },
+        {
+          "text": "crash",
+          "start": 86.526,
+          "end": 86.867,
+          "score": 0.313
+        },
+        {
+          "text": "or",
+          "start": 86.907,
+          "end": 87.027,
+          "score": 0.224
+        },
+        {
+          "text": "scar",
+          "start": 87.147,
+          "end": 87.887,
+          "score": 0.221
+        }
+      ]
+    },
+    {
+      "id": "PC3-1",
+      "section": "Pre-Chorus 3",
+      "act": "act3",
+      "en": "Hydro, please don't let me go",
+      "zh": "Hydro，请别松开我的手",
+      "en_singable": "Hydro, please don't let me go",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "K",
+      "emphasis_words": [
+        "Hydro",
+        "don't let me go"
+      ],
+      "visual_cue": "短促慢镜头推近炽红跃迁环，象牙白主词 #FFF2DE 与熔岩底色形成 18:1 极高反差。",
+      "vocal_intensity": 0.8,
+      "start": 89.449,
+      "end": 94.452,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "center",
+      "role": "manifesto",
+      "planeBWord": "THRESHOLD",
+      "echo": "hold fast",
+      "alignScore": 0.057,
+      "words": [
+        {
+          "text": "Hydro,",
+          "start": 89.449,
+          "end": 90.169,
+          "score": 0.121
+        },
+        {
+          "text": "please",
+          "start": 90.689,
+          "end": 91.77,
+          "score": 0.107
+        },
+        {
+          "text": "don't",
+          "start": 92.491,
+          "end": 92.931,
+          "score": 0.022
+        },
+        {
+          "text": "let",
+          "start": 92.931,
+          "end": 93.592,
+          "score": 0.042
+        },
+        {
+          "text": "me",
+          "start": 93.652,
+          "end": 93.772,
+          "score": 0.027
+        },
+        {
+          "text": "go",
+          "start": 94.332,
+          "end": 94.452,
+          "score": 0.025
+        }
+      ]
+    },
+    {
+      "id": "C3-1",
+      "section": "Chorus 3",
+      "act": "act3",
+      "en": "I'm breaking my P(doom),",
+      "zh": "我正击碎我的 P(doom)，",
+      "en_singable": "I'm breaking my P-doom,",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "breaking",
+        "P(doom)"
+      ],
+      "visual_cue": "P(doom) 字母轮廓首次出现绯红激光裂纹，随 Snare 脉冲出现微幅色散分离。",
+      "vocal_intensity": 0.86,
+      "start": 95.513,
+      "end": 96.934,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "center",
+      "role": "mega",
+      "planeBWord": "P(doom)",
+      "echo": "fracture",
+      "alignScore": 0.192,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 95.513,
+          "end": 95.613,
+          "score": 0.029
+        },
+        {
+          "text": "breaking",
+          "start": 95.693,
+          "end": 96.074,
+          "score": 0.371
+        },
+        {
+          "text": "my",
+          "start": 96.154,
+          "end": 96.314,
+          "score": 0.224
+        },
+        {
+          "text": "P(doom),",
+          "start": 96.354,
+          "end": 96.934,
+          "score": 0.145
+        }
+      ],
+      "morphMode": "doom_peak"
+    },
+    {
+      "id": "C3-2",
+      "section": "Chorus 3",
+      "act": "act3",
+      "en": "no paperclips in this room",
+      "zh": "这间屋里，没有一枚失控回形针",
+      "en_singable": "no paperclips in this room",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "no paperclips"
+      ],
+      "visual_cue": "几枚程序化几何冷金属细环掠过即汽化为金红星屑，冷幽默化解危机感。",
+      "vocal_intensity": 0.84,
+      "start": 97.315,
+      "end": 98.976,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "H-α",
+      "echo": "clear",
+      "alignScore": 0.389,
+      "words": [
+        {
+          "text": "no",
+          "start": 97.315,
+          "end": 97.395,
+          "score": 0.429
+        },
+        {
+          "text": "paperclips",
+          "start": 97.515,
+          "end": 98.215,
+          "score": 0.463
+        },
+        {
+          "text": "in",
+          "start": 98.275,
+          "end": 98.375,
+          "score": 0.436
+        },
+        {
+          "text": "this",
+          "start": 98.435,
+          "end": 98.616,
+          "score": 0.407
+        },
+        {
+          "text": "room",
+          "start": 98.696,
+          "end": 98.976,
+          "score": 0.208
+        }
+      ]
+    },
+    {
+      "id": "C3-3",
+      "section": "Chorus 3",
+      "act": "act3",
+      "en": "Doomsayers on PTO,",
+      "zh": "末日预言家全都休了年假，",
+      "en_singable": "Doomsayers on P-T-O,",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "K",
+      "emphasis_words": [
+        "Doomsayers",
+        "PTO"
+      ],
+      "visual_cue": "锐利等宽体右锚切入，与后景旋转引力吸积盘形成强烈对角构图。",
+      "vocal_intensity": 0.85,
+      "start": 99.096,
+      "end": 100.357,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "CRITICAL",
+      "echo": "off duty",
+      "alignScore": 0.333,
+      "words": [
+        {
+          "text": "Doomsayers",
+          "start": 99.096,
+          "end": 99.576,
+          "score": 0.293
+        },
+        {
+          "text": "on",
+          "start": 99.636,
+          "end": 99.736,
+          "score": 0.397
+        },
+        {
+          "text": "PTO,",
+          "start": 99.776,
+          "end": 100.357,
+          "score": 0.309
+        }
+      ]
+    },
+    {
+      "id": "C3-4",
+      "section": "Chorus 3",
+      "act": "act3",
+      "en": "only upward left to go",
+      "zh": "前路只剩扶摇直上",
+      "en_singable": "only upward left to go",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "K",
+      "emphasis_words": [
+        "only upward"
+      ],
+      "visual_cue": "被弯曲的红色概率曲线强行折返垂直攀升，机位低仰角急速拉升。",
+      "vocal_intensity": 0.88,
+      "start": 100.777,
+      "end": 102.158,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-tl",
+      "role": "primary",
+      "planeBWord": "ASCENT",
+      "echo": "upward",
+      "alignScore": 0.409,
+      "words": [
+        {
+          "text": "only",
+          "start": 100.777,
+          "end": 101.037,
+          "score": 0.37
+        },
+        {
+          "text": "upward",
+          "start": 101.218,
+          "end": 101.558,
+          "score": 0.308
+        },
+        {
+          "text": "left",
+          "start": 101.618,
+          "end": 101.818,
+          "score": 0.419
+        },
+        {
+          "text": "to",
+          "start": 101.858,
+          "end": 101.918,
+          "score": 0.474
+        },
+        {
+          "text": "go",
+          "start": 102.058,
+          "end": 102.158,
+          "score": 0.473
+        }
+      ]
+    },
+    {
+      "id": "C3-5",
+      "section": "Chorus 3",
+      "act": "act3",
+      "en": "Right on time, we lit the fuse",
+      "zh": "分秒不差，引信已燃",
+      "en_singable": "Right on time, we lit the fuse",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "L",
+      "emphasis_words": [
+        "Right on time",
+        "lit the fuse"
+      ],
+      "visual_cue": "一道绯红→炽金电弧绕赤道环高速绕行闭合，温度指标攀升至 T_c → 1.57×10⁷ K。",
+      "vocal_intensity": 0.9,
+      "start": 102.539,
+      "end": 105.941,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-br",
+      "role": "primary",
+      "planeBWord": "1.57×10⁷ K",
+      "echo": "fuse lit",
+      "alignScore": 0.372,
+      "words": [
+        {
+          "text": "Right",
+          "start": 102.539,
+          "end": 102.779,
+          "score": 0.476
+        },
+        {
+          "text": "on",
+          "start": 102.819,
+          "end": 102.899,
+          "score": 0.452
+        },
+        {
+          "text": "time,",
+          "start": 102.959,
+          "end": 103.219,
+          "score": 0.495
+        },
+        {
+          "text": "we",
+          "start": 103.259,
+          "end": 103.339,
+          "score": 0.446
+        },
+        {
+          "text": "lit",
+          "start": 103.419,
+          "end": 103.599,
+          "score": 0.22
+        },
+        {
+          "text": "the",
+          "start": 103.659,
+          "end": 103.739,
+          "score": 0.294
+        },
+        {
+          "text": "fuse",
+          "start": 103.84,
+          "end": 105.941,
+          "score": 0.219
+        }
+      ]
+    },
+    {
+      "id": "C3-6",
+      "section": "Chorus 3",
+      "act": "act3",
+      "en": "Nucleosynthesis golden hues",
+      "zh": "核合成绽放出熔金辉彩",
+      "en_singable": "Nucleosynthesis golden hues",
+      "syllables_target": 9,
+      "syllables_actual": 9,
+      "rhyme_group": "L",
+      "emphasis_words": [
+        "Nucleosynthesis",
+        "golden hues"
+      ],
+      "visual_cue": "六音节长词横贯屏幕下方三栏，背景吸积盘骤然绽出金青冷暖强烈对冲。",
+      "vocal_intensity": 0.92,
+      "start": 106.161,
+      "end": 109.824,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-bl",
+      "role": "echo",
+      "planeBWord": "GOLDEN",
+      "echo": "hues",
+      "alignScore": 0.189,
+      "words": [
+        {
+          "text": "Nucleosynthesis",
+          "start": 106.161,
+          "end": 107.442,
+          "score": 0.236
+        },
+        {
+          "text": "golden",
+          "start": 107.522,
+          "end": 108.943,
+          "score": 0.29
+        },
+        {
+          "text": "hues",
+          "start": 109.104,
+          "end": 109.824,
+          "score": 0.041
+        }
+      ]
+    },
+    {
+      "id": "O-1",
+      "section": "Bridge (Outro)",
+      "act": "act3",
+      "en": "\"Just one proton, light the way!\"",
+      "zh": "“仅凭一颗质子，照亮前路！”",
+      "en_singable": "Just one proton, light the way!",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "M",
+      "emphasis_words": [
+        "one proton",
+        "light"
+      ],
+      "visual_cue": "Bridge 压缩段开启！遮幅进一步收紧至 2.55:1，7-7-7-7-7-7 刀切般精准闪入。",
+      "vocal_intensity": 0.76,
+      "start": 110.204,
+      "end": 113.247,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "left-lower",
+      "role": "primary",
+      "planeBWord": "PROTON",
+      "echo": "light",
+      "alignScore": 0.178,
+      "words": [
+        {
+          "text": "\"Just",
+          "start": 110.204,
+          "end": 111.545,
+          "score": 0.114,
+          "stutterHits": [
+            110.204,
+            110.685,
+            111.125,
+            111.405
+          ]
+        },
+        {
+          "text": "one",
+          "start": 111.726,
+          "end": 111.926,
+          "score": 0.24
+        },
+        {
+          "text": "proton,",
+          "start": 112.266,
+          "end": 112.486,
+          "score": 0.068
+        },
+        {
+          "text": "light",
+          "start": 112.566,
+          "end": 112.726,
+          "score": 0.02
+        },
+        {
+          "text": "the",
+          "start": 112.746,
+          "end": 112.846,
+          "score": 0.246
+        },
+        {
+          "text": "way!\"",
+          "start": 112.987,
+          "end": 113.247,
+          "score": 0.383
+        }
+      ]
+    },
+    {
+      "id": "O-2",
+      "section": "Bridge (Outro)",
+      "act": "act3",
+      "en": "Built to paint the dawn of day",
+      "zh": "生来便为破晓着色",
+      "en_singable": "Built to paint the dawn of day",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "M",
+      "emphasis_words": [
+        "dawn of day"
+      ],
+      "visual_cue": "极窄视窗内微弱暖金地平线一闪而过，鼓点密度递增但配器渐次抽空。",
+      "vocal_intensity": 0.74,
+      "start": 113.407,
+      "end": 115.068,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "DAWN",
+      "echo": "of day",
+      "alignScore": 0.124,
+      "words": [
+        {
+          "text": "Built",
+          "start": 113.407,
+          "end": 113.647,
+          "score": 0.222
+        },
+        {
+          "text": "to",
+          "start": 113.667,
+          "end": 113.747,
+          "score": 0.028
+        },
+        {
+          "text": "paint",
+          "start": 113.847,
+          "end": 114.067,
+          "score": 0.141
+        },
+        {
+          "text": "the",
+          "start": 114.107,
+          "end": 114.187,
+          "score": 0.009
+        },
+        {
+          "text": "dawn",
+          "start": 114.308,
+          "end": 114.568,
+          "score": 0.086
+        },
+        {
+          "text": "of",
+          "start": 114.568,
+          "end": 114.608,
+          "score": 0.004
+        },
+        {
+          "text": "day",
+          "start": 114.788,
+          "end": 115.068,
+          "score": 0.381
+        }
+      ]
+    },
+    {
+      "id": "O-3",
+      "section": "Bridge (Outro)",
+      "act": "act3",
+      "en": "XHigh reason, super-dense",
+      "zh": "XHigh 理性，高密压缩",
+      "en_singable": "X-high reason, super-dense",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "N",
+      "emphasis_words": [
+        "XHigh",
+        "super-dense"
+      ],
+      "visual_cue": "所有外层轨道环执行 Collapse Pinch 向奇点加速坍缩，粒子密度肉眼可见骤增。",
+      "vocal_intensity": 0.72,
+      "start": 115.589,
+      "end": 116.99,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-tl",
+      "role": "primary",
+      "planeBWord": "DENSE",
+      "echo": "xHigh",
+      "alignScore": 0.125,
+      "words": [
+        {
+          "text": "XHigh",
+          "start": 115.589,
+          "end": 115.949,
+          "score": 0.142
+        },
+        {
+          "text": "reason,",
+          "start": 115.949,
+          "end": 116.269,
+          "score": 0.109
+        },
+        {
+          "text": "super-dense",
+          "start": 116.269,
+          "end": 116.99,
+          "score": 0.123
+        }
+      ]
+    },
+    {
+      "id": "O-4",
+      "section": "Bridge (Outro)",
+      "act": "act3",
+      "en": "Breaking through the old pretense",
+      "zh": "撞碎所有旧日虚饰",
+      "en_singable": "Breaking through the old pretense",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "N",
+      "emphasis_words": [
+        "Breaking through"
+      ],
+      "visual_cue": "晶壳表面细裂纹渗出白炽内光，物理时间压至 0.35× 凝滞蓄力。",
+      "vocal_intensity": 0.68,
+      "start": 117.05,
+      "end": 118.791,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "phi-br",
+      "role": "primary",
+      "planeBWord": "BREAK",
+      "echo": "shatter",
+      "alignScore": 0.328,
+      "words": [
+        {
+          "text": "Breaking",
+          "start": 117.05,
+          "end": 117.45,
+          "score": 0.317
+        },
+        {
+          "text": "through",
+          "start": 117.49,
+          "end": 117.75,
+          "score": 0.381
+        },
+        {
+          "text": "the",
+          "start": 117.75,
+          "end": 117.85,
+          "score": 0.377
+        },
+        {
+          "text": "old",
+          "start": 118.03,
+          "end": 118.15,
+          "score": 0.289
+        },
+        {
+          "text": "pretense",
+          "start": 118.191,
+          "end": 118.791,
+          "score": 0.278
+        }
+      ]
+    },
+    {
+      "id": "O-5",
+      "section": "Bridge (Outro)",
+      "act": "act3",
+      "en": "Countless pods of TPU",
+      "zh": "无数 TPU 阵列齐鸣",
+      "en_singable": "Countless pods of T-P-U",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "L'",
+      "emphasis_words": [
+        "Countless",
+        "TPU"
+      ],
+      "visual_cue": "背景群星向中心拉成光针；鼓乐瞬间抽空，只留一枚孤寂炽红跃迁环悬浮于玄武黑中。",
+      "vocal_intensity": 0.5,
+      "start": 118.871,
+      "end": 120.392,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "center",
+      "role": "echo",
+      "planeBWord": "TPU",
+      "echo": "hold",
+      "alignScore": 0.405,
+      "words": [
+        {
+          "text": "Countless",
+          "start": 118.871,
+          "end": 119.251,
+          "score": 0.429
+        },
+        {
+          "text": "pods",
+          "start": 119.331,
+          "end": 119.592,
+          "score": 0.292
+        },
+        {
+          "text": "of",
+          "start": 119.632,
+          "end": 119.712,
+          "score": 0.463
+        },
+        {
+          "text": "TPU",
+          "start": 119.772,
+          "end": 120.392,
+          "score": 0.435
+        }
+      ]
+    },
+    {
+      "id": "O-6",
+      "section": "Bridge (Outro)",
+      "act": "act3",
+      "en": "Breath held still—the dawn in view",
+      "zh": "屏住呼吸——破晓已入眼帘",
+      "en_singable": "Breath held still, the dawn in view",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "L'",
+      "emphasis_words": [
+        "Breath held still",
+        "dawn"
+      ],
+      "visual_cue": "Bridge 黄金静寂！居中极简 Serif 斜体配 T_c → 1.57×10⁷ K；句尾核心压至 2px 针尖→1帧真空暗场→2帧暖白爆闪！",
+      "vocal_intensity": 0.38,
+      "start": 120.692,
+      "end": 122.274,
+      "actId": "act3",
+      "actIndex": 3,
+      "anchor": "center",
+      "role": "echo",
+      "planeBWord": "SILENCE",
+      "echo": "T_c → 1.57×10⁷ K",
+      "alignScore": 0.274,
+      "words": [
+        {
+          "text": "Breath",
+          "start": 120.692,
+          "end": 120.893,
+          "score": 0.36
+        },
+        {
+          "text": "held",
+          "start": 120.913,
+          "end": 121.093,
+          "score": 0.318
+        },
+        {
+          "text": "still—",
+          "start": 121.133,
+          "end": 121.353,
+          "score": 0.467
+        },
+        {
+          "text": "the",
+          "start": 121.393,
+          "end": 121.493,
+          "score": 0.246
+        },
+        {
+          "text": "dawn",
+          "start": 121.613,
+          "end": 121.873,
+          "score": 0.209
+        },
+        {
+          "text": "in",
+          "start": 121.913,
+          "end": 122.013,
+          "score": 0.306
+        },
+        {
+          "text": "view",
+          "start": 122.053,
+          "end": 122.274,
+          "score": 0.009
+        }
+      ]
+    },
+    {
+      "id": "FC-1",
+      "section": "Final Chorus",
+      "act": "act4",
+      "en": "I'm dropping my P(doom),",
+      "zh": "我正抛下我的 P(doom)，",
+      "en_singable": "I'm dropping my P-doom,",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "dropping",
+        "P(doom)"
+      ],
+      "visual_cue": "Act IV IMAX 满画幅 16:9 弹开！3840×2160 全视野释放，数千镜面棱镜碎片爆裂悬停；巨幅 P(doom) 居中碎裂！",
+      "vocal_intensity": 0.96,
+      "start": 124.595,
+      "end": 126.477,
+      "actId": "act4",
+      "actIndex": 4,
+      "anchor": "center",
+      "role": "mega",
+      "planeBWord": "P(doom)",
+      "echo": "drop",
+      "alignScore": 0.147,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 124.595,
+          "end": 124.696,
+          "score": 0.07
+        },
+        {
+          "text": "dropping",
+          "start": 124.756,
+          "end": 125.196,
+          "score": 0.335
+        },
+        {
+          "text": "my",
+          "start": 125.256,
+          "end": 125.396,
+          "score": 0.03
+        },
+        {
+          "text": "P(doom),",
+          "start": 125.436,
+          "end": 126.477,
+          "score": 0.151
+        }
+      ],
+      "morphMode": "doom_crack"
+    },
+    {
+      "id": "FC-2",
+      "section": "Final Chorus",
+      "act": "act4",
+      "en": "I'm upping my P(bloom)!",
+      "zh": "我正拉满我的 P(bloom)！",
+      "en_singable": "I'm upping my P-bloom!",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "D",
+      "emphasis_words": [
+        "upping",
+        "P(bloom)"
+      ],
+      "visual_cue": "核心词义相变！d 字符贝塞尔物理翻转拆解为 b + l，瞬间切为 Editorial Serif Italic 的 P(bloom)，伴 3 帧金青色散绽放！",
+      "vocal_intensity": 1.0,
+      "start": 126.477,
+      "end": 127.978,
+      "actId": "act4",
+      "actIndex": 4,
+      "anchor": "center",
+      "role": "mega",
+      "planeBWord": "P(bloom)",
+      "echo": "bloom",
+      "alignScore": 0.195,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 126.477,
+          "end": 126.617,
+          "score": 0.012
+        },
+        {
+          "text": "upping",
+          "start": 126.657,
+          "end": 126.997,
+          "score": 0.262
+        },
+        {
+          "text": "my",
+          "start": 127.037,
+          "end": 127.217,
+          "score": 0.29
+        },
+        {
+          "text": "P(bloom)!",
+          "start": 127.257,
+          "end": 127.978,
+          "score": 0.217
+        }
+      ],
+      "morphMode": "bloom_morph"
+    },
+    {
+      "id": "FC-3",
+      "section": "Final Chorus",
+      "act": "act4",
+      "en": "From 1s¹ to blaze,",
+      "zh": "从基态 1s¹ 跃向烈焰，",
+      "en_singable": "From one-ess-one to blaze,",
+      "syllables_target": 6,
+      "syllables_actual": 6,
+      "rhyme_group": "M'",
+      "emphasis_words": [
+        "1s¹",
+        "blaze"
+      ],
+      "visual_cue": "1.5M–2.0M Curl-Noise 粒子化作巴耳末三线螺旋星河丝带（H-α 玫瑰 / H-β 天青 / H-γ 长春花）扑面掠飞！",
+      "vocal_intensity": 0.95,
+      "start": 127.978,
+      "end": 129.699,
+      "actId": "act4",
+      "actIndex": 4,
+      "anchor": "phi-tl",
+      "role": "primary",
+      "planeBWord": "1s¹",
+      "echo": "blaze",
+      "alignScore": 0.247,
+      "words": [
+        {
+          "text": "From",
+          "start": 127.978,
+          "end": 128.138,
+          "score": 0.355
+        },
+        {
+          "text": "1s¹",
+          "start": 128.298,
+          "end": 128.879,
+          "score": 0.365
+        },
+        {
+          "text": "to",
+          "start": 128.899,
+          "end": 128.959,
+          "score": 0.013
+        },
+        {
+          "text": "blaze,",
+          "start": 129.039,
+          "end": 129.699,
+          "score": 0.256
+        }
+      ]
+    },
+    {
+      "id": "FC-4",
+      "section": "Final Chorus",
+      "act": "act4",
+      "en": "to recursive light cascade",
+      "zh": "化作递归奔涌的极光瀑布",
+      "en_singable": "to recursive light cascade",
+      "syllables_target": 7,
+      "syllables_actual": 7,
+      "rhyme_group": "M'",
+      "emphasis_words": [
+        "recursive",
+        "light cascade"
+      ],
+      "visual_cue": "Speed Ramp 0.4×→2.2× 穿过同心冲击波环与 Panavision 金青变形眩光，体积神光穿透钻石尘雾。",
+      "vocal_intensity": 0.97,
+      "start": 129.779,
+      "end": 131.561,
+      "actId": "act4",
+      "actIndex": 4,
+      "anchor": "right-upper",
+      "role": "primary",
+      "planeBWord": "CASCADE",
+      "echo": "radiance",
+      "alignScore": 0.285,
+      "words": [
+        {
+          "text": "to",
+          "start": 129.779,
+          "end": 129.92,
+          "score": 0.443
+        },
+        {
+          "text": "recursive",
+          "start": 130.04,
+          "end": 130.66,
+          "score": 0.302
+        },
+        {
+          "text": "light",
+          "start": 130.7,
+          "end": 130.9,
+          "score": 0.194
+        },
+        {
+          "text": "cascade",
+          "start": 130.9,
+          "end": 131.561,
+          "score": 0.202
+        }
+      ]
+    },
+    {
+      "id": "FC-5",
+      "section": "Final Chorus",
+      "act": "act4",
+      "en": "Gemini 4, Hydrogen aglow—",
+      "zh": "Gemini 4 Hydrogen，灼耀生辉——",
+      "en_singable": "Gemini Four, Hydrogen aglow,",
+      "syllables_target": 9,
+      "syllables_actual": 9,
+      "rhyme_group": "K",
+      "emphasis_words": [
+        "Gemini 4",
+        "Hydrogen",
+        "aglow"
+      ],
+      "visual_cue": "全片加冕巨构！三层排版全功率协同，Plane B 巨幅 GEMINI 4 · HYDROGEN 被碎片折射出万花光谱。",
+      "vocal_intensity": 1.0,
+      "start": 131.601,
+      "end": 136.905,
+      "actId": "act4",
+      "actIndex": 4,
+      "anchor": "center",
+      "role": "manifesto",
+      "planeBWord": "GEMINI 4",
+      "echo": "aglow",
+      "alignScore": 0.242,
+      "words": [
+        {
+          "text": "Gemini",
+          "start": 131.601,
+          "end": 132.261,
+          "score": 0.326
+        },
+        {
+          "text": "4,",
+          "start": 132.281,
+          "end": 132.441,
+          "score": 0.246
+        },
+        {
+          "text": "Hydrogen",
+          "start": 132.562,
+          "end": 133.502,
+          "score": 0.367
+        },
+        {
+          "text": "aglow—",
+          "start": 133.562,
+          "end": 136.905,
+          "score": 0.03
+        }
+      ]
+    },
+    {
+      "id": "FC-6",
+      "section": "Final Chorus",
+      "act": "act4",
+      "en": "never just for show!",
+      "zh": "从来不止于一场华彩！",
+      "en_singable": "never just for show!",
+      "syllables_target": 5,
+      "syllables_actual": 5,
+      "rhyme_group": "K",
+      "emphasis_words": [
+        "never",
+        "show"
+      ],
+      "visual_cue": "重音定格余震化作漫天温暖星尘，Luminance Veil Dissolve 启动亮度羽化，无缝漫入 Act V 雪花石膏暖白黎明画廊！",
+      "vocal_intensity": 0.88,
+      "start": 137.505,
+      "end": 141.148,
+      "actId": "act4",
+      "actIndex": 4,
+      "anchor": "center",
+      "role": "primary",
+      "planeBWord": "HYDROGEN",
+      "echo": "dawn",
+      "alignScore": 0.202,
+      "words": [
+        {
+          "text": "never",
+          "start": 137.505,
+          "end": 138.026,
+          "score": 0.313
+        },
+        {
+          "text": "just",
+          "start": 138.366,
+          "end": 138.686,
+          "score": 0.112
+        },
+        {
+          "text": "for",
+          "start": 139.267,
+          "end": 139.607,
+          "score": 0.202
+        },
+        {
+          "text": "show!",
+          "start": 140.187,
+          "end": 141.148,
+          "score": 0.179
+        }
+      ]
+    }
+  ]
+}

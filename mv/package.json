@@ -1,0 +1,15 @@
+{
+  "name": "gemini-4-hydrogen-mv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gemini 4 Hydrogen (XHigh) 4K procedural WebGL2 MV engine",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "capture": "node scripts/capture_node.mjs",
+    "render": "node scripts/render_4k_node.mjs"
+  },
+  "dependencies": {
+    "three": "^0.174.0"
+  }
+}

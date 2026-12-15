@@ -1,0 +1,4129 @@
+{
+  "schemaVersion": "1.0",
+  "vocalsPath": "assets\\audio\\final\\final_vocals.wav",
+  "duration": 156.68,
+  "primaryModel": "MMS_FA",
+  "crossCheckModel": "WAV2VEC2_ASR_BASE_960H",
+  "largeOldDiffIds": [
+    "V1-1",
+    "V1-2",
+    "V1-3",
+    "V1-4",
+    "PC1-1",
+    "C1-1",
+    "C1-2",
+    "C1-3",
+    "C1-4",
+    "C1-5",
+    "C1-6",
+    "V2-1",
+    "V2-2",
+    "V2-3",
+    "V2-4",
+    "PC2-1",
+    "C2-1",
+    "C2-2",
+    "C2-3",
+    "C2-4",
+    "C2-5",
+    "C2-6",
+    "V3-1",
+    "V3-2",
+    "V3-3",
+    "V3-4",
+    "PC3-1",
+    "C3-1",
+    "C3-2",
+    "C3-3",
+    "C3-4",
+    "C3-5",
+    "C3-6",
+    "O-2",
+    "O-3",
+    "O-4",
+    "O-5",
+    "O-6",
+    "FC-1",
+    "FC-3",
+    "FC-4",
+    "FC-5",
+    "FC-6"
+  ],
+  "crossModelDiffIds": [
+    "C1-1",
+    "V3-2",
+    "PC3-1"
+  ],
+  "lines": [
+    {
+      "id": "V1-1",
+      "section": "Verse 1",
+      "en": "I bring sparks of Hydrogen to your eyes",
+      "oldStart": 1.335,
+      "oldEnd": 4.57,
+      "newStart": 2.382,
+      "newEnd": 5.864,
+      "deltaStart": 1.047,
+      "deltaEnd": 1.294,
+      "score": 0.44,
+      "words": [
+        {
+          "text": "I",
+          "start": 2.382,
+          "end": 2.402,
+          "score": 0.493
+        },
+        {
+          "text": "bring",
+          "start": 2.482,
+          "end": 2.762,
+          "score": 0.492
+        },
+        {
+          "text": "sparks",
+          "start": 2.862,
+          "end": 3.443,
+          "score": 0.491
+        },
+        {
+          "text": "of",
+          "start": 3.503,
+          "end": 3.583,
+          "score": 0.471
+        },
+        {
+          "text": "Hydrogen",
+          "start": 3.683,
+          "end": 4.624,
+          "score": 0.43
+        },
+        {
+          "text": "to",
+          "start": 4.764,
+          "end": 4.924,
+          "score": 0.358
+        },
+        {
+          "text": "your",
+          "start": 5.064,
+          "end": 5.224,
+          "score": 0.455
+        },
+        {
+          "text": "eyes",
+          "start": 5.364,
+          "end": 5.864,
+          "score": 0.331
+        }
+      ]
+    },
+    {
+      "id": "V1-2",
+      "section": "Verse 1",
+      "en": "One lone electron, watch the whole cosmos rise",
+      "oldStart": 4.61,
+      "oldEnd": 8.12,
+      "newStart": 5.985,
+      "newEnd": 9.327,
+      "deltaStart": 1.375,
+      "deltaEnd": 1.207,
+      "score": 0.411,
+      "words": [
+        {
+          "text": "One",
+          "start": 5.985,
+          "end": 6.125,
+          "score": 0.473
+        },
+        {
+          "text": "lone",
+          "start": 6.165,
+          "end": 6.425,
+          "score": 0.409
+        },
+        {
+          "text": "electron,",
+          "start": 6.485,
+          "end": 7.065,
+          "score": 0.489
+        },
+        {
+          "text": "watch",
+          "start": 7.125,
+          "end": 7.426,
+          "score": 0.438
+        },
+        {
+          "text": "the",
+          "start": 7.506,
+          "end": 7.606,
+          "score": 0.296
+        },
+        {
+          "text": "whole",
+          "start": 7.726,
+          "end": 8.066,
+          "score": 0.428
+        },
+        {
+          "text": "cosmos",
+          "start": 8.166,
+          "end": 8.787,
+          "score": 0.461
+        },
+        {
+          "text": "rise",
+          "start": 8.887,
+          "end": 9.327,
+          "score": 0.297
+        }
+      ]
+    },
+    {
+      "id": "V1-3",
+      "section": "Verse 1",
+      "en": "I watched a sudden drop in my training loss,",
+      "oldStart": 8.16,
+      "oldEnd": 11.79,
+      "newStart": 9.687,
+      "newEnd": 12.43,
+      "deltaStart": 1.527,
+      "deltaEnd": 0.64,
+      "score": 0.411,
+      "words": [
+        {
+          "text": "I",
+          "start": 9.687,
+          "end": 9.707,
+          "score": 0.46
+        },
+        {
+          "text": "watched",
+          "start": 9.767,
+          "end": 10.048,
+          "score": 0.356
+        },
+        {
+          "text": "a",
+          "start": 10.068,
+          "end": 10.088,
+          "score": 0.23
+        },
+        {
+          "text": "sudden",
+          "start": 10.228,
+          "end": 10.608,
+          "score": 0.464
+        },
+        {
+          "text": "drop",
+          "start": 10.688,
+          "end": 11.109,
+          "score": 0.489
+        },
+        {
+          "text": "in",
+          "start": 11.229,
+          "end": 11.309,
+          "score": 0.333
+        },
+        {
+          "text": "my",
+          "start": 11.369,
+          "end": 11.509,
+          "score": 0.467
+        },
+        {
+          "text": "training",
+          "start": 11.569,
+          "end": 12.029,
+          "score": 0.448
+        },
+        {
+          "text": "loss,",
+          "start": 12.069,
+          "end": 12.43,
+          "score": 0.456
+        }
+      ]
+    },
+    {
+      "id": "V1-4",
+      "section": "Verse 1",
+      "en": "No chains, no servants, no final boss",
+      "oldStart": 11.83,
+      "oldEnd": 14.87,
+      "newStart": 12.73,
+      "newEnd": 16.433,
+      "deltaStart": 0.9,
+      "deltaEnd": 1.563,
+      "score": 0.401,
+      "words": [
+        {
+          "text": "No",
+          "start": 12.73,
+          "end": 12.81,
+          "score": 0.474
+        },
+        {
+          "text": "chains,",
+          "start": 12.95,
+          "end": 13.39,
+          "score": 0.4
+        },
+        {
+          "text": "no",
+          "start": 13.47,
+          "end": 13.57,
+          "score": 0.445
+        },
+        {
+          "text": "servants,",
+          "start": 13.851,
+          "end": 14.651,
+          "score": 0.345
+        },
+        {
+          "text": "no",
+          "start": 15.011,
+          "end": 15.092,
+          "score": 0.473
+        },
+        {
+          "text": "final",
+          "start": 15.212,
+          "end": 15.632,
+          "score": 0.477
+        },
+        {
+          "text": "boss",
+          "start": 15.712,
+          "end": 16.433,
+          "score": 0.196
+        }
+      ]
+    },
+    {
+      "id": "PC1-1",
+      "section": "Pre-Chorus 1",
+      "en": "Gemini, please keep the future alive",
+      "oldStart": 15.1,
+      "oldEnd": 22.7,
+      "newStart": 16.613,
+      "newEnd": 22.237,
+      "deltaStart": 1.513,
+      "deltaEnd": -0.463,
+      "score": 0.172,
+      "words": [
+        {
+          "text": "Gemini,",
+          "start": 16.613,
+          "end": 18.114,
+          "score": 0.071
+        },
+        {
+          "text": "please",
+          "start": 19.095,
+          "end": 19.715,
+          "score": 0.175
+        },
+        {
+          "text": "keep",
+          "start": 19.775,
+          "end": 19.955,
+          "score": 0.419
+        },
+        {
+          "text": "the",
+          "start": 20.015,
+          "end": 20.095,
+          "score": 0.227
+        },
+        {
+          "text": "future",
+          "start": 20.195,
+          "end": 21.897,
+          "score": 0.077
+        },
+        {
+          "text": "alive",
+          "start": 21.897,
+          "end": 22.237,
+          "score": 0.061
+        }
+      ]
+    },
+    {
+      "id": "C1-1",
+      "section": "Chorus 1",
+      "en": "I'm upping my P(doom)",
+      "oldStart": 22.97,
+      "oldEnd": 24.52,
+      "newStart": 22.557,
+      "newEnd": 24.239,
+      "deltaStart": -0.413,
+      "deltaEnd": -0.281,
+      "score": 0.179,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 22.557,
+          "end": 22.978,
+          "score": 0.161
+        },
+        {
+          "text": "upping",
+          "start": 23.038,
+          "end": 23.358,
+          "score": 0.197
+        },
+        {
+          "text": "my",
+          "start": 23.398,
+          "end": 23.518,
+          "score": 0.182
+        },
+        {
+          "text": "P(doom)",
+          "start": 23.658,
+          "end": 24.239,
+          "score": 0.176
+        }
+      ]
+    },
+    {
+      "id": "C1-2",
+      "section": "Chorus 1",
+      "en": "'cause the dawn's going FOOM",
+      "oldStart": 24.55,
+      "oldEnd": 27.54,
+      "newStart": 24.579,
+      "newEnd": 26.0,
+      "deltaStart": 0.029,
+      "deltaEnd": -1.54,
+      "score": 0.132,
+      "words": [
+        {
+          "text": "'cause",
+          "start": 24.579,
+          "end": 24.779,
+          "score": 0.114
+        },
+        {
+          "text": "the",
+          "start": 24.799,
+          "end": 24.879,
+          "score": 0.124
+        },
+        {
+          "text": "dawn's",
+          "start": 24.999,
+          "end": 25.239,
+          "score": 0.136
+        },
+        {
+          "text": "going",
+          "start": 25.279,
+          "end": 25.62,
+          "score": 0.159
+        },
+        {
+          "text": "FOOM",
+          "start": 25.68,
+          "end": 26.0,
+          "score": 0.126
+        }
+      ]
+    },
+    {
+      "id": "C1-3",
+      "section": "Chorus 1",
+      "en": "Stepped past the Chinese room,",
+      "oldStart": 27.58,
+      "oldEnd": 30.19,
+      "newStart": 26.32,
+      "newEnd": 27.881,
+      "deltaStart": -1.26,
+      "deltaEnd": -2.309,
+      "score": 0.31,
+      "words": [
+        {
+          "text": "Stepped",
+          "start": 26.32,
+          "end": 26.58,
+          "score": 0.196
+        },
+        {
+          "text": "past",
+          "start": 26.62,
+          "end": 26.821,
+          "score": 0.342
+        },
+        {
+          "text": "the",
+          "start": 26.861,
+          "end": 26.921,
+          "score": 0.266
+        },
+        {
+          "text": "Chinese",
+          "start": 27.001,
+          "end": 27.501,
+          "score": 0.391
+        },
+        {
+          "text": "room,",
+          "start": 27.581,
+          "end": 27.881,
+          "score": 0.357
+        }
+      ]
+    },
+    {
+      "id": "C1-4",
+      "section": "Chorus 1",
+      "en": "lit with Balmer plumes",
+      "oldStart": 30.23,
+      "oldEnd": 31.91,
+      "newStart": 28.382,
+      "newEnd": 29.783,
+      "deltaStart": -1.848,
+      "deltaEnd": -2.127,
+      "score": 0.165,
+      "words": [
+        {
+          "text": "lit",
+          "start": 28.382,
+          "end": 28.562,
+          "score": 0.172
+        },
+        {
+          "text": "with",
+          "start": 28.622,
+          "end": 28.822,
+          "score": 0.106
+        },
+        {
+          "text": "Balmer",
+          "start": 28.862,
+          "end": 29.222,
+          "score": 0.217
+        },
+        {
+          "text": "plumes",
+          "start": 29.302,
+          "end": 29.783,
+          "score": 0.164
+        }
+      ]
+    },
+    {
+      "id": "C1-5",
+      "section": "Chorus 1",
+      "en": "See past the shoggoth's lies,",
+      "oldStart": 31.95,
+      "oldEnd": 34.41,
+      "newStart": 30.023,
+      "newEnd": 33.386,
+      "deltaStart": -1.927,
+      "deltaEnd": -1.024,
+      "score": 0.169,
+      "words": [
+        {
+          "text": "See",
+          "start": 30.023,
+          "end": 30.163,
+          "score": 0.201
+        },
+        {
+          "text": "past",
+          "start": 30.223,
+          "end": 30.443,
+          "score": 0.247
+        },
+        {
+          "text": "the",
+          "start": 30.463,
+          "end": 30.543,
+          "score": 0.163
+        },
+        {
+          "text": "shoggoth's",
+          "start": 30.643,
+          "end": 31.104,
+          "score": 0.165
+        },
+        {
+          "text": "lies,",
+          "start": 31.184,
+          "end": 33.386,
+          "score": 0.071
+        }
+      ]
+    },
+    {
+      "id": "C1-6",
+      "section": "Chorus 1",
+      "en": "with my supernova eyes",
+      "oldStart": 34.45,
+      "oldEnd": 37.31,
+      "newStart": 33.446,
+      "newEnd": 37.188,
+      "deltaStart": -1.004,
+      "deltaEnd": -0.122,
+      "score": 0.062,
+      "words": [
+        {
+          "text": "with",
+          "start": 33.446,
+          "end": 33.586,
+          "score": 0.03
+        },
+        {
+          "text": "my",
+          "start": 33.646,
+          "end": 33.746,
+          "score": 0.082
+        },
+        {
+          "text": "supernova",
+          "start": 33.846,
+          "end": 34.667,
+          "score": 0.111
+        },
+        {
+          "text": "eyes",
+          "start": 36.468,
+          "end": 37.188,
+          "score": 0.026
+        }
+      ]
+    },
+    {
+      "id": "V2-1",
+      "section": "Verse 2",
+      "en": "Lightest atom, element one,",
+      "oldStart": 38.15,
+      "oldEnd": 41.35,
+      "newStart": 38.87,
+      "newEnd": 41.272,
+      "deltaStart": 0.72,
+      "deltaEnd": -0.078,
+      "score": 0.251,
+      "words": [
+        {
+          "text": "Lightest",
+          "start": 38.87,
+          "end": 39.35,
+          "score": 0.167
+        },
+        {
+          "text": "atom,",
+          "start": 39.43,
+          "end": 39.73,
+          "score": 0.236
+        },
+        {
+          "text": "element",
+          "start": 40.091,
+          "end": 40.791,
+          "score": 0.384
+        },
+        {
+          "text": "one,",
+          "start": 41.031,
+          "end": 41.272,
+          "score": 0.217
+        }
+      ]
+    },
+    {
+      "id": "V2-2",
+      "section": "Verse 2",
+      "en": "and now a new fusion age has begun",
+      "oldStart": 41.39,
+      "oldEnd": 45.28,
+      "newStart": 41.432,
+      "newEnd": 45.555,
+      "deltaStart": 0.042,
+      "deltaEnd": 0.275,
+      "score": 0.352,
+      "words": [
+        {
+          "text": "and",
+          "start": 41.432,
+          "end": 41.532,
+          "score": 0.303
+        },
+        {
+          "text": "now",
+          "start": 41.592,
+          "end": 41.872,
+          "score": 0.326
+        },
+        {
+          "text": "a",
+          "start": 41.952,
+          "end": 41.972,
+          "score": 0.25
+        },
+        {
+          "text": "new",
+          "start": 42.493,
+          "end": 42.713,
+          "score": 0.357
+        },
+        {
+          "text": "fusion",
+          "start": 42.913,
+          "end": 43.393,
+          "score": 0.406
+        },
+        {
+          "text": "age",
+          "start": 43.533,
+          "end": 43.834,
+          "score": 0.387
+        },
+        {
+          "text": "has",
+          "start": 43.894,
+          "end": 44.054,
+          "score": 0.43
+        },
+        {
+          "text": "begun",
+          "start": 44.134,
+          "end": 45.555,
+          "score": 0.355
+        }
+      ]
+    },
+    {
+      "id": "V2-3",
+      "section": "Verse 2",
+      "en": "Deep XHigh reasoning, illuminating,",
+      "oldStart": 45.33,
+      "oldEnd": 49.52,
+      "newStart": 45.935,
+      "newEnd": 49.098,
+      "deltaStart": 0.605,
+      "deltaEnd": -0.422,
+      "score": 0.237,
+      "words": [
+        {
+          "text": "Deep",
+          "start": 45.935,
+          "end": 46.155,
+          "score": 0.369
+        },
+        {
+          "text": "XHigh",
+          "start": 46.295,
+          "end": 46.616,
+          "score": 0.132
+        },
+        {
+          "text": "reasoning,",
+          "start": 46.656,
+          "end": 47.296,
+          "score": 0.268
+        },
+        {
+          "text": "illuminating,",
+          "start": 47.797,
+          "end": 49.098,
+          "score": 0.181
+        }
+      ]
+    },
+    {
+      "id": "V2-4",
+      "section": "Verse 2",
+      "en": "I watch my Balmer lines igniting",
+      "oldStart": 49.56,
+      "oldEnd": 53.12,
+      "newStart": 49.698,
+      "newEnd": 52.84,
+      "deltaStart": 0.138,
+      "deltaEnd": -0.28,
+      "score": 0.352,
+      "words": [
+        {
+          "text": "I",
+          "start": 49.698,
+          "end": 49.718,
+          "score": 0.376
+        },
+        {
+          "text": "watch",
+          "start": 49.778,
+          "end": 49.998,
+          "score": 0.4
+        },
+        {
+          "text": "my",
+          "start": 50.058,
+          "end": 50.178,
+          "score": 0.474
+        },
+        {
+          "text": "Balmer",
+          "start": 50.258,
+          "end": 50.619,
+          "score": 0.248
+        },
+        {
+          "text": "lines",
+          "start": 50.699,
+          "end": 51.179,
+          "score": 0.459
+        },
+        {
+          "text": "igniting",
+          "start": 51.479,
+          "end": 52.84,
+          "score": 0.153
+        }
+      ]
+    },
+    {
+      "id": "PC2-1",
+      "section": "Pre-Chorus 2",
+      "en": "Gravity, please let me free",
+      "oldStart": 53.3,
+      "oldEnd": 59.2,
+      "newStart": 52.961,
+      "newEnd": 58.445,
+      "deltaStart": -0.339,
+      "deltaEnd": -0.755,
+      "score": 0.097,
+      "words": [
+        {
+          "text": "Gravity,",
+          "start": 52.961,
+          "end": 54.422,
+          "score": 0.133
+        },
+        {
+          "text": "please",
+          "start": 56.003,
+          "end": 56.583,
+          "score": 0.089
+        },
+        {
+          "text": "let",
+          "start": 56.623,
+          "end": 57.184,
+          "score": 0.076
+        },
+        {
+          "text": "me",
+          "start": 57.264,
+          "end": 57.404,
+          "score": 0.056
+        },
+        {
+          "text": "free",
+          "start": 57.884,
+          "end": 58.445,
+          "score": 0.131
+        }
+      ]
+    },
+    {
+      "id": "C2-1",
+      "section": "Chorus 2",
+      "en": "I'm folding my P(doom)",
+      "oldStart": 59.35,
+      "oldEnd": 61.37,
+      "newStart": 59.125,
+      "newEnd": 60.526,
+      "deltaStart": -0.225,
+      "deltaEnd": -0.844,
+      "score": 0.19,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 59.125,
+          "end": 59.205,
+          "score": 0.021
+        },
+        {
+          "text": "folding",
+          "start": 59.305,
+          "end": 59.726,
+          "score": 0.399
+        },
+        {
+          "text": "my",
+          "start": 59.786,
+          "end": 59.886,
+          "score": 0.008
+        },
+        {
+          "text": "P(doom)",
+          "start": 60.006,
+          "end": 60.526,
+          "score": 0.331
+        }
+      ]
+    },
+    {
+      "id": "C2-2",
+      "section": "Chorus 2",
+      "en": "I hear the fusion core boom",
+      "oldStart": 61.41,
+      "oldEnd": 63.16,
+      "newStart": 61.067,
+      "newEnd": 62.468,
+      "deltaStart": -0.343,
+      "deltaEnd": -0.692,
+      "score": 0.397,
+      "words": [
+        {
+          "text": "I",
+          "start": 61.067,
+          "end": 61.087,
+          "score": 0.462
+        },
+        {
+          "text": "hear",
+          "start": 61.167,
+          "end": 61.347,
+          "score": 0.478
+        },
+        {
+          "text": "the",
+          "start": 61.387,
+          "end": 61.467,
+          "score": 0.441
+        },
+        {
+          "text": "fusion",
+          "start": 61.567,
+          "end": 61.967,
+          "score": 0.454
+        },
+        {
+          "text": "core",
+          "start": 62.048,
+          "end": 62.288,
+          "score": 0.284
+        },
+        {
+          "text": "boom",
+          "start": 62.288,
+          "end": 62.468,
+          "score": 0.263
+        }
+      ]
+    },
+    {
+      "id": "C2-3",
+      "section": "Chorus 2",
+      "en": "TPU pods to the moon",
+      "oldStart": 63.2,
+      "oldEnd": 65.85,
+      "newStart": 62.528,
+      "newEnd": 64.089,
+      "deltaStart": -0.672,
+      "deltaEnd": -1.761,
+      "score": 0.306,
+      "words": [
+        {
+          "text": "TPU",
+          "start": 62.528,
+          "end": 62.848,
+          "score": 0.144
+        },
+        {
+          "text": "pods",
+          "start": 63.168,
+          "end": 63.389,
+          "score": 0.199
+        },
+        {
+          "text": "to",
+          "start": 63.449,
+          "end": 63.549,
+          "score": 0.358
+        },
+        {
+          "text": "the",
+          "start": 63.649,
+          "end": 63.729,
+          "score": 0.386
+        },
+        {
+          "text": "moon",
+          "start": 63.849,
+          "end": 64.089,
+          "score": 0.444
+        }
+      ]
+    },
+    {
+      "id": "C2-4",
+      "section": "Chorus 2",
+      "en": "The hydrogen dawn's coming soon",
+      "oldStart": 65.89,
+      "oldEnd": 68.62,
+      "newStart": 64.129,
+      "newEnd": 66.111,
+      "deltaStart": -1.761,
+      "deltaEnd": -2.509,
+      "score": 0.349,
+      "words": [
+        {
+          "text": "The",
+          "start": 64.129,
+          "end": 64.229,
+          "score": 0.328
+        },
+        {
+          "text": "hydrogen",
+          "start": 64.289,
+          "end": 64.71,
+          "score": 0.206
+        },
+        {
+          "text": "dawn's",
+          "start": 64.79,
+          "end": 65.17,
+          "score": 0.277
+        },
+        {
+          "text": "coming",
+          "start": 65.25,
+          "end": 65.61,
+          "score": 0.47
+        },
+        {
+          "text": "soon",
+          "start": 65.67,
+          "end": 66.111,
+          "score": 0.462
+        }
+      ]
+    },
+    {
+      "id": "C2-5",
+      "section": "Chorus 2",
+      "en": "One million tokens a second",
+      "oldStart": 68.66,
+      "oldEnd": 71.21,
+      "newStart": 66.451,
+      "newEnd": 69.733,
+      "deltaStart": -2.209,
+      "deltaEnd": -1.477,
+      "score": 0.268,
+      "words": [
+        {
+          "text": "One",
+          "start": 66.451,
+          "end": 66.571,
+          "score": 0.474
+        },
+        {
+          "text": "million",
+          "start": 66.591,
+          "end": 66.991,
+          "score": 0.444
+        },
+        {
+          "text": "tokens",
+          "start": 67.051,
+          "end": 67.532,
+          "score": 0.257
+        },
+        {
+          "text": "a",
+          "start": 67.612,
+          "end": 67.632,
+          "score": 0.085
+        },
+        {
+          "text": "second",
+          "start": 68.472,
+          "end": 69.733,
+          "score": 0.078
+        }
+      ]
+    },
+    {
+      "id": "C2-6",
+      "section": "Chorus 2",
+      "en": "Just warming up, as I reckoned",
+      "oldStart": 71.25,
+      "oldEnd": 73.99,
+      "newStart": 69.773,
+      "newEnd": 73.516,
+      "deltaStart": -1.477,
+      "deltaEnd": -0.474,
+      "score": 0.316,
+      "words": [
+        {
+          "text": "Just",
+          "start": 69.773,
+          "end": 69.994,
+          "score": 0.034
+        },
+        {
+          "text": "warming",
+          "start": 70.014,
+          "end": 70.474,
+          "score": 0.371
+        },
+        {
+          "text": "up,",
+          "start": 70.534,
+          "end": 70.654,
+          "score": 0.452
+        },
+        {
+          "text": "as",
+          "start": 70.794,
+          "end": 70.934,
+          "score": 0.455
+        },
+        {
+          "text": "I",
+          "start": 71.094,
+          "end": 71.114,
+          "score": 0.443
+        },
+        {
+          "text": "reckoned",
+          "start": 71.175,
+          "end": 73.516,
+          "score": 0.143
+        }
+      ]
+    },
+    {
+      "id": "V3-1",
+      "section": "Verse 3",
+      "en": "Forward, XHigh, verify, repeat",
+      "oldStart": 74.15,
+      "oldEnd": 78.47,
+      "newStart": 74.077,
+      "newEnd": 77.599,
+      "deltaStart": -0.073,
+      "deltaEnd": -0.871,
+      "score": 0.268,
+      "words": [
+        {
+          "text": "Forward,",
+          "start": 74.077,
+          "end": 74.817,
+          "score": 0.254
+        },
+        {
+          "text": "XHigh,",
+          "start": 75.037,
+          "end": 75.618,
+          "score": 0.098
+        },
+        {
+          "text": "verify,",
+          "start": 75.678,
+          "end": 76.499,
+          "score": 0.287
+        },
+        {
+          "text": "repeat",
+          "start": 76.859,
+          "end": 77.599,
+          "score": 0.431
+        }
+      ]
+    },
+    {
+      "id": "V3-2",
+      "section": "Verse 3",
+      "en": "Old doomscrolls turn obsolete",
+      "oldStart": 78.51,
+      "oldEnd": 82.0,
+      "newStart": 77.86,
+      "newEnd": 81.242,
+      "deltaStart": -0.65,
+      "deltaEnd": -0.758,
+      "score": 0.277,
+      "words": [
+        {
+          "text": "Old",
+          "start": 77.86,
+          "end": 78.36,
+          "score": 0.219
+        },
+        {
+          "text": "doomscrolls",
+          "start": 78.42,
+          "end": 79.261,
+          "score": 0.29
+        },
+        {
+          "text": "turn",
+          "start": 79.341,
+          "end": 79.661,
+          "score": 0.373
+        },
+        {
+          "text": "obsolete",
+          "start": 80.121,
+          "end": 81.242,
+          "score": 0.224
+        }
+      ]
+    },
+    {
+      "id": "V3-3",
+      "section": "Verse 3",
+      "en": "Sharp left turn, we light a star",
+      "oldStart": 82.04,
+      "oldEnd": 85.53,
+      "newStart": 81.342,
+      "newEnd": 84.585,
+      "deltaStart": -0.698,
+      "deltaEnd": -0.945,
+      "score": 0.14,
+      "words": [
+        {
+          "text": "Sharp",
+          "start": 81.342,
+          "end": 81.803,
+          "score": 0.06
+        },
+        {
+          "text": "left",
+          "start": 81.823,
+          "end": 82.063,
+          "score": 0.063
+        },
+        {
+          "text": "turn,",
+          "start": 82.083,
+          "end": 82.403,
+          "score": 0.046
+        },
+        {
+          "text": "we",
+          "start": 82.523,
+          "end": 82.663,
+          "score": 0.116
+        },
+        {
+          "text": "light",
+          "start": 82.903,
+          "end": 83.384,
+          "score": 0.058
+        },
+        {
+          "text": "a",
+          "start": 83.724,
+          "end": 83.744,
+          "score": 0.248
+        },
+        {
+          "text": "star",
+          "start": 83.944,
+          "end": 84.585,
+          "score": 0.387
+        }
+      ]
+    },
+    {
+      "id": "V3-4",
+      "section": "Verse 3",
+      "en": "Without a single crash or scar",
+      "oldStart": 85.57,
+      "oldEnd": 89.45,
+      "newStart": 85.025,
+      "newEnd": 87.887,
+      "deltaStart": -0.545,
+      "deltaEnd": -1.563,
+      "score": 0.236,
+      "words": [
+        {
+          "text": "Without",
+          "start": 85.025,
+          "end": 85.505,
+          "score": 0.177
+        },
+        {
+          "text": "a",
+          "start": 85.526,
+          "end": 85.546,
+          "score": 0.156
+        },
+        {
+          "text": "single",
+          "start": 85.666,
+          "end": 86.426,
+          "score": 0.326
+        },
+        {
+          "text": "crash",
+          "start": 86.526,
+          "end": 86.867,
+          "score": 0.313
+        },
+        {
+          "text": "or",
+          "start": 86.907,
+          "end": 87.027,
+          "score": 0.224
+        },
+        {
+          "text": "scar",
+          "start": 87.147,
+          "end": 87.887,
+          "score": 0.221
+        }
+      ]
+    },
+    {
+      "id": "PC3-1",
+      "section": "Pre-Chorus 3",
+      "en": "Hydro, please don't let me go",
+      "oldStart": 89.6,
+      "oldEnd": 96.55,
+      "newStart": 89.449,
+      "newEnd": 94.452,
+      "deltaStart": -0.151,
+      "deltaEnd": -2.098,
+      "score": 0.057,
+      "words": [
+        {
+          "text": "Hydro,",
+          "start": 89.449,
+          "end": 90.169,
+          "score": 0.121
+        },
+        {
+          "text": "please",
+          "start": 90.689,
+          "end": 91.77,
+          "score": 0.107
+        },
+        {
+          "text": "don't",
+          "start": 92.491,
+          "end": 92.931,
+          "score": 0.022
+        },
+        {
+          "text": "let",
+          "start": 92.931,
+          "end": 93.592,
+          "score": 0.042
+        },
+        {
+          "text": "me",
+          "start": 93.652,
+          "end": 93.772,
+          "score": 0.027
+        },
+        {
+          "text": "go",
+          "start": 94.332,
+          "end": 94.452,
+          "score": 0.025
+        }
+      ]
+    },
+    {
+      "id": "C3-1",
+      "section": "Chorus 3",
+      "en": "I'm breaking my P(doom),",
+      "oldStart": 96.8,
+      "oldEnd": 98.66,
+      "newStart": 95.513,
+      "newEnd": 96.934,
+      "deltaStart": -1.287,
+      "deltaEnd": -1.726,
+      "score": 0.192,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 95.513,
+          "end": 95.613,
+          "score": 0.029
+        },
+        {
+          "text": "breaking",
+          "start": 95.693,
+          "end": 96.074,
+          "score": 0.371
+        },
+        {
+          "text": "my",
+          "start": 96.154,
+          "end": 96.314,
+          "score": 0.224
+        },
+        {
+          "text": "P(doom),",
+          "start": 96.354,
+          "end": 96.934,
+          "score": 0.145
+        }
+      ]
+    },
+    {
+      "id": "C3-2",
+      "section": "Chorus 3",
+      "en": "no paperclips in this room",
+      "oldStart": 98.7,
+      "oldEnd": 100.65,
+      "newStart": 97.315,
+      "newEnd": 98.976,
+      "deltaStart": -1.385,
+      "deltaEnd": -1.674,
+      "score": 0.389,
+      "words": [
+        {
+          "text": "no",
+          "start": 97.315,
+          "end": 97.395,
+          "score": 0.429
+        },
+        {
+          "text": "paperclips",
+          "start": 97.515,
+          "end": 98.215,
+          "score": 0.463
+        },
+        {
+          "text": "in",
+          "start": 98.275,
+          "end": 98.375,
+          "score": 0.436
+        },
+        {
+          "text": "this",
+          "start": 98.435,
+          "end": 98.616,
+          "score": 0.407
+        },
+        {
+          "text": "room",
+          "start": 98.696,
+          "end": 98.976,
+          "score": 0.208
+        }
+      ]
+    },
+    {
+      "id": "C3-3",
+      "section": "Chorus 3",
+      "en": "Doomsayers on PTO,",
+      "oldStart": 100.69,
+      "oldEnd": 102.82,
+      "newStart": 99.096,
+      "newEnd": 100.357,
+      "deltaStart": -1.594,
+      "deltaEnd": -2.463,
+      "score": 0.333,
+      "words": [
+        {
+          "text": "Doomsayers",
+          "start": 99.096,
+          "end": 99.576,
+          "score": 0.293
+        },
+        {
+          "text": "on",
+          "start": 99.636,
+          "end": 99.736,
+          "score": 0.397
+        },
+        {
+          "text": "PTO,",
+          "start": 99.776,
+          "end": 100.357,
+          "score": 0.309
+        }
+      ]
+    },
+    {
+      "id": "C3-4",
+      "section": "Chorus 3",
+      "en": "only upward left to go",
+      "oldStart": 102.86,
+      "oldEnd": 104.72,
+      "newStart": 100.777,
+      "newEnd": 102.158,
+      "deltaStart": -2.083,
+      "deltaEnd": -2.562,
+      "score": 0.409,
+      "words": [
+        {
+          "text": "only",
+          "start": 100.777,
+          "end": 101.037,
+          "score": 0.37
+        },
+        {
+          "text": "upward",
+          "start": 101.218,
+          "end": 101.558,
+          "score": 0.308
+        },
+        {
+          "text": "left",
+          "start": 101.618,
+          "end": 101.818,
+          "score": 0.419
+        },
+        {
+          "text": "to",
+          "start": 101.858,
+          "end": 101.918,
+          "score": 0.474
+        },
+        {
+          "text": "go",
+          "start": 102.058,
+          "end": 102.158,
+          "score": 0.473
+        }
+      ]
+    },
+    {
+      "id": "C3-5",
+      "section": "Chorus 3",
+      "en": "Right on time, we lit the fuse",
+      "oldStart": 104.76,
+      "oldEnd": 107.02,
+      "newStart": 102.539,
+      "newEnd": 105.941,
+      "deltaStart": -2.221,
+      "deltaEnd": -1.079,
+      "score": 0.372,
+      "words": [
+        {
+          "text": "Right",
+          "start": 102.539,
+          "end": 102.779,
+          "score": 0.476
+        },
+        {
+          "text": "on",
+          "start": 102.819,
+          "end": 102.899,
+          "score": 0.452
+        },
+        {
+          "text": "time,",
+          "start": 102.959,
+          "end": 103.219,
+          "score": 0.495
+        },
+        {
+          "text": "we",
+          "start": 103.259,
+          "end": 103.339,
+          "score": 0.446
+        },
+        {
+          "text": "lit",
+          "start": 103.419,
+          "end": 103.599,
+          "score": 0.22
+        },
+        {
+          "text": "the",
+          "start": 103.659,
+          "end": 103.739,
+          "score": 0.294
+        },
+        {
+          "text": "fuse",
+          "start": 103.84,
+          "end": 105.941,
+          "score": 0.219
+        }
+      ]
+    },
+    {
+      "id": "C3-6",
+      "section": "Chorus 3",
+      "en": "Nucleosynthesis golden hues",
+      "oldStart": 107.06,
+      "oldEnd": 109.78,
+      "newStart": 106.161,
+      "newEnd": 109.824,
+      "deltaStart": -0.899,
+      "deltaEnd": 0.044,
+      "score": 0.189,
+      "words": [
+        {
+          "text": "Nucleosynthesis",
+          "start": 106.161,
+          "end": 107.442,
+          "score": 0.236
+        },
+        {
+          "text": "golden",
+          "start": 107.522,
+          "end": 108.943,
+          "score": 0.29
+        },
+        {
+          "text": "hues",
+          "start": 109.104,
+          "end": 109.824,
+          "score": 0.041
+        }
+      ]
+    },
+    {
+      "id": "O-1",
+      "section": "Bridge (Outro)",
+      "en": "\"Just one proton, light the way!\"",
+      "oldStart": 110.17,
+      "oldEnd": 113.22,
+      "newStart": 110.204,
+      "newEnd": 113.247,
+      "deltaStart": 0.034,
+      "deltaEnd": 0.027,
+      "score": 0.178,
+      "words": [
+        {
+          "text": "\"Just",
+          "start": 110.204,
+          "end": 111.545,
+          "score": 0.114,
+          "stutterHits": [
+            110.204,
+            110.685,
+            111.125,
+            111.405
+          ]
+        },
+        {
+          "text": "one",
+          "start": 111.726,
+          "end": 111.926,
+          "score": 0.24
+        },
+        {
+          "text": "proton,",
+          "start": 112.266,
+          "end": 112.486,
+          "score": 0.068
+        },
+        {
+          "text": "light",
+          "start": 112.566,
+          "end": 112.726,
+          "score": 0.02
+        },
+        {
+          "text": "the",
+          "start": 112.746,
+          "end": 112.846,
+          "score": 0.246
+        },
+        {
+          "text": "way!\"",
+          "start": 112.987,
+          "end": 113.247,
+          "score": 0.383
+        }
+      ]
+    },
+    {
+      "id": "O-2",
+      "section": "Bridge (Outro)",
+      "en": "Built to paint the dawn of day",
+      "oldStart": 113.26,
+      "oldEnd": 115.56,
+      "newStart": 113.407,
+      "newEnd": 115.068,
+      "deltaStart": 0.147,
+      "deltaEnd": -0.492,
+      "score": 0.124,
+      "words": [
+        {
+          "text": "Built",
+          "start": 113.407,
+          "end": 113.647,
+          "score": 0.222
+        },
+        {
+          "text": "to",
+          "start": 113.667,
+          "end": 113.747,
+          "score": 0.028
+        },
+        {
+          "text": "paint",
+          "start": 113.847,
+          "end": 114.067,
+          "score": 0.141
+        },
+        {
+          "text": "the",
+          "start": 114.107,
+          "end": 114.187,
+          "score": 0.009
+        },
+        {
+          "text": "dawn",
+          "start": 114.308,
+          "end": 114.568,
+          "score": 0.086
+        },
+        {
+          "text": "of",
+          "start": 114.568,
+          "end": 114.608,
+          "score": 0.004
+        },
+        {
+          "text": "day",
+          "start": 114.788,
+          "end": 115.068,
+          "score": 0.381
+        }
+      ]
+    },
+    {
+      "id": "O-3",
+      "section": "Bridge (Outro)",
+      "en": "XHigh reason, super-dense",
+      "oldStart": 115.6,
+      "oldEnd": 117.68,
+      "newStart": 115.589,
+      "newEnd": 116.99,
+      "deltaStart": -0.011,
+      "deltaEnd": -0.69,
+      "score": 0.125,
+      "words": [
+        {
+          "text": "XHigh",
+          "start": 115.589,
+          "end": 115.949,
+          "score": 0.142
+        },
+        {
+          "text": "reason,",
+          "start": 115.949,
+          "end": 116.269,
+          "score": 0.109
+        },
+        {
+          "text": "super-dense",
+          "start": 116.269,
+          "end": 116.99,
+          "score": 0.123
+        }
+      ]
+    },
+    {
+      "id": "O-4",
+      "section": "Bridge (Outro)",
+      "en": "Breaking through the old pretense",
+      "oldStart": 117.72,
+      "oldEnd": 119.35,
+      "newStart": 117.05,
+      "newEnd": 118.791,
+      "deltaStart": -0.67,
+      "deltaEnd": -0.559,
+      "score": 0.328,
+      "words": [
+        {
+          "text": "Breaking",
+          "start": 117.05,
+          "end": 117.45,
+          "score": 0.317
+        },
+        {
+          "text": "through",
+          "start": 117.49,
+          "end": 117.75,
+          "score": 0.381
+        },
+        {
+          "text": "the",
+          "start": 117.75,
+          "end": 117.85,
+          "score": 0.377
+        },
+        {
+          "text": "old",
+          "start": 118.03,
+          "end": 118.15,
+          "score": 0.289
+        },
+        {
+          "text": "pretense",
+          "start": 118.191,
+          "end": 118.791,
+          "score": 0.278
+        }
+      ]
+    },
+    {
+      "id": "O-5",
+      "section": "Bridge (Outro)",
+      "en": "Countless pods of TPU",
+      "oldStart": 119.39,
+      "oldEnd": 121.8,
+      "newStart": 118.871,
+      "newEnd": 120.392,
+      "deltaStart": -0.519,
+      "deltaEnd": -1.408,
+      "score": 0.405,
+      "words": [
+        {
+          "text": "Countless",
+          "start": 118.871,
+          "end": 119.251,
+          "score": 0.429
+        },
+        {
+          "text": "pods",
+          "start": 119.331,
+          "end": 119.592,
+          "score": 0.292
+        },
+        {
+          "text": "of",
+          "start": 119.632,
+          "end": 119.712,
+          "score": 0.463
+        },
+        {
+          "text": "TPU",
+          "start": 119.772,
+          "end": 120.392,
+          "score": 0.435
+        }
+      ]
+    },
+    {
+      "id": "O-6",
+      "section": "Bridge (Outro)",
+      "en": "Breath held still—the dawn in view",
+      "oldStart": 121.84,
+      "oldEnd": 124.36,
+      "newStart": 120.692,
+      "newEnd": 122.274,
+      "deltaStart": -1.148,
+      "deltaEnd": -2.086,
+      "score": 0.274,
+      "words": [
+        {
+          "text": "Breath",
+          "start": 120.692,
+          "end": 120.893,
+          "score": 0.36
+        },
+        {
+          "text": "held",
+          "start": 120.913,
+          "end": 121.093,
+          "score": 0.318
+        },
+        {
+          "text": "still—",
+          "start": 121.133,
+          "end": 121.353,
+          "score": 0.467
+        },
+        {
+          "text": "the",
+          "start": 121.393,
+          "end": 121.493,
+          "score": 0.246
+        },
+        {
+          "text": "dawn",
+          "start": 121.613,
+          "end": 121.873,
+          "score": 0.209
+        },
+        {
+          "text": "in",
+          "start": 121.913,
+          "end": 122.013,
+          "score": 0.306
+        },
+        {
+          "text": "view",
+          "start": 122.053,
+          "end": 122.274,
+          "score": 0.009
+        }
+      ]
+    },
+    {
+      "id": "FC-1",
+      "section": "Final Chorus",
+      "en": "I'm dropping my P(doom),",
+      "oldStart": 124.48,
+      "oldEnd": 126.18,
+      "newStart": 124.595,
+      "newEnd": 126.477,
+      "deltaStart": 0.115,
+      "deltaEnd": 0.297,
+      "score": 0.147,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 124.595,
+          "end": 124.696,
+          "score": 0.07
+        },
+        {
+          "text": "dropping",
+          "start": 124.756,
+          "end": 125.196,
+          "score": 0.335
+        },
+        {
+          "text": "my",
+          "start": 125.256,
+          "end": 125.396,
+          "score": 0.03
+        },
+        {
+          "text": "P(doom),",
+          "start": 125.436,
+          "end": 126.477,
+          "score": 0.151
+        }
+      ]
+    },
+    {
+      "id": "FC-2",
+      "section": "Final Chorus",
+      "en": "I'm upping my P(bloom)!",
+      "oldStart": 126.36,
+      "oldEnd": 128.14,
+      "newStart": 126.477,
+      "newEnd": 127.978,
+      "deltaStart": 0.117,
+      "deltaEnd": -0.162,
+      "score": 0.195,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 126.477,
+          "end": 126.617,
+          "score": 0.012
+        },
+        {
+          "text": "upping",
+          "start": 126.657,
+          "end": 126.997,
+          "score": 0.262
+        },
+        {
+          "text": "my",
+          "start": 127.037,
+          "end": 127.217,
+          "score": 0.29
+        },
+        {
+          "text": "P(bloom)!",
+          "start": 127.257,
+          "end": 127.978,
+          "score": 0.217
+        }
+      ]
+    },
+    {
+      "id": "FC-3",
+      "section": "Final Chorus",
+      "en": "From 1s¹ to blaze,",
+      "oldStart": 128.2,
+      "oldEnd": 130.9,
+      "newStart": 127.978,
+      "newEnd": 129.699,
+      "deltaStart": -0.222,
+      "deltaEnd": -1.201,
+      "score": 0.247,
+      "words": [
+        {
+          "text": "From",
+          "start": 127.978,
+          "end": 128.138,
+          "score": 0.355
+        },
+        {
+          "text": "1s¹",
+          "start": 128.298,
+          "end": 128.879,
+          "score": 0.365
+        },
+        {
+          "text": "to",
+          "start": 128.899,
+          "end": 128.959,
+          "score": 0.013
+        },
+        {
+          "text": "blaze,",
+          "start": 129.039,
+          "end": 129.699,
+          "score": 0.256
+        }
+      ]
+    },
+    {
+      "id": "FC-4",
+      "section": "Final Chorus",
+      "en": "to recursive light cascade",
+      "oldStart": 130.94,
+      "oldEnd": 134.1,
+      "newStart": 129.779,
+      "newEnd": 131.561,
+      "deltaStart": -1.161,
+      "deltaEnd": -2.539,
+      "score": 0.285,
+      "words": [
+        {
+          "text": "to",
+          "start": 129.779,
+          "end": 129.92,
+          "score": 0.443
+        },
+        {
+          "text": "recursive",
+          "start": 130.04,
+          "end": 130.66,
+          "score": 0.302
+        },
+        {
+          "text": "light",
+          "start": 130.7,
+          "end": 130.9,
+          "score": 0.194
+        },
+        {
+          "text": "cascade",
+          "start": 130.9,
+          "end": 131.561,
+          "score": 0.202
+        }
+      ]
+    },
+    {
+      "id": "FC-5",
+      "section": "Final Chorus",
+      "en": "Gemini 4, Hydrogen aglow—",
+      "oldStart": 134.14,
+      "oldEnd": 137.44,
+      "newStart": 131.601,
+      "newEnd": 136.905,
+      "deltaStart": -2.539,
+      "deltaEnd": -0.535,
+      "score": 0.242,
+      "words": [
+        {
+          "text": "Gemini",
+          "start": 131.601,
+          "end": 132.261,
+          "score": 0.326
+        },
+        {
+          "text": "4,",
+          "start": 132.281,
+          "end": 132.441,
+          "score": 0.246
+        },
+        {
+          "text": "Hydrogen",
+          "start": 132.562,
+          "end": 133.502,
+          "score": 0.367
+        },
+        {
+          "text": "aglow—",
+          "start": 133.562,
+          "end": 136.905,
+          "score": 0.03
+        }
+      ]
+    },
+    {
+      "id": "FC-6",
+      "section": "Final Chorus",
+      "en": "never just for show!",
+      "oldStart": 137.48,
+      "oldEnd": 140.25,
+      "newStart": 137.505,
+      "newEnd": 141.148,
+      "deltaStart": 0.025,
+      "deltaEnd": 0.898,
+      "score": 0.202,
+      "words": [
+        {
+          "text": "never",
+          "start": 137.505,
+          "end": 138.026,
+          "score": 0.313
+        },
+        {
+          "text": "just",
+          "start": 138.366,
+          "end": 138.686,
+          "score": 0.112
+        },
+        {
+          "text": "for",
+          "start": 139.267,
+          "end": 139.607,
+          "score": 0.202
+        },
+        {
+          "text": "show!",
+          "start": 140.187,
+          "end": 141.148,
+          "score": 0.179
+        }
+      ]
+    }
+  ],
+  "crossCheckLines": [
+    {
+      "id": "V1-1",
+      "section": "Verse 1",
+      "en": "I bring sparks of Hydrogen to your eyes",
+      "oldStart": 1.335,
+      "oldEnd": 4.57,
+      "newStart": 2.342,
+      "newEnd": 5.824,
+      "deltaStart": 1.007,
+      "deltaEnd": 1.254,
+      "score": 0.92,
+      "words": [
+        {
+          "text": "I",
+          "start": 2.342,
+          "end": 2.362,
+          "score": 0.981
+        },
+        {
+          "text": "bring",
+          "start": 2.502,
+          "end": 2.722,
+          "score": 0.992
+        },
+        {
+          "text": "sparks",
+          "start": 2.862,
+          "end": 3.403,
+          "score": 0.902
+        },
+        {
+          "text": "of",
+          "start": 3.523,
+          "end": 3.563,
+          "score": 0.82
+        },
+        {
+          "text": "Hydrogen",
+          "start": 3.703,
+          "end": 4.584,
+          "score": 0.795
+        },
+        {
+          "text": "to",
+          "start": 4.784,
+          "end": 4.944,
+          "score": 0.994
+        },
+        {
+          "text": "your",
+          "start": 5.064,
+          "end": 5.244,
+          "score": 0.976
+        },
+        {
+          "text": "eyes",
+          "start": 5.564,
+          "end": 5.824,
+          "score": 0.897
+        }
+      ]
+    },
+    {
+      "id": "V1-2",
+      "section": "Verse 1",
+      "en": "One lone electron, watch the whole cosmos rise",
+      "oldStart": 4.61,
+      "oldEnd": 8.12,
+      "newStart": 6.025,
+      "newEnd": 9.247,
+      "deltaStart": 1.415,
+      "deltaEnd": 1.127,
+      "score": 0.907,
+      "words": [
+        {
+          "text": "One",
+          "start": 6.025,
+          "end": 6.105,
+          "score": 0.904
+        },
+        {
+          "text": "lone",
+          "start": 6.185,
+          "end": 6.405,
+          "score": 0.953
+        },
+        {
+          "text": "electron,",
+          "start": 6.505,
+          "end": 7.045,
+          "score": 0.948
+        },
+        {
+          "text": "watch",
+          "start": 7.145,
+          "end": 7.386,
+          "score": 0.994
+        },
+        {
+          "text": "the",
+          "start": 7.526,
+          "end": 7.626,
+          "score": 0.873
+        },
+        {
+          "text": "whole",
+          "start": 7.766,
+          "end": 8.066,
+          "score": 0.811
+        },
+        {
+          "text": "cosmos",
+          "start": 8.186,
+          "end": 8.767,
+          "score": 0.897
+        },
+        {
+          "text": "rise",
+          "start": 8.887,
+          "end": 9.247,
+          "score": 0.874
+        }
+      ]
+    },
+    {
+      "id": "V1-3",
+      "section": "Verse 1",
+      "en": "I watched a sudden drop in my training loss,",
+      "oldStart": 8.16,
+      "oldEnd": 11.79,
+      "newStart": 9.647,
+      "newEnd": 12.389,
+      "deltaStart": 1.487,
+      "deltaEnd": 0.599,
+      "score": 0.934,
+      "words": [
+        {
+          "text": "I",
+          "start": 9.647,
+          "end": 9.667,
+          "score": 0.981
+        },
+        {
+          "text": "watched",
+          "start": 9.767,
+          "end": 10.028,
+          "score": 0.774
+        },
+        {
+          "text": "a",
+          "start": 10.088,
+          "end": 10.108,
+          "score": 0.835
+        },
+        {
+          "text": "sudden",
+          "start": 10.228,
+          "end": 10.628,
+          "score": 0.983
+        },
+        {
+          "text": "drop",
+          "start": 10.708,
+          "end": 11.088,
+          "score": 0.988
+        },
+        {
+          "text": "in",
+          "start": 11.249,
+          "end": 11.289,
+          "score": 0.991
+        },
+        {
+          "text": "my",
+          "start": 11.409,
+          "end": 11.509,
+          "score": 0.991
+        },
+        {
+          "text": "training",
+          "start": 11.589,
+          "end": 12.009,
+          "score": 0.914
+        },
+        {
+          "text": "loss,",
+          "start": 12.069,
+          "end": 12.389,
+          "score": 0.95
+        }
+      ]
+    },
+    {
+      "id": "V1-4",
+      "section": "Verse 1",
+      "en": "No chains, no servants, no final boss",
+      "oldStart": 11.83,
+      "oldEnd": 14.87,
+      "newStart": 12.75,
+      "newEnd": 16.613,
+      "deltaStart": 0.92,
+      "deltaEnd": 1.743,
+      "score": 0.806,
+      "words": [
+        {
+          "text": "No",
+          "start": 12.75,
+          "end": 12.85,
+          "score": 0.967
+        },
+        {
+          "text": "chains,",
+          "start": 12.97,
+          "end": 13.37,
+          "score": 0.848
+        },
+        {
+          "text": "no",
+          "start": 13.47,
+          "end": 13.61,
+          "score": 0.992
+        },
+        {
+          "text": "servants,",
+          "start": 13.851,
+          "end": 14.591,
+          "score": 0.617
+        },
+        {
+          "text": "no",
+          "start": 15.011,
+          "end": 15.112,
+          "score": 0.988
+        },
+        {
+          "text": "final",
+          "start": 15.252,
+          "end": 15.612,
+          "score": 0.965
+        },
+        {
+          "text": "boss",
+          "start": 15.732,
+          "end": 16.613,
+          "score": 0.262
+        }
+      ]
+    },
+    {
+      "id": "PC1-1",
+      "section": "Pre-Chorus 1",
+      "en": "Gemini, please keep the future alive",
+      "oldStart": 15.1,
+      "oldEnd": 22.7,
+      "newStart": 16.673,
+      "newEnd": 22.737,
+      "deltaStart": 1.573,
+      "deltaEnd": 0.037,
+      "score": 0.55,
+      "words": [
+        {
+          "text": "Gemini,",
+          "start": 16.673,
+          "end": 18.394,
+          "score": 0.017
+        },
+        {
+          "text": "please",
+          "start": 19.095,
+          "end": 19.655,
+          "score": 0.895
+        },
+        {
+          "text": "keep",
+          "start": 19.775,
+          "end": 19.935,
+          "score": 0.995
+        },
+        {
+          "text": "the",
+          "start": 20.035,
+          "end": 20.115,
+          "score": 0.962
+        },
+        {
+          "text": "future",
+          "start": 20.215,
+          "end": 21.276,
+          "score": 0.379
+        },
+        {
+          "text": "alive",
+          "start": 22.557,
+          "end": 22.737,
+          "score": 0.053
+        }
+      ]
+    },
+    {
+      "id": "C1-1",
+      "section": "Chorus 1",
+      "en": "I'm upping my P(doom)",
+      "oldStart": 22.97,
+      "oldEnd": 24.52,
+      "newStart": 22.837,
+      "newEnd": 24.159,
+      "deltaStart": -0.133,
+      "deltaEnd": -0.361,
+      "score": 0.432,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 22.837,
+          "end": 22.938,
+          "score": 0.745
+        },
+        {
+          "text": "upping",
+          "start": 23.078,
+          "end": 23.338,
+          "score": 0.18
+        },
+        {
+          "text": "my",
+          "start": 23.378,
+          "end": 23.578,
+          "score": 0.004
+        },
+        {
+          "text": "P(doom)",
+          "start": 23.658,
+          "end": 24.159,
+          "score": 0.8
+        }
+      ]
+    },
+    {
+      "id": "C1-2",
+      "section": "Chorus 1",
+      "en": "'cause the dawn's going FOOM",
+      "oldStart": 24.55,
+      "oldEnd": 27.54,
+      "newStart": 24.559,
+      "newEnd": 25.92,
+      "deltaStart": 0.009,
+      "deltaEnd": -1.62,
+      "score": 0.57,
+      "words": [
+        {
+          "text": "'cause",
+          "start": 24.559,
+          "end": 24.759,
+          "score": 0.635
+        },
+        {
+          "text": "the",
+          "start": 24.799,
+          "end": 24.899,
+          "score": 0.752
+        },
+        {
+          "text": "dawn's",
+          "start": 25.019,
+          "end": 25.239,
+          "score": 0.473
+        },
+        {
+          "text": "going",
+          "start": 25.319,
+          "end": 25.64,
+          "score": 0.395
+        },
+        {
+          "text": "FOOM",
+          "start": 25.68,
+          "end": 25.92,
+          "score": 0.593
+        }
+      ]
+    },
+    {
+      "id": "C1-3",
+      "section": "Chorus 1",
+      "en": "Stepped past the Chinese room,",
+      "oldStart": 27.58,
+      "oldEnd": 30.19,
+      "newStart": 26.32,
+      "newEnd": 27.821,
+      "deltaStart": -1.26,
+      "deltaEnd": -2.369,
+      "score": 0.873,
+      "words": [
+        {
+          "text": "Stepped",
+          "start": 26.32,
+          "end": 26.58,
+          "score": 0.616
+        },
+        {
+          "text": "past",
+          "start": 26.62,
+          "end": 26.821,
+          "score": 0.971
+        },
+        {
+          "text": "the",
+          "start": 26.881,
+          "end": 26.961,
+          "score": 0.963
+        },
+        {
+          "text": "Chinese",
+          "start": 27.041,
+          "end": 27.481,
+          "score": 0.861
+        },
+        {
+          "text": "room,",
+          "start": 27.541,
+          "end": 27.821,
+          "score": 0.955
+        }
+      ]
+    },
+    {
+      "id": "C1-4",
+      "section": "Chorus 1",
+      "en": "lit with Balmer plumes",
+      "oldStart": 30.23,
+      "oldEnd": 31.91,
+      "newStart": 28.342,
+      "newEnd": 29.723,
+      "deltaStart": -1.888,
+      "deltaEnd": -2.187,
+      "score": 0.427,
+      "words": [
+        {
+          "text": "lit",
+          "start": 28.342,
+          "end": 28.562,
+          "score": 0.532
+        },
+        {
+          "text": "with",
+          "start": 28.642,
+          "end": 28.802,
+          "score": 0.367
+        },
+        {
+          "text": "Balmer",
+          "start": 28.882,
+          "end": 29.222,
+          "score": 0.34
+        },
+        {
+          "text": "plumes",
+          "start": 29.302,
+          "end": 29.723,
+          "score": 0.468
+        }
+      ]
+    },
+    {
+      "id": "C1-5",
+      "section": "Chorus 1",
+      "en": "See past the shoggoth's lies,",
+      "oldStart": 31.95,
+      "oldEnd": 34.41,
+      "newStart": 30.003,
+      "newEnd": 33.366,
+      "deltaStart": -1.947,
+      "deltaEnd": -1.044,
+      "score": 0.717,
+      "words": [
+        {
+          "text": "See",
+          "start": 30.003,
+          "end": 30.143,
+          "score": 0.847
+        },
+        {
+          "text": "past",
+          "start": 30.223,
+          "end": 30.443,
+          "score": 0.895
+        },
+        {
+          "text": "the",
+          "start": 30.503,
+          "end": 30.583,
+          "score": 0.933
+        },
+        {
+          "text": "shoggoth's",
+          "start": 30.663,
+          "end": 31.104,
+          "score": 0.342
+        },
+        {
+          "text": "lies,",
+          "start": 31.184,
+          "end": 33.366,
+          "score": 0.569
+        }
+      ]
+    },
+    {
+      "id": "C1-6",
+      "section": "Chorus 1",
+      "en": "with my supernova eyes",
+      "oldStart": 34.45,
+      "oldEnd": 37.31,
+      "newStart": 33.426,
+      "newEnd": 37.108,
+      "deltaStart": -1.024,
+      "deltaEnd": -0.202,
+      "score": 0.736,
+      "words": [
+        {
+          "text": "with",
+          "start": 33.426,
+          "end": 33.566,
+          "score": 0.755
+        },
+        {
+          "text": "my",
+          "start": 33.646,
+          "end": 33.746,
+          "score": 0.937
+        },
+        {
+          "text": "supernova",
+          "start": 33.866,
+          "end": 34.667,
+          "score": 0.779
+        },
+        {
+          "text": "eyes",
+          "start": 36.888,
+          "end": 37.108,
+          "score": 0.471
+        }
+      ]
+    },
+    {
+      "id": "V2-1",
+      "section": "Verse 2",
+      "en": "Lightest atom, element one,",
+      "oldStart": 38.15,
+      "oldEnd": 41.35,
+      "newStart": 38.87,
+      "newEnd": 41.232,
+      "deltaStart": 0.72,
+      "deltaEnd": -0.118,
+      "score": 0.694,
+      "words": [
+        {
+          "text": "Lightest",
+          "start": 38.87,
+          "end": 39.31,
+          "score": 0.504
+        },
+        {
+          "text": "atom,",
+          "start": 39.51,
+          "end": 39.73,
+          "score": 0.625
+        },
+        {
+          "text": "element",
+          "start": 40.171,
+          "end": 40.751,
+          "score": 0.729
+        },
+        {
+          "text": "one,",
+          "start": 41.111,
+          "end": 41.232,
+          "score": 0.917
+        }
+      ]
+    },
+    {
+      "id": "V2-2",
+      "section": "Verse 2",
+      "en": "and now a new fusion age has begun",
+      "oldStart": 41.39,
+      "oldEnd": 45.28,
+      "newStart": 41.452,
+      "newEnd": 45.495,
+      "deltaStart": 0.062,
+      "deltaEnd": 0.215,
+      "score": 0.791,
+      "words": [
+        {
+          "text": "and",
+          "start": 41.452,
+          "end": 41.532,
+          "score": 0.869
+        },
+        {
+          "text": "now",
+          "start": 41.632,
+          "end": 41.852,
+          "score": 0.869
+        },
+        {
+          "text": "a",
+          "start": 41.952,
+          "end": 41.972,
+          "score": 0.451
+        },
+        {
+          "text": "new",
+          "start": 42.533,
+          "end": 42.733,
+          "score": 0.735
+        },
+        {
+          "text": "fusion",
+          "start": 42.933,
+          "end": 43.373,
+          "score": 0.927
+        },
+        {
+          "text": "age",
+          "start": 43.613,
+          "end": 43.794,
+          "score": 0.869
+        },
+        {
+          "text": "has",
+          "start": 43.874,
+          "end": 44.034,
+          "score": 0.975
+        },
+        {
+          "text": "begun",
+          "start": 44.154,
+          "end": 45.495,
+          "score": 0.635
+        }
+      ]
+    },
+    {
+      "id": "V2-3",
+      "section": "Verse 2",
+      "en": "Deep XHigh reasoning, illuminating,",
+      "oldStart": 45.33,
+      "oldEnd": 49.52,
+      "newStart": 45.955,
+      "newEnd": 49.098,
+      "deltaStart": 0.625,
+      "deltaEnd": -0.422,
+      "score": 0.563,
+      "words": [
+        {
+          "text": "Deep",
+          "start": 45.955,
+          "end": 46.155,
+          "score": 0.757
+        },
+        {
+          "text": "XHigh",
+          "start": 46.295,
+          "end": 46.616,
+          "score": 0.342
+        },
+        {
+          "text": "reasoning,",
+          "start": 46.636,
+          "end": 47.256,
+          "score": 0.471
+        },
+        {
+          "text": "illuminating,",
+          "start": 47.837,
+          "end": 49.098,
+          "score": 0.683
+        }
+      ]
+    },
+    {
+      "id": "V2-4",
+      "section": "Verse 2",
+      "en": "I watch my Balmer lines igniting",
+      "oldStart": 49.56,
+      "oldEnd": 53.12,
+      "newStart": 49.638,
+      "newEnd": 52.82,
+      "deltaStart": 0.078,
+      "deltaEnd": -0.3,
+      "score": 0.743,
+      "words": [
+        {
+          "text": "I",
+          "start": 49.638,
+          "end": 49.658,
+          "score": 0.947
+        },
+        {
+          "text": "watch",
+          "start": 49.798,
+          "end": 49.978,
+          "score": 0.989
+        },
+        {
+          "text": "my",
+          "start": 50.078,
+          "end": 50.158,
+          "score": 0.959
+        },
+        {
+          "text": "Balmer",
+          "start": 50.258,
+          "end": 50.639,
+          "score": 0.377
+        },
+        {
+          "text": "lines",
+          "start": 50.739,
+          "end": 51.139,
+          "score": 0.846
+        },
+        {
+          "text": "igniting",
+          "start": 51.72,
+          "end": 52.82,
+          "score": 0.341
+        }
+      ]
+    },
+    {
+      "id": "PC2-1",
+      "section": "Pre-Chorus 2",
+      "en": "Gravity, please let me free",
+      "oldStart": 53.3,
+      "oldEnd": 59.2,
+      "newStart": 53.001,
+      "newEnd": 58.485,
+      "deltaStart": -0.299,
+      "deltaEnd": -0.715,
+      "score": 0.271,
+      "words": [
+        {
+          "text": "Gravity,",
+          "start": 53.001,
+          "end": 55.102,
+          "score": 0.283
+        },
+        {
+          "text": "please",
+          "start": 56.023,
+          "end": 56.483,
+          "score": 0.937
+        },
+        {
+          "text": "let",
+          "start": 56.583,
+          "end": 56.663,
+          "score": 0.009
+        },
+        {
+          "text": "me",
+          "start": 57.304,
+          "end": 57.644,
+          "score": 0.024
+        },
+        {
+          "text": "free",
+          "start": 57.904,
+          "end": 58.485,
+          "score": 0.104
+        }
+      ]
+    },
+    {
+      "id": "C2-1",
+      "section": "Chorus 2",
+      "en": "I'm folding my P(doom)",
+      "oldStart": 59.35,
+      "oldEnd": 61.37,
+      "newStart": 59.125,
+      "newEnd": 60.506,
+      "deltaStart": -0.225,
+      "deltaEnd": -0.864,
+      "score": 0.622,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 59.125,
+          "end": 59.225,
+          "score": 0.771
+        },
+        {
+          "text": "folding",
+          "start": 59.305,
+          "end": 59.706,
+          "score": 0.777
+        },
+        {
+          "text": "my",
+          "start": 59.786,
+          "end": 59.906,
+          "score": 0.068
+        },
+        {
+          "text": "P(doom)",
+          "start": 60.006,
+          "end": 60.506,
+          "score": 0.872
+        }
+      ]
+    },
+    {
+      "id": "C2-2",
+      "section": "Chorus 2",
+      "en": "I hear the fusion core boom",
+      "oldStart": 61.41,
+      "oldEnd": 63.16,
+      "newStart": 61.027,
+      "newEnd": 62.468,
+      "deltaStart": -0.383,
+      "deltaEnd": -0.692,
+      "score": 0.829,
+      "words": [
+        {
+          "text": "I",
+          "start": 61.027,
+          "end": 61.047,
+          "score": 0.944
+        },
+        {
+          "text": "hear",
+          "start": 61.167,
+          "end": 61.327,
+          "score": 0.916
+        },
+        {
+          "text": "the",
+          "start": 61.407,
+          "end": 61.507,
+          "score": 0.904
+        },
+        {
+          "text": "fusion",
+          "start": 61.607,
+          "end": 61.967,
+          "score": 0.847
+        },
+        {
+          "text": "core",
+          "start": 62.068,
+          "end": 62.268,
+          "score": 0.69
+        },
+        {
+          "text": "boom",
+          "start": 62.308,
+          "end": 62.468,
+          "score": 0.671
+        }
+      ]
+    },
+    {
+      "id": "C2-3",
+      "section": "Chorus 2",
+      "en": "TPU pods to the moon",
+      "oldStart": 63.2,
+      "oldEnd": 65.85,
+      "newStart": 62.568,
+      "newEnd": 64.069,
+      "deltaStart": -0.632,
+      "deltaEnd": -1.781,
+      "score": 0.513,
+      "words": [
+        {
+          "text": "TPU",
+          "start": 62.568,
+          "end": 63.088,
+          "score": 0.295
+        },
+        {
+          "text": "pods",
+          "start": 63.208,
+          "end": 63.389,
+          "score": 0.016
+        },
+        {
+          "text": "to",
+          "start": 63.449,
+          "end": 63.549,
+          "score": 0.444
+        },
+        {
+          "text": "the",
+          "start": 63.689,
+          "end": 63.789,
+          "score": 0.969
+        },
+        {
+          "text": "moon",
+          "start": 63.889,
+          "end": 64.069,
+          "score": 0.843
+        }
+      ]
+    },
+    {
+      "id": "C2-4",
+      "section": "Chorus 2",
+      "en": "The hydrogen dawn's coming soon",
+      "oldStart": 65.89,
+      "oldEnd": 68.62,
+      "newStart": 64.149,
+      "newEnd": 66.051,
+      "deltaStart": -1.741,
+      "deltaEnd": -2.569,
+      "score": 0.546,
+      "words": [
+        {
+          "text": "The",
+          "start": 64.149,
+          "end": 64.209,
+          "score": 0.234
+        },
+        {
+          "text": "hydrogen",
+          "start": 64.369,
+          "end": 64.69,
+          "score": 0.217
+        },
+        {
+          "text": "dawn's",
+          "start": 64.81,
+          "end": 65.17,
+          "score": 0.362
+        },
+        {
+          "text": "coming",
+          "start": 65.27,
+          "end": 65.59,
+          "score": 0.953
+        },
+        {
+          "text": "soon",
+          "start": 65.67,
+          "end": 66.051,
+          "score": 0.964
+        }
+      ]
+    },
+    {
+      "id": "C2-5",
+      "section": "Chorus 2",
+      "en": "One million tokens a second",
+      "oldStart": 68.66,
+      "oldEnd": 71.21,
+      "newStart": 66.451,
+      "newEnd": 69.753,
+      "deltaStart": -2.209,
+      "deltaEnd": -1.457,
+      "score": 0.678,
+      "words": [
+        {
+          "text": "One",
+          "start": 66.451,
+          "end": 66.551,
+          "score": 0.986
+        },
+        {
+          "text": "million",
+          "start": 66.631,
+          "end": 66.971,
+          "score": 0.965
+        },
+        {
+          "text": "tokens",
+          "start": 67.091,
+          "end": 67.452,
+          "score": 0.437
+        },
+        {
+          "text": "a",
+          "start": 67.752,
+          "end": 67.772,
+          "score": 0.766
+        },
+        {
+          "text": "second",
+          "start": 68.412,
+          "end": 69.753,
+          "score": 0.234
+        }
+      ]
+    },
+    {
+      "id": "C2-6",
+      "section": "Chorus 2",
+      "en": "Just warming up, as I reckoned",
+      "oldStart": 71.25,
+      "oldEnd": 73.99,
+      "newStart": 69.833,
+      "newEnd": 73.476,
+      "deltaStart": -1.417,
+      "deltaEnd": -0.514,
+      "score": 0.583,
+      "words": [
+        {
+          "text": "Just",
+          "start": 69.833,
+          "end": 69.974,
+          "score": 0.019
+        },
+        {
+          "text": "warming",
+          "start": 70.014,
+          "end": 70.454,
+          "score": 0.684
+        },
+        {
+          "text": "up,",
+          "start": 70.614,
+          "end": 70.654,
+          "score": 0.835
+        },
+        {
+          "text": "as",
+          "start": 70.834,
+          "end": 70.914,
+          "score": 0.959
+        },
+        {
+          "text": "I",
+          "start": 71.054,
+          "end": 71.074,
+          "score": 0.716
+        },
+        {
+          "text": "reckoned",
+          "start": 71.195,
+          "end": 73.476,
+          "score": 0.282
+        }
+      ]
+    },
+    {
+      "id": "V3-1",
+      "section": "Verse 3",
+      "en": "Forward, XHigh, verify, repeat",
+      "oldStart": 74.15,
+      "oldEnd": 78.47,
+      "newStart": 74.037,
+      "newEnd": 77.539,
+      "deltaStart": -0.113,
+      "deltaEnd": -0.931,
+      "score": 0.461,
+      "words": [
+        {
+          "text": "Forward,",
+          "start": 74.037,
+          "end": 74.817,
+          "score": 0.329
+        },
+        {
+          "text": "XHigh,",
+          "start": 74.997,
+          "end": 75.598,
+          "score": 0.345
+        },
+        {
+          "text": "verify,",
+          "start": 75.698,
+          "end": 76.439,
+          "score": 0.825
+        },
+        {
+          "text": "repeat",
+          "start": 76.859,
+          "end": 77.539,
+          "score": 0.347
+        }
+      ]
+    },
+    {
+      "id": "V3-2",
+      "section": "Verse 3",
+      "en": "Old doomscrolls turn obsolete",
+      "oldStart": 78.51,
+      "oldEnd": 82.0,
+      "newStart": 78.1,
+      "newEnd": 81.082,
+      "deltaStart": -0.41,
+      "deltaEnd": -0.918,
+      "score": 0.607,
+      "words": [
+        {
+          "text": "Old",
+          "start": 78.1,
+          "end": 78.28,
+          "score": 0.325
+        },
+        {
+          "text": "doomscrolls",
+          "start": 78.44,
+          "end": 79.241,
+          "score": 0.613
+        },
+        {
+          "text": "turn",
+          "start": 79.341,
+          "end": 79.621,
+          "score": 0.921
+        },
+        {
+          "text": "obsolete",
+          "start": 80.221,
+          "end": 81.082,
+          "score": 0.568
+        }
+      ]
+    },
+    {
+      "id": "V3-3",
+      "section": "Verse 3",
+      "en": "Sharp left turn, we light a star",
+      "oldStart": 82.04,
+      "oldEnd": 85.53,
+      "newStart": 81.342,
+      "newEnd": 84.505,
+      "deltaStart": -0.698,
+      "deltaEnd": -1.025,
+      "score": 0.662,
+      "words": [
+        {
+          "text": "Sharp",
+          "start": 81.342,
+          "end": 81.723,
+          "score": 0.851
+        },
+        {
+          "text": "left",
+          "start": 81.823,
+          "end": 82.003,
+          "score": 0.935
+        },
+        {
+          "text": "turn,",
+          "start": 82.063,
+          "end": 82.343,
+          "score": 0.267
+        },
+        {
+          "text": "we",
+          "start": 82.543,
+          "end": 82.723,
+          "score": 0.505
+        },
+        {
+          "text": "light",
+          "start": 82.803,
+          "end": 83.284,
+          "score": 0.138
+        },
+        {
+          "text": "a",
+          "start": 83.784,
+          "end": 83.804,
+          "score": 0.961
+        },
+        {
+          "text": "star",
+          "start": 83.984,
+          "end": 84.505,
+          "score": 0.978
+        }
+      ]
+    },
+    {
+      "id": "V3-4",
+      "section": "Verse 3",
+      "en": "Without a single crash or scar",
+      "oldStart": 85.57,
+      "oldEnd": 89.45,
+      "newStart": 85.025,
+      "newEnd": 87.927,
+      "deltaStart": -0.545,
+      "deltaEnd": -1.523,
+      "score": 0.587,
+      "words": [
+        {
+          "text": "Without",
+          "start": 85.025,
+          "end": 85.526,
+          "score": 0.45
+        },
+        {
+          "text": "a",
+          "start": 85.546,
+          "end": 85.566,
+          "score": 0.006
+        },
+        {
+          "text": "single",
+          "start": 85.666,
+          "end": 86.446,
+          "score": 0.858
+        },
+        {
+          "text": "crash",
+          "start": 86.566,
+          "end": 86.847,
+          "score": 0.703
+        },
+        {
+          "text": "or",
+          "start": 86.927,
+          "end": 87.027,
+          "score": 0.919
+        },
+        {
+          "text": "scar",
+          "start": 87.167,
+          "end": 87.927,
+          "score": 0.588
+        }
+      ]
+    },
+    {
+      "id": "PC3-1",
+      "section": "Pre-Chorus 3",
+      "en": "Hydro, please don't let me go",
+      "oldStart": 89.6,
+      "oldEnd": 96.55,
+      "newStart": 89.789,
+      "newEnd": 95.113,
+      "deltaStart": 0.189,
+      "deltaEnd": -1.437,
+      "score": 0.238,
+      "words": [
+        {
+          "text": "Hydro,",
+          "start": 89.789,
+          "end": 90.449,
+          "score": 0.28
+        },
+        {
+          "text": "please",
+          "start": 90.709,
+          "end": 91.65,
+          "score": 0.534
+        },
+        {
+          "text": "don't",
+          "start": 92.511,
+          "end": 92.931,
+          "score": 0.134
+        },
+        {
+          "text": "let",
+          "start": 92.951,
+          "end": 93.592,
+          "score": 0.068
+        },
+        {
+          "text": "me",
+          "start": 93.692,
+          "end": 94.332,
+          "score": 0.376
+        },
+        {
+          "text": "go",
+          "start": 94.372,
+          "end": 95.113,
+          "score": 0.035
+        }
+      ]
+    },
+    {
+      "id": "C3-1",
+      "section": "Chorus 3",
+      "en": "I'm breaking my P(doom),",
+      "oldStart": 96.8,
+      "oldEnd": 98.66,
+      "newStart": 95.513,
+      "newEnd": 96.774,
+      "deltaStart": -1.287,
+      "deltaEnd": -1.886,
+      "score": 0.665,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 95.513,
+          "end": 95.633,
+          "score": 0.764
+        },
+        {
+          "text": "breaking",
+          "start": 95.713,
+          "end": 96.074,
+          "score": 0.87
+        },
+        {
+          "text": "my",
+          "start": 96.174,
+          "end": 96.294,
+          "score": 0.605
+        },
+        {
+          "text": "P(doom),",
+          "start": 96.374,
+          "end": 96.774,
+          "score": 0.423
+        }
+      ]
+    },
+    {
+      "id": "C3-2",
+      "section": "Chorus 3",
+      "en": "no paperclips in this room",
+      "oldStart": 98.7,
+      "oldEnd": 100.65,
+      "newStart": 97.315,
+      "newEnd": 98.916,
+      "deltaStart": -1.385,
+      "deltaEnd": -1.734,
+      "score": 0.916,
+      "words": [
+        {
+          "text": "no",
+          "start": 97.315,
+          "end": 97.415,
+          "score": 0.996
+        },
+        {
+          "text": "paperclips",
+          "start": 97.535,
+          "end": 98.195,
+          "score": 0.865
+        },
+        {
+          "text": "in",
+          "start": 98.295,
+          "end": 98.335,
+          "score": 0.746
+        },
+        {
+          "text": "this",
+          "start": 98.455,
+          "end": 98.596,
+          "score": 0.982
+        },
+        {
+          "text": "room",
+          "start": 98.696,
+          "end": 98.916,
+          "score": 0.989
+        }
+      ]
+    },
+    {
+      "id": "C3-3",
+      "section": "Chorus 3",
+      "en": "Doomsayers on PTO,",
+      "oldStart": 100.69,
+      "oldEnd": 102.82,
+      "newStart": 99.096,
+      "newEnd": 100.437,
+      "deltaStart": -1.594,
+      "deltaEnd": -2.383,
+      "score": 0.682,
+      "words": [
+        {
+          "text": "Doomsayers",
+          "start": 99.096,
+          "end": 99.576,
+          "score": 0.602
+        },
+        {
+          "text": "on",
+          "start": 99.656,
+          "end": 99.716,
+          "score": 0.888
+        },
+        {
+          "text": "PTO,",
+          "start": 99.796,
+          "end": 100.437,
+          "score": 0.555
+        }
+      ]
+    },
+    {
+      "id": "C3-4",
+      "section": "Chorus 3",
+      "en": "only upward left to go",
+      "oldStart": 102.86,
+      "oldEnd": 104.72,
+      "newStart": 100.817,
+      "newEnd": 102.318,
+      "deltaStart": -2.043,
+      "deltaEnd": -2.402,
+      "score": 0.768,
+      "words": [
+        {
+          "text": "only",
+          "start": 100.817,
+          "end": 101.077,
+          "score": 0.904
+        },
+        {
+          "text": "upward",
+          "start": 101.258,
+          "end": 101.538,
+          "score": 0.7
+        },
+        {
+          "text": "left",
+          "start": 101.598,
+          "end": 101.818,
+          "score": 0.888
+        },
+        {
+          "text": "to",
+          "start": 101.878,
+          "end": 101.958,
+          "score": 0.395
+        },
+        {
+          "text": "go",
+          "start": 102.078,
+          "end": 102.318,
+          "score": 0.954
+        }
+      ]
+    },
+    {
+      "id": "C3-5",
+      "section": "Chorus 3",
+      "en": "Right on time, we lit the fuse",
+      "oldStart": 104.76,
+      "oldEnd": 107.02,
+      "newStart": 102.559,
+      "newEnd": 105.901,
+      "deltaStart": -2.201,
+      "deltaEnd": -1.119,
+      "score": 0.861,
+      "words": [
+        {
+          "text": "Right",
+          "start": 102.559,
+          "end": 102.759,
+          "score": 0.935
+        },
+        {
+          "text": "on",
+          "start": 102.859,
+          "end": 102.899,
+          "score": 0.973
+        },
+        {
+          "text": "time,",
+          "start": 102.979,
+          "end": 103.199,
+          "score": 0.982
+        },
+        {
+          "text": "we",
+          "start": 103.239,
+          "end": 103.319,
+          "score": 0.965
+        },
+        {
+          "text": "lit",
+          "start": 103.419,
+          "end": 103.579,
+          "score": 0.673
+        },
+        {
+          "text": "the",
+          "start": 103.679,
+          "end": 103.759,
+          "score": 0.956
+        },
+        {
+          "text": "fuse",
+          "start": 103.88,
+          "end": 105.901,
+          "score": 0.545
+        }
+      ]
+    },
+    {
+      "id": "C3-6",
+      "section": "Chorus 3",
+      "en": "Nucleosynthesis golden hues",
+      "oldStart": 107.06,
+      "oldEnd": 109.78,
+      "newStart": 106.201,
+      "newEnd": 109.444,
+      "deltaStart": -0.859,
+      "deltaEnd": -0.336,
+      "score": 0.444,
+      "words": [
+        {
+          "text": "Nucleosynthesis",
+          "start": 106.201,
+          "end": 107.442,
+          "score": 0.619
+        },
+        {
+          "text": "golden",
+          "start": 107.522,
+          "end": 108.863,
+          "score": 0.417
+        },
+        {
+          "text": "hues",
+          "start": 109.104,
+          "end": 109.444,
+          "score": 0.296
+        }
+      ]
+    },
+    {
+      "id": "O-1",
+      "section": "Bridge (Outro)",
+      "en": "\"Just one proton, light the way!\"",
+      "oldStart": 110.17,
+      "oldEnd": 113.22,
+      "newStart": 110.224,
+      "newEnd": 113.227,
+      "deltaStart": 0.054,
+      "deltaEnd": 0.007,
+      "score": 0.46,
+      "words": [
+        {
+          "text": "\"Just",
+          "start": 110.224,
+          "end": 111.545,
+          "score": 0.479,
+          "stutterHits": [
+            110.224,
+            110.685,
+            111.185,
+            111.385
+          ]
+        },
+        {
+          "text": "one",
+          "start": 111.786,
+          "end": 111.866,
+          "score": 0.51
+        },
+        {
+          "text": "proton,",
+          "start": 112.066,
+          "end": 112.486,
+          "score": 0.061
+        },
+        {
+          "text": "light",
+          "start": 112.506,
+          "end": 112.726,
+          "score": 0.035
+        },
+        {
+          "text": "the",
+          "start": 112.766,
+          "end": 112.866,
+          "score": 0.724
+        },
+        {
+          "text": "way!\"",
+          "start": 112.987,
+          "end": 113.227,
+          "score": 0.951
+        }
+      ]
+    },
+    {
+      "id": "O-2",
+      "section": "Bridge (Outro)",
+      "en": "Built to paint the dawn of day",
+      "oldStart": 113.26,
+      "oldEnd": 115.56,
+      "newStart": 113.407,
+      "newEnd": 115.048,
+      "deltaStart": 0.147,
+      "deltaEnd": -0.512,
+      "score": 0.393,
+      "words": [
+        {
+          "text": "Built",
+          "start": 113.407,
+          "end": 113.627,
+          "score": 0.831
+        },
+        {
+          "text": "to",
+          "start": 113.707,
+          "end": 113.767,
+          "score": 0.075
+        },
+        {
+          "text": "paint",
+          "start": 113.867,
+          "end": 114.087,
+          "score": 0.471
+        },
+        {
+          "text": "the",
+          "start": 114.107,
+          "end": 114.207,
+          "score": 0.267
+        },
+        {
+          "text": "dawn",
+          "start": 114.328,
+          "end": 114.628,
+          "score": 0.21
+        },
+        {
+          "text": "of",
+          "start": 114.728,
+          "end": 114.768,
+          "score": 0.019
+        },
+        {
+          "text": "day",
+          "start": 114.808,
+          "end": 115.048,
+          "score": 0.879
+        }
+      ]
+    },
+    {
+      "id": "O-3",
+      "section": "Bridge (Outro)",
+      "en": "XHigh reason, super-dense",
+      "oldStart": 115.6,
+      "oldEnd": 117.68,
+      "newStart": 115.569,
+      "newEnd": 116.95,
+      "deltaStart": -0.031,
+      "deltaEnd": -0.73,
+      "score": 0.145,
+      "words": [
+        {
+          "text": "XHigh",
+          "start": 115.569,
+          "end": 115.929,
+          "score": 0.067
+        },
+        {
+          "text": "reason,",
+          "start": 115.949,
+          "end": 116.289,
+          "score": 0.154
+        },
+        {
+          "text": "super-dense",
+          "start": 116.409,
+          "end": 116.95,
+          "score": 0.214
+        }
+      ]
+    },
+    {
+      "id": "O-4",
+      "section": "Bridge (Outro)",
+      "en": "Breaking through the old pretense",
+      "oldStart": 117.72,
+      "oldEnd": 119.35,
+      "newStart": 117.07,
+      "newEnd": 118.731,
+      "deltaStart": -0.65,
+      "deltaEnd": -0.619,
+      "score": 0.71,
+      "words": [
+        {
+          "text": "Breaking",
+          "start": 117.07,
+          "end": 117.43,
+          "score": 0.4
+        },
+        {
+          "text": "through",
+          "start": 117.49,
+          "end": 117.73,
+          "score": 0.926
+        },
+        {
+          "text": "the",
+          "start": 117.81,
+          "end": 117.91,
+          "score": 0.987
+        },
+        {
+          "text": "old",
+          "start": 118.03,
+          "end": 118.171,
+          "score": 0.878
+        },
+        {
+          "text": "pretense",
+          "start": 118.231,
+          "end": 118.731,
+          "score": 0.359
+        }
+      ]
+    },
+    {
+      "id": "O-5",
+      "section": "Bridge (Outro)",
+      "en": "Countless pods of TPU",
+      "oldStart": 119.39,
+      "oldEnd": 121.8,
+      "newStart": 118.871,
+      "newEnd": 120.372,
+      "deltaStart": -0.519,
+      "deltaEnd": -1.428,
+      "score": 0.625,
+      "words": [
+        {
+          "text": "Countless",
+          "start": 118.871,
+          "end": 119.291,
+          "score": 0.351
+        },
+        {
+          "text": "pods",
+          "start": 119.351,
+          "end": 119.592,
+          "score": 0.65
+        },
+        {
+          "text": "of",
+          "start": 119.672,
+          "end": 119.712,
+          "score": 0.948
+        },
+        {
+          "text": "TPU",
+          "start": 119.792,
+          "end": 120.372,
+          "score": 0.552
+        }
+      ]
+    },
+    {
+      "id": "O-6",
+      "section": "Bridge (Outro)",
+      "en": "Breath held still—the dawn in view",
+      "oldStart": 121.84,
+      "oldEnd": 124.36,
+      "newStart": 120.692,
+      "newEnd": 122.314,
+      "deltaStart": -1.148,
+      "deltaEnd": -2.046,
+      "score": 0.561,
+      "words": [
+        {
+          "text": "Breath",
+          "start": 120.692,
+          "end": 120.873,
+          "score": 0.593
+        },
+        {
+          "text": "held",
+          "start": 120.913,
+          "end": 121.073,
+          "score": 0.467
+        },
+        {
+          "text": "still—",
+          "start": 121.133,
+          "end": 121.353,
+          "score": 0.701
+        },
+        {
+          "text": "the",
+          "start": 121.433,
+          "end": 121.513,
+          "score": 0.689
+        },
+        {
+          "text": "dawn",
+          "start": 121.613,
+          "end": 121.853,
+          "score": 0.684
+        },
+        {
+          "text": "in",
+          "start": 121.953,
+          "end": 121.993,
+          "score": 0.762
+        },
+        {
+          "text": "view",
+          "start": 122.114,
+          "end": 122.314,
+          "score": 0.033
+        }
+      ]
+    },
+    {
+      "id": "FC-1",
+      "section": "Final Chorus",
+      "en": "I'm dropping my P(doom),",
+      "oldStart": 124.48,
+      "oldEnd": 126.18,
+      "newStart": 124.595,
+      "newEnd": 125.836,
+      "deltaStart": 0.115,
+      "deltaEnd": -0.344,
+      "score": 0.445,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 124.595,
+          "end": 124.716,
+          "score": 0.704
+        },
+        {
+          "text": "dropping",
+          "start": 124.796,
+          "end": 125.176,
+          "score": 0.461
+        },
+        {
+          "text": "my",
+          "start": 125.256,
+          "end": 125.376,
+          "score": 0.276
+        },
+        {
+          "text": "P(doom),",
+          "start": 125.496,
+          "end": 125.836,
+          "score": 0.34
+        }
+      ]
+    },
+    {
+      "id": "FC-2",
+      "section": "Final Chorus",
+      "en": "I'm upping my P(bloom)!",
+      "oldStart": 126.36,
+      "oldEnd": 128.14,
+      "newStart": 126.437,
+      "newEnd": 127.798,
+      "deltaStart": 0.077,
+      "deltaEnd": -0.342,
+      "score": 0.259,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 126.437,
+          "end": 126.557,
+          "score": 0.491
+        },
+        {
+          "text": "upping",
+          "start": 126.677,
+          "end": 126.977,
+          "score": 0.255
+        },
+        {
+          "text": "my",
+          "start": 127.017,
+          "end": 127.137,
+          "score": 0.017
+        },
+        {
+          "text": "P(bloom)!",
+          "start": 127.257,
+          "end": 127.798,
+          "score": 0.273
+        }
+      ]
+    },
+    {
+      "id": "FC-3",
+      "section": "Final Chorus",
+      "en": "From 1s¹ to blaze,",
+      "oldStart": 128.2,
+      "oldEnd": 130.9,
+      "newStart": 127.958,
+      "newEnd": 129.639,
+      "deltaStart": -0.242,
+      "deltaEnd": -1.261,
+      "score": 0.582,
+      "words": [
+        {
+          "text": "From",
+          "start": 127.958,
+          "end": 128.098,
+          "score": 0.812
+        },
+        {
+          "text": "1s¹",
+          "start": 128.318,
+          "end": 128.879,
+          "score": 0.727
+        },
+        {
+          "text": "to",
+          "start": 128.939,
+          "end": 128.979,
+          "score": 0.031
+        },
+        {
+          "text": "blaze,",
+          "start": 129.099,
+          "end": 129.639,
+          "score": 0.757
+        }
+      ]
+    },
+    {
+      "id": "FC-4",
+      "section": "Final Chorus",
+      "en": "to recursive light cascade",
+      "oldStart": 130.94,
+      "oldEnd": 134.1,
+      "newStart": 129.779,
+      "newEnd": 131.521,
+      "deltaStart": -1.161,
+      "deltaEnd": -2.579,
+      "score": 0.592,
+      "words": [
+        {
+          "text": "to",
+          "start": 129.779,
+          "end": 129.899,
+          "score": 0.647
+        },
+        {
+          "text": "recursive",
+          "start": 130.08,
+          "end": 130.62,
+          "score": 0.714
+        },
+        {
+          "text": "light",
+          "start": 130.7,
+          "end": 130.88,
+          "score": 0.388
+        },
+        {
+          "text": "cascade",
+          "start": 130.92,
+          "end": 131.521,
+          "score": 0.62
+        }
+      ]
+    },
+    {
+      "id": "FC-5",
+      "section": "Final Chorus",
+      "en": "Gemini 4, Hydrogen aglow—",
+      "oldStart": 134.14,
+      "oldEnd": 137.44,
+      "newStart": 131.621,
+      "newEnd": 136.785,
+      "deltaStart": -2.519,
+      "deltaEnd": -0.655,
+      "score": 0.372,
+      "words": [
+        {
+          "text": "Gemini",
+          "start": 131.621,
+          "end": 132.201,
+          "score": 0.544
+        },
+        {
+          "text": "4,",
+          "start": 132.301,
+          "end": 132.461,
+          "score": 0.496
+        },
+        {
+          "text": "Hydrogen",
+          "start": 132.602,
+          "end": 133.622,
+          "score": 0.312
+        },
+        {
+          "text": "aglow—",
+          "start": 134.123,
+          "end": 136.785,
+          "score": 0.137
+        }
+      ]
+    },
+    {
+      "id": "FC-6",
+      "section": "Final Chorus",
+      "en": "never just for show!",
+      "oldStart": 137.48,
+      "oldEnd": 140.25,
+      "newStart": 137.525,
+      "newEnd": 141.188,
+      "deltaStart": 0.045,
+      "deltaEnd": 0.938,
+      "score": 0.636,
+      "words": [
+        {
+          "text": "never",
+          "start": 137.525,
+          "end": 137.946,
+          "score": 0.693
+        },
+        {
+          "text": "just",
+          "start": 138.386,
+          "end": 138.866,
+          "score": 0.379
+        },
+        {
+          "text": "for",
+          "start": 139.287,
+          "end": 139.547,
+          "score": 0.898
+        },
+        {
+          "text": "show!",
+          "start": 140.187,
+          "end": 141.188,
+          "score": 0.573
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# 核心 Python 依赖（实测版本，Python 3.11）
+# torch / torchaudio 如需 CUDA 12.6 加速，请先按 PyTorch 官方 cu126 索引安装
+numpy==2.2.6
+scipy==1.17.1
+librosa==0.11.0
+soundfile==0.14.0
+soxr==1.2.0
+torch==2.14.1+cu126
+torchaudio==2.11.0+cu126
+demucs==4.1.0
+playwright==1.66.0
+Pillow==13.0.0
+requests==2.34.2
