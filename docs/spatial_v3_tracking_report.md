@@ -108,6 +108,9 @@
 
 ---
 
-## 6. 后续可选进阶方向
+## 6. 后续可选进阶方向（已于终版 V3 全曲管线落地）
+
+> **落地状态同步**：以下两项进阶方向均已在终版脚本中正式实装——`scripts/audio/build_hrir_5el_cache.py` 扩展了 `el = [-40°, -20°, 0°, +20°, +45°]` 共 `36×5=180` 组 48 kHz 真实 HRIR 缓存；`scripts/audio/build_final_v3_spatial.py` 已完成全曲 `0.0 → 156.680s`（`4,701` 帧平滑解卷绕追踪）空间母带导出（`corr = 0.8026`, `min_0.5s = +0.3048`），并由 `scripts/audio/mux_final_v5.py` 与 `scripts/video/build_dv_p84_bilibili.py` 封装为终版成片。
+
 - 若用户认可 V3 听感，可将 [build_spatial_v3_tracked.py](../scripts/audio/build_spatial_v3_tracked.py) 扩展至全曲 `0.0 → 156.68s`（可直接利用 `chinese_room ±169°`、`shoggoth_mask ±22°`、`periodic_monolith -24.7°`、`tpu_moon_launch`、`cleanroom_bench` 等已导出的全量追踪点），并重封装 4K V4.2 声随画动母版。
 - 可选为 `kemar_hrir_cache.npz` 补充 `el = -20° / -40°` 真实负仰角 HRIR（`MIT KEMAR` 原 `.sofa` 包含负仰角测量），让 `paperclip_mountain` 激光刀锋下扫的垂直听感再提升一档。

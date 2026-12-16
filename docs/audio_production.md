@@ -82,6 +82,8 @@
 
 ## 5. 五幕真实时间边界（`data/lyrics_timed.json`）
 
+> **后续 V2/V3 管线同步注记**：经 `scripts/audio/ctc_align_45.py` 双模型 CTC 逐词对齐与 `scripts/audio/build_v2_choreography.py` 实听 click 校准后，`data/lyrics_timed.json` 与 `data/shot_list_v2.json` 最终锁定的五幕边界为 `0.00 → 16.61 → 74.08 → 124.43 → 140.29 → 156.68s`（Drop 位于 `124.43s`）；在此母带基础上，V3 空间管线（`scripts/audio/demud_vocals.py` + `scripts/audio/build_final_v3_spatial.py`）进一步生成了全曲 48 kHz / 24-bit `MIT KEMAR` 5 层仰角追踪空间母带。
+>
 > **重要提醒给 `@mv-engine`**：真实母带的 Final Chorus Drop 位于 **`125.050 s`（`0.7981`）**，而非 `mock_timeline` 预设 `0.68`；请全片终渲时以 `data/lyrics_timed.json` 的真实 `actBoundaries` 为准精准卡拍！
 
 | 幕 ID | 幕次 | 调色板 | 起始 | 结束 | 归一化比例 |
